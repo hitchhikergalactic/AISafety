@@ -20,9 +20,9 @@ export const redContent = {
     mapTitle: 'El español en el mundo',
     // Párrafo de contexto bajo el mapa. Cada trozo con `href` es un enlace a la fuente
     context: [
-      { text: 'El mundo hispanohablante tiene peso propio en el debate internacional sobre la IA: el Gobierno de España impulsa una alianza de «potencias medias» a la que ' },
-      { text: 'ya se ha sumado México', href: 'https://www.eldiario.es/tecnologia/gobierno-suma-mexico-alianza-potencias-medias-impulsar-ia-alternativa-eeuu-china_1_13488471.html' },
-      { text: ', y ha propuesto una ' },
+      { text: 'El mundo hispanohablante tiene peso propio en el debate internacional sobre la IA: España impulsó en 2026 una alianza de «potencias medias» a la que ' },
+      { text: 'se sumó México', href: 'https://www.eldiario.es/tecnologia/gobierno-suma-mexico-alianza-potencias-medias-impulsar-ia-alternativa-eeuu-china_1_13488471.html' },
+      { text: ', y propuso una ' },
       { text: 'Alianza Iberoamericana de Inteligencia Artificial', href: 'https://www.infobae.com/america/agencias/2026/10/01/espana-impulsa-una-alianza-iberoamericana-sobre-ia-en-la-cumbre-regional-de-la-ocde-para-latinoamerica/' },
       { text: '.' },
     ],
@@ -63,9 +63,9 @@ export const redContent = {
     canonical: 'https://aisafety.es/en/network',
     mapTitle: 'Spanish in the world',
     context: [
-      { text: "The Spanish-speaking world carries its own weight in the international AI debate: Spain's Government is promoting an alliance of AI \"middle powers\" that " },
-      { text: 'Mexico has already joined', href: 'https://www.eldiario.es/tecnologia/gobierno-suma-mexico-alianza-potencias-medias-impulsar-ia-alternativa-eeuu-china_1_13488471.html' },
-      { text: ', and has proposed an ' },
+      { text: "The Spanish-speaking world carries its own weight in the international AI debate: in 2026 Spain promoted an alliance of AI \"middle powers\" that " },
+      { text: 'Mexico joined', href: 'https://www.eldiario.es/tecnologia/gobierno-suma-mexico-alianza-potencias-medias-impulsar-ia-alternativa-eeuu-china_1_13488471.html' },
+      { text: ', and proposed an ' },
       { text: 'Ibero-American Artificial Intelligence Alliance', href: 'https://www.infobae.com/america/agencias/2026/10/01/espana-impulsa-una-alianza-iberoamericana-sobre-ia-en-la-cumbre-regional-de-la-ocde-para-latinoamerica/' },
       { text: ' (sources in Spanish).' },
     ],

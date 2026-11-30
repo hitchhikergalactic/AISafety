@@ -13,7 +13,7 @@ La inteligencia artificial avanzada progresa más deprisa que nuestra capacidad 
 
 Creemos que el mundo hispanohablante, con más de 635 millones de hablantes y voz propia en Europa, en Iberoamérica, en África y en la ONU, es imprescindible en el esfuerzo global por evitar que la IA avanzada provoque una catástrofe, y que no puede participar en él de prestado.
 
-No es una preocupación solo nuestra: el ministro para la Transformación Digital, Óscar López, [propone una alianza con las potencias medias por una IA confiable](https://www.eleconomista.es/tecnologia/noticias/13921084/05/26/espana-propone-una-alianza-de-europa-con-potencias-medianas-para-crear-una-ia-confiable.html "Noticia de elEconomista") y ha defendido que España y México sean [«garantes del español frente al inglés o al chino»](https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_ministro/2026/09/05-09-26/050926NdP.%C3%93scar%20L%C3%B3pez%20UNAM.pdf "Nota de prensa del Ministerio para la Transformación Digital, 5 de septiembre de 2026") en los modelos de lenguaje de IA.
+No es una preocupación solo nuestra: el ministro para la Transformación Digital, Óscar López, [propuso en 2026 una alianza con las potencias medias por una IA confiable](https://www.eleconomista.es/tecnologia/noticias/13921084/05/26/espana-propone-una-alianza-de-europa-con-potencias-medianas-para-crear-una-ia-confiable.html "Noticia de elEconomista") y defendió que España y México fueran [«garantes del español frente al inglés o al chino»](https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_ministro/2026/09/05-09-26/050926NdP.%C3%93scar%20L%C3%B3pez%20UNAM.pdf "Nota de prensa del Ministerio para la Transformación Digital, 5 de septiembre de 2026") en los modelos de lenguaje de IA.
 
 <figure class="mapa-idioma">
 <img class="mapa-claro" src="/mapa-espanol-mundo-claro.webp" alt="Mapa del mundo que colorea el español como lengua oficial en España, Hispanoamérica y Guinea Ecuatorial, y como minoría importante o significativa en países como Estados Unidos, Canadá, Brasil, Marruecos y Australia." width="1600" height="821" loading="lazy" decoding="async">
@@ -37,7 +37,7 @@ En ese futuro, la seguridad de la IA avanzada no es una conversación ajena que 
 
 En julio de 2026, un panel de cuarenta científicos convocado por la ONU llegó a una conclusión inquietante: la ciencia no puede garantizar que la inteligencia artificial avanzada no cause daños catastróficos, porque sus capacidades crecen más deprisa que nuestra capacidad para entenderla y gobernarla. Como casi todo lo que importa en este campo, la advertencia se escribió en inglés.
 
-Mientras tanto, las decisiones que nos afectan se toman en español. España está creando un Instituto de Seguridad de la IA. La ONU celebrará en Nueva York, en mayo de 2027, la segunda sesión de su Diálogo Global sobre gobernanza de la IA, copresidido por El Salvador. Y de Ciudad de México a Madrid y Malabo, quienes preparan esas decisiones apenas encuentran en su lengua el conocimiento que necesitan para tomarlas bien: de los grandes informes internacionales solo existe en español el resumen.
+Mientras tanto, las decisiones que nos afectan se toman en español. España prevé crear un Instituto de Seguridad de la IA. La ONU celebrará en Nueva York, en mayo de 2027, la segunda sesión de su Diálogo Global sobre gobernanza de la IA, copresidido por El Salvador. Y de Ciudad de México a Madrid y Malabo, quienes preparan esas decisiones apenas encuentran en su lengua el conocimiento que necesitan para tomarlas bien: de los grandes informes internacionales solo existe en español el resumen.
 
 [iaS](/) nació en febrero de 2026 para cambiar eso. Empezó sin financiación, sin oficina y sin personal remunerado, con una idea sencilla: si el conocimiento existe en español y alguien lo pone delante de quien decide, las decisiones mejoran. Desde marzo de 2026 ha organizado 18 eventos, con 611 personas inscritas de más de 20 países, y reunió a 70 personas en su primer encuentro presencial, junto a BlueDot Impact, en la sede de Celonis en Madrid. Quienes asisten lo valoran con un 4,6 sobre 5, y una de cada tres personas vuelve.
 
@@ -46,6 +46,8 @@ Trabajamos por tres caminos a la vez, para que ninguno dependa de los demás:
 - **Conocimiento abierto en español**, que seguimos ampliando pase lo que pase.
 - **Formación y debate público**, junto a las universidades, la prensa, nuestra red en Buenos Aires, México y Colombia, y los cursos en español.
 - **Diálogo con las instituciones que deciden**: el Instituto de Seguridad de la IA, las Cortes y las posiciones españolas en la Unión Europea y en la ONU.
+
+iaS es independiente y no partidista: dialogamos con todos los grupos parlamentarios.
 
 Hasta octubre de 2027 construimos la base con nuestro equipo voluntario: traducciones, encuentros, una web con todo el material en abierto y aportaciones a consultas públicas. El paso siguiente, llevar ese respaldo a los despachos y a las redacciones, necesita personas dedicadas, y para eso buscamos apoyo.
 
