@@ -24,5 +24,18 @@
     "lugar": "Campus de la Ciutadella - UPF",
     "direccion": "Campus de la Ciutadella - UPF, Carrer de Ramon Trias Fargas, 25, 27, Sant Martí, 08005 Barcelona, España",
     "imagen": "https://images.lumacdn.com/uploads/0d/f0fc6581-ba91-4e28-a23b-728555b6779c.jpg"
+  },
+  {
+    "id": "evt-rc9JCyXBm4GzJ8g",
+    "nombre": "Agent Attribution Research Sprint — Barcelona",
+    "url": "https://luma.com/m002hlek",
+    "inicio": "2026-12-11T16:00:00.000Z",
+    "fin": "2026-12-13T17:00:00.000Z",
+    "zona": "Europe/Madrid",
+    "modalidad": "presencial",
+    "ciudad": "Barcelona",
+    "lugar": "Parque Tecnológico - Barcelona Activa",
+    "direccion": "Parque Tecnológico - Barcelona Activa, Parc Tecnològic, Carrer de Marie Curie, 8-14, Nou Barris, 08042 Barcelona, España",
+    "imagen": "https://images.lumacdn.com/uploads/fg/7112261a-863f-433b-9816-a790ce99174a.png"
   }
 ]
