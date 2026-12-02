@@ -1,19 +1,5 @@
 [
   {
-    "id": "evt-ryZg5jJ40Gqx7Tw",
-    "nombre": "Transitioning into AI safety under short timelines",
-    "url": "https://luma.com/2r92akos",
-    "inicio": "2026-12-01T18:00:00.000Z",
-    "fin": "2026-12-01T19:00:00.000Z",
-    "zona": "Europe/Madrid",
-    "modalidad": "en-linea",
-    "ciudad": null,
-    "lugar": null,
-    "direccion": null,
-    "imagen": "https://images.lumacdn.com/uploads/at/a7e8fccf-2058-4353-917a-8ced31f131eb.jpg",
-    "organizador": "AI Safety Barcelona"
-  },
-  {
     "id": "evt-ioU95fxGqRjA9gd",
     "nombre": "Spanish Speaking AI Safety MeetUp",
     "url": "https://luma.com/etu8pslk",
@@ -68,6 +54,20 @@
     "direccion": "Parque Tecnológico - Barcelona Activa, Parc Tecnològic, Carrer de Marie Curie, 8-14, Nou Barris, 08042 Barcelona, España",
     "imagen": "https://images.lumacdn.com/uploads/fg/7112261a-863f-433b-9816-a790ce99174a.png",
     "organizador": "AI Safety Barcelona"
+  },
+  {
+    "id": "evt-sIzJ3L2RsWqdlGh",
+    "nombre": "PauseAI En Español monthly online meeting",
+    "url": "https://luma.com/h0oxvvz9",
+    "inicio": "2026-12-13T19:00:00.000Z",
+    "fin": "2026-12-13T20:00:00.000Z",
+    "zona": "Europe/Madrid",
+    "modalidad": "en-linea",
+    "ciudad": null,
+    "lugar": null,
+    "direccion": null,
+    "imagen": "https://images.lumacdn.com/uploads/vm/8a36c28a-b9c1-43ff-9ae0-d67e2bd3e454.png",
+    "organizador": "PauseAI en Español"
   },
   {
     "id": "evt-EmCYTdLxEVRTehS",
