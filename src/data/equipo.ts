@@ -1,7 +1,6 @@
 import osmaniImg from '@assets/osmani.jpeg';
 import luciaImg from '@assets/equipo/lucia-kubusch.webp';
 import arantxaImg from '@assets/equipo/arantxa-amezua.webp';
-import andresImg from '@assets/equipo/andres-casas.webp';
 import gretelImg from '@assets/equipo/gretel-schaj.webp';
 import francaImg from '@assets/equipo/franca-velasco.webp';
 import eduardoImg from '@assets/equipo/eduardo-mignot.webp';
@@ -107,13 +106,6 @@ export const miembrosEquipo: MiembroEquipo[] = [
     linkedin: 'https://www.linkedin.com/in/arantxa-amezua-809137162/',
     foto: arantxaImg,
     grupo: 'coordinacion',
-  },
-  {
-    nombre: 'Andrés Casas',
-    cargo: { es: 'Voluntario', en: 'Volunteer' },
-    linkedin: 'https://www.linkedin.com/in/andrescasass/',
-    foto: andresImg,
-    grupo: 'voluntariado',
   },
   {
     nombre: 'Gretel Schaj',
