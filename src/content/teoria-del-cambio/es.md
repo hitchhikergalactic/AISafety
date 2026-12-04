@@ -14,11 +14,9 @@ Los laboratorios que desarrollan la IA más avanzada están en Estados Unidos, e
 
 España y los países hispanohablantes no desarrollan los modelos más avanzados, pero son potencias medias con voz propia allí donde se fijan las reglas: España en la Unión Europea, que ya cuenta con un reglamento de IA, y en Iberoamérica; México, Argentina, Colombia o Chile en sus regiones, y todos juntos, una veintena de Estados con voto en la ONU, donde El Salvador copreside el Diálogo Global. España [defendió en 2026 una alianza de potencias medias por una IA confiable](https://www.eleconomista.es/tecnologia/noticias/13921084/05/26/espana-propone-una-alianza-de-europa-con-potencias-medianas-para-crear-una-ia-confiable.html "Noticia de elEconomista").
 
-<figure class="video-doc">
-<video controls preload="none" playsinline poster="/video/potencias-medias-stewart-sanchez.webp" width="1280" height="720">
-<source src="/video/potencias-medias-stewart-sanchez-es.mp4" type="video/mp4">
-</video>
-<figcaption>El debate sobre las potencias medias, en la conversación pública: Jon Stewart y Pedro Sánchez en <em>The Weekly Show with Jon Stewart</em>. Subtítulos en español de iaS.</figcaption>
+<figure class="foto-doc">
+<img src="/asamblea-general-onu.webp" alt="Salón de la Asamblea General de las Naciones Unidas, en Nueva York, con las delegaciones en sus escaños" width="1600" height="900" loading="lazy" decoding="async">
+<figcaption>Asamblea General de las Naciones Unidas, en Nueva York. Foto: <a href="https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg">Basil D Soufi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es">CC BY-SA 3.0</a>.</figcaption>
 </figure>
 
 Una potencia media no compite por tener el modelo más grande: influye uniendo fuerzas con otras, poniendo condiciones de seguridad a quien quiera acceder a su mercado y llevando posiciones comunes a los foros internacionales. Para hacerlo bien necesita conocimiento propio sobre los riesgos más graves, en su lengua y al alcance de quien decide, y personas formadas para evaluarlos, que es lo que el propio Plan IA360 señala como el punto más débil de España. Ese es el hueco que cubre iaS.

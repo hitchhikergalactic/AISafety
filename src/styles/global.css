@@ -480,18 +480,18 @@ h5 {
 .doc-prose .mapa-significativa {
   --color-leyenda: color-mix(in srgb, var(--color-principal) 26%, transparent);
 }
-/* Vídeo dentro de un documento (Teoría del Cambio): alojado en la web, sin servicios de terceros; mismo ancho que el mapa */
-.doc-prose .video-doc {
+/* Foto dentro de un documento (Teoría del Cambio): alojada en la web, con su atribución en el pie; mismo ancho que el mapa */
+.doc-prose .foto-doc {
   margin-block: 2rem;
 }
-.doc-prose .video-doc video {
+.doc-prose .foto-doc img {
   display: block;
   width: 100%;
   height: auto;
   border-radius: var(--radius-anthro);
 }
 @media (min-width: 55rem) {
-  .doc-prose .video-doc {
+  .doc-prose .foto-doc {
     margin-inline: -6.5rem;
   }
 }
