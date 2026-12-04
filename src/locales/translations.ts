@@ -18,8 +18,8 @@ export const translations = {
       ctaEvents: "Ver próximos eventos",
       sponsoredBy: "Con el patrocinio de",
       // Portada: etiqueta, promesa y frase de datos ({eventos} y {personas} salen de las cifras de impacto)
-      eyebrow: "Hub de seguridad de la IA en español",
-      promesa: "Conocimiento en español sobre los riesgos más graves de la IA",
+      eyebrow: "Hub de seguridad de la IA",
+      promesa: "Conocimiento riguroso sobre los riesgos más graves de la IA",
       bajadaPortada: "Formamos, informamos y llevamos ese conocimiento a quienes deciden en España y en el mundo hispanohablante: {eventos} eventos y {personas} personas de más de 20 países desde marzo de 2026.",
     }, 
     // Portada: puertas de entrada según quién visita
