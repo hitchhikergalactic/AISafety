@@ -15,6 +15,7 @@ interface PaperData {
   keywords: string[];
   publishDate: Date;
   image?: string;
+  imageAlt?: string;
 }
 
 interface PaperEntry {
@@ -40,7 +41,8 @@ const GrillaBiblioteca: React.FC<GrillaBibliotecaProps> = ({ papers, lang, t }) 
                 summary,
                 writtenBy,
                 keywords,
-                image
+                image,
+                imageAlt
               } = paper.data;
 
               const paperImage = image || undefinedImgur.src || undefinedImgur;
@@ -77,7 +79,7 @@ const GrillaBiblioteca: React.FC<GrillaBibliotecaProps> = ({ papers, lang, t }) 
                     <div className="mb-4 overflow-hidden bg-neutral-100 dark:bg-neutral-900 aspect-[3/2] rounded-md">
                       <img 
                         src={paperImage} 
-                        alt={title}
+                        alt={imageAlt || title}
                         className="w-full h-full object-cover transition-all duration-700 group-hover:scale-105"
                       />
                     </div>
