@@ -49,7 +49,7 @@ Trabajamos por tres caminos a la vez, para que ninguno dependa de los demás:
 
 iaS es independiente y no partidista: dialogamos con todos los grupos parlamentarios.
 
-Hasta octubre de 2027 construimos la base con nuestro equipo voluntario: traducciones, encuentros, una web con todo el material en abierto y aportaciones a consultas públicas. El paso siguiente, llevar ese respaldo a los despachos y a las redacciones, necesita personas dedicadas, y para eso buscamos apoyo. Y si la IA avanzada llega antes de lo previsto, no esperaremos a 2028: daremos prioridad a informar en español a más gente y más deprisa, y a abrir el debate sobre cuándo hay que frenar su desarrollo.
+Hasta octubre de 2027 construimos la base con nuestro equipo voluntario: traducciones, encuentros, una web con todo el material en abierto y aportaciones a consultas públicas. El paso siguiente es llevar a escala lo que ya hacemos: informar en español a más gente y más deprisa, abrir el debate sobre si hay que frenar el desarrollo de la IA avanzada y llevar ese respaldo a los despachos y a las redacciones. Para eso necesitamos personas dedicadas, y buscamos apoyo.
 
 Nuestro objetivo para 2028 es que este conocimiento se use en español y que al menos una institución lo incorpore a sus decisiones, como contribución hispanohablante al esfuerzo global por evitar que la IA avanzada provoque una catástrofe.
 

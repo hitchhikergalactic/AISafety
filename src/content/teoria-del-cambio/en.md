@@ -36,7 +36,7 @@ We work along three paths that do not depend on one another:
 ## The change we seek
 
 - Until October 2027, with our volunteer team, we build the foundations: open knowledge, events, a website and contributions to public consultations.
-- With funding, we bring on staff to take that support into government offices and newsrooms.
+- With funding, we scale up what we already do: informing more people in Spanish, faster, opening the debate on whether the development of advanced AI should slow down, and taking that support into government offices and newsrooms.
 - In 2028, the knowledge is used in Spanish and at least one institution builds serious risks into its decisions.
 - In the long term, we help reduce the risk of advanced AI causing a catastrophe. Our share of that global outcome cannot be measured, but every step towards it can.
 
@@ -55,7 +55,7 @@ This theory rests on four assumptions that we test rather than take for granted:
 1. **That language is a real barrier.** People preparing decisions in the Spanish-speaking world stop using knowledge about the most serious risks when it only exists in English, and it is not just a matter of preference.
 2. **That Spain has room to influence.** Its positions carry weight in the European Union and at the UN when they rest on solid knowledge and on alliances with other middle powers.
 3. **That safeguards reduce risk.** Safety requirements in Spain and the European Union make the development of advanced AI safer, rather than pushing it to countries with fewer requirements.
-4. **That there is time.** This plan looks to 2028. If advanced AI arrives sooner, as some of the field's leading experts now warn, we will not wait: we will prioritize informing more people in Spanish, faster, and opening the debate on when its development should slow down.
+4. **That there is time.** This plan looks to 2028. If advanced AI arrives sooner, as leading researchers such as Paul Christiano now warn, we will not wait: we will prioritize informing more people in Spanish, faster, and opening the debate on whether its development should slow down.
 
 If any of them proves false, we will change course and say so in our public review.
 

@@ -49,7 +49,7 @@ We work along three paths at once, so that none depends on the others:
 
 iaS is independent and non-partisan: we engage with every parliamentary group.
 
-Until October 2027 we are building the foundations with our volunteer team: translations, events, a website with all the material openly available, and contributions to public consultations. The next step, bringing that support into government offices and newsrooms, needs dedicated people, and that is why we are seeking support. And if advanced AI arrives sooner than expected, we will not wait for 2028: we will prioritize informing more people in Spanish, faster, and opening the debate on when its development should slow down.
+Until October 2027 we are building the foundations with our volunteer team: translations, events, a website with all the material openly available, and contributions to public consultations. The next step is to scale up what we already do: informing more people in Spanish, faster, opening the debate on whether the development of advanced AI should slow down, and bringing that support into government offices and newsrooms. That needs dedicated people, and that is why we are seeking support.
 
 Our goal for 2028 is for this knowledge to be used in Spanish and for at least one institution to build it into its decisions, as a Spanish-speaking contribution to the global effort to prevent advanced AI from causing a catastrophe.
 
