@@ -15,11 +15,13 @@ interface PaperData {
   writtenBy: string;
   authorBio?: string; // Campo opcional para la mini bio
   translatedBy?: string;
+  translatedByUrl?: string;
   originalPaperUrl: string;
   traslationPaperUrl: string;
   keywords: string[];
   publishDate: Date;
   image?: string;
+  imageAlt?: string;
   translationNote?: string;
   summaryNote?: string;
 }
@@ -45,12 +47,14 @@ const DetallePaperWrapper: React.FC<DetallePaperWrapperProps> = ({ lang, paper, 
     writtenBy,
     authorBio,
     translatedBy,
+    translatedByUrl,
     originalPaperUrl,
     traslationPaperUrl,
     translationNote,
     summaryNote,
     keywords,
-    image
+    image,
+    imageAlt
   } = paper.data;
 
   const openModal = () => {
@@ -119,7 +123,10 @@ const DetallePaperWrapper: React.FC<DetallePaperWrapperProps> = ({ lang, paper, 
                   </div>
                   {translatedBy && (
                     <p className="!font-sans m-0 leading-snug pt-1">
-                      <strong>{t.biblioteca.translatedBy}:</strong> {translatedBy}
+                      <strong>{t.biblioteca.translatedBy}:</strong>{' '}
+                      {translatedByUrl ? (
+                        <a href={translatedByUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-principal">{translatedBy}</a>
+                      ) : translatedBy}
                     </p>
                   )}
                 </div>
@@ -135,7 +142,7 @@ const DetallePaperWrapper: React.FC<DetallePaperWrapperProps> = ({ lang, paper, 
                     <div className="w-full overflow-hidden rounded-md border border-neutral-200 dark:border-neutral-800">
                       <img
                         src={paperImage}
-                        alt={title}
+                        alt={imageAlt || title}
                         className="w-full aspect-[3/2] object-cover object-center"
                         loading="lazy"
                       />

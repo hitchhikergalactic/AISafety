@@ -17,6 +17,8 @@ const papersCollection = defineCollection({
     keywords: z.array(z.string()).default([]),
     publishDate: z.string().or(z.date()).transform((val) => new Date(val)),
     image: z.string().optional(),
+    imageAlt: z.string().optional(),
+    translatedByUrl: z.string().url().optional(),
   }),
 });
 
@@ -36,6 +38,8 @@ const papersEnCollection = defineCollection({
     keywords: z.array(z.string()).default([]),
     publishDate: z.string().or(z.date()).transform((val) => new Date(val)),
     image: z.string().optional(),
+    imageAlt: z.string().optional(),
+    translatedByUrl: z.string().url().optional(),
   }),
 });
 
