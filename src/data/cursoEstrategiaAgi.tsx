@@ -13,22 +13,81 @@ export const empezarYaCurso = {
   url: 'https://altruismoeficaz.net/colecciones/estrategia-para-la-iag',
 } as const;
 
+// Testimonios: el cargo va con sus palabras exactas (titular de LinkedIn). La sección solo se muestra
+// cuando al menos uno tiene `cita`; mientras estén vacías no se ve nada en la web.
+export const cursoTestimonios: {
+  nombre: string;
+  cargo: string;
+  linkedin: string;
+  cita: { es: string; en: string };
+}[] = [
+  {
+    nombre: 'Silvia Santano',
+    cargo: 'AI Safety Researcher | Technical AI Governance | Software Engineer',
+    linkedin: 'https://www.linkedin.com/in/silviasantano/',
+    cita: { es: '', en: '' },
+  },
+  {
+    nombre: 'Dani Lupión',
+    cargo: 'Principal Software Engineer at The Workshop - Inventors of Play',
+    linkedin: 'https://www.linkedin.com/in/dani-lupion/',
+    cita: { es: '', en: '' },
+  },
+];
+
+// Organizaciones donde trabajan quienes se formaron con BlueDot Impact (bluedot.org/courses/agi-strategy,
+// «Our alumni work at»). La cifra de 1500 sale de bluedot.org: «1,500+ alumni now work in the field».
+export const cursoOrganizacionesAlumni = {
+  es: ['Anthropic', 'Google DeepMind', 'OpenAI', 'AI Security Institute (Reino Unido)', 'Comisión Europea', 'Naciones Unidas', 'OTAN', 'RAND', 'Centre for the Governance of AI', 'Apollo Research', 'METR', 'SecureBio', 'Coefficient Giving'],
+  en: ['Anthropic', 'Google DeepMind', 'OpenAI', 'UK AI Security Institute', 'European Commission', 'United Nations', 'NATO', 'RAND', 'Centre for the Governance of AI', 'Apollo Research', 'METR', 'SecureBio', 'Coefficient Giving'],
+} as const;
+
+// Personas formadas por BlueDot Impact, tal como aparecen en bluedot.org/alumni (nombre, cargo y enlace de LinkedIn
+// copiados de esa página; citas traducidas del original en inglés). Son de BlueDot, no de la cohorte de iaS.
+export const cursoAlumniBlueDot = {
+  citas: [
+    {
+      nombre: 'Alejandro Tlaie Boria',
+      cargo: 'Senior Technical Product Manager, AI Oversight, OpenMined',
+      linkedin: 'https://www.linkedin.com/in/alejandro-tlaie/',
+      cita: {
+        es: 'Quería ver si dar el salto tenía sentido para mí, viniendo de un perfil técnico. Unas semanas después estoy haciendo entrevistas para puestos en este campo, con la ilusión de haber descubierto un campo nuevo en el que de verdad siento que puedo aportar.',
+        en: 'I wanted to explore whether a pivot was suitable for me, coming from a technical background. Some weeks after, I am currently interviewing for position in this space, excited to have discovered a whole new exciting field, where I actually feel like I can contribute!',
+      },
+    },
+    {
+      nombre: 'Giovanna Jaramillo Gutierrez',
+      cargo: 'Technology Specialist AI Safety, EU AI Office',
+      linkedin: 'https://www.linkedin.com/in/giovanna-jaramillogutierrez/',
+      cita: {
+        es: 'El curso de gobernanza de la IA da una base sólida en las dimensiones técnicas, éticas y geopolíticas de los riesgos de la IA de frontera: justo el tipo de contenido estructurado y de calidad que necesitamos para preparar a quienes hacen política, investigan o trabajan en el sector ante los retos que vienen.',
+        en: 'The AI governance course offers a solid grounding in the technical, ethical, and geopolitical dimensions of frontier AI risks, exactly the kind of structured, high-quality content we need more of to prepare policymakers, researchers, and practitioners for the challenges ahead.',
+      },
+    },
+  ],
+  otros: [
+    { nombre: 'Juan Felipe Ceron Uribe', cargo: 'AI Alignment Research Engineer, OpenAI', linkedin: 'https://www.linkedin.com/in/juan-felipe-ceron-uribe/' },
+    { nombre: 'Felix Moronta', cargo: 'International Centre for Genetic Engineering & Biotechnology', linkedin: 'https://www.linkedin.com/in/morontafelix/' },
+  ],
+};
+
 export const cursoEstrategiaAgiContent = {
   es: {
-    eyebrow: 'FORMACIÓN',
-    pageTitle: 'Curso de Estrategia ante la Inteligencia Artificial General',
+    eyebrow: 'Curso de Estrategia ante la IA General',
+    // El título promete lo que te llevas; el nombre del curso va encima, como antetítulo
+    pageTitle: 'Entiende qué está en juego con la IA General y sal con un plan para actuar',
     // Frase de entrada con enlace: el texto de «link» es el que se enlaza a «href»
     heroText: {
-      before: 'Programa especializado en estrategia de Inteligencia Artificial General organizado por **iaS** y basado en el currículo de ',
+      before: 'Cinco semanas para entender cómo avanza la IA, qué puede salir bien y qué puede salir mal, y qué se puede hacer para orientarla hacia un futuro mejor. Lo organiza **iaS** con el currículo de ',
       link: 'BlueDot Impact',
       href: 'https://bluedot.org/courses/agi-strategy',
       after: '.',
     },
-    // Ficha de la cohorte bajo el título: fechas y formato a la vista, con la inscripción a un clic
+    chips: ['Gratis', 'En línea', 'En español', '5 semanas, unas 5 h a la semana', 'Sin requisitos técnicos'],
     cohortDates: 'Del 11 de enero al 14 de febrero de 2027',
-    cohortFormat: ['En línea', '5 semanas', 'unas 5 h a la semana'],
+    deadline: 'Inscripciones hasta el 13 de diciembre',
     heroCta: 'Inscríbete',
-    inPersonNote: 'Esta primera cohorte será **en línea**, del **11 de enero al 14 de febrero de 2027**.',
+    ctaHint: 'Formulario de 5 minutos. Sabrás si tienes plaza antes del 21 de diciembre.',
     // Párrafo con enlace: el texto de «link» es el que se enlaza a «href»
     startNowNote: {
       before: '¿Quieres empezar ya? Lee en español ',
@@ -36,55 +95,96 @@ export const cursoEstrategiaAgiContent = {
       href: 'https://altruismoeficaz.net/colecciones/estrategia-para-la-iag',
       after: ', traducidas por Altruismo Eficaz.',
     },
-    formatNote: 'Cinco semanas, unas cinco horas por semana: unas tres horas de lectura y ejercicios por tu cuenta y una sesión en grupo de dos horas, en línea, para debatir el contenido.',
-    formTitle: 'Inscripción AGI Strategy',
-    formDescription: 'Completa el formulario para reservar tu plaza en esta primera cohorte.',
-    formButtonLabel: 'Abrir formulario',
-    formNote: 'Se abrirá en una nueva pestaña.',
-    whyTitle: '¿Para quién es este curso?',
-    whyText: 'El curso es una introducción profunda a lo que está pasando con el desarrollo de la inteligencia artificial, qué resultados positivos y negativos podrían surgir, y qué se puede hacer para orientar la inteligencia artificial hacia futuros mejores. \nEste curso está pensado para personas con experiencia en política, seguridad, operaciones o ingeniería que quieran redirigir sus habilidades; para quienes desarrollan roles técnicos de seguridad o gobernanza y quieren la visión estratégica; y también para quienes son nuevos en el campo de la seguridad de la inteligencia artificial y quieren hacer acciones que generan con un gran impacto. Si no estás seguro de cumplir con los perfiles mencionados, recomendamos aplicar igual,  porque cohortes recientes también han incluido docentes, abogados, ingenieros y organizadores sociales.',
-    listTitle: 'Qué encontrarás',
-    items: [
-      'Una visión general de cómo se está desarrollando la IA',
-      'Los riesgos y oportunidades de distintos resultados futuros',
-      'Cómo orientar la IA hacia mejores escenarios',
-      'Un marco estratégico para actuar con impacto',
+    beneficiosTitle: 'Qué te llevas',
+    beneficios: [
+      { titulo: 'Entender el panorama', texto: 'Qué impulsa el progreso de la IA, hacia dónde puede ir y por qué vías podría causar daños graves.' },
+      { titulo: 'Debatir con otras personas', texto: 'Cada semana, dos horas de debate en grupo con gente de perfiles muy distintos que se toma en serio el problema.' },
+      { titulo: 'Salir con un plan', texto: 'La última semana eliges un área, profundizas en ella y preparas tu propio plan para contribuir.' },
     ],
+    alumniCitasTitle: 'Lo que cuentan personas formadas por BlueDot',
+    alumniOtrosTitle: 'También se formaron con BlueDot:',
+    alumniTitle: 'Más de 1500 personas formadas por BlueDot Impact trabajan hoy en el campo, en organizaciones como:',
+    paraQuienTitle: '¿Para quién es?',
+    perfiles: [
+      { titulo: 'Tienes experiencia profesional', texto: 'Vienes de la política, la seguridad, las operaciones o la ingeniería y quieres reorientar lo que sabes hacia la seguridad de la IA.' },
+      { titulo: 'Vas hacia la investigación o la gobernanza', texto: 'Te preparas para un puesto técnico o de gobernanza y quieres tener antes la visión estratégica.' },
+      { titulo: 'Acabas de llegar al campo', texto: 'No tienes experiencia en el tema, pero quieres dar pasos que tengan un impacto real.' },
+    ],
+    noEncajas: '¿Dudas de si encajas? Inscríbete de todos modos: en cohortes recientes de BlueDot hubo gente de la docencia, el derecho, la ingeniería y la organización social.',
+    comoTitle: 'Cómo funciona',
+    pasos: [
+      { etiqueta: 'Paso 1', titulo: 'Inscríbete en 5 minutos', texto: 'Rellena el formulario antes del 13 de diciembre. Sabrás si tienes plaza antes del 21 de diciembre, con tiempo para organizarte.' },
+      { etiqueta: 'Paso 2', titulo: 'Cinco semanas en línea', texto: 'Del 11 de enero al 14 de febrero de 2027. Cada semana, unas tres horas de lectura y ejercicios a tu ritmo y una sesión en grupo de dos horas, en línea, para debatir el contenido.' },
+      { etiqueta: 'Paso 3', titulo: 'Y después', texto: 'Terminas con un plan propio y con los siguientes pasos que propone el curso: cursos para profundizar y programas a los que presentarte.' },
+    ],
+    temarioTitle: 'Temario',
+    semanaLabel: 'Semana',
+    unidades: [
+      { titulo: 'La carrera hacia la IA General', texto: 'Qué está en juego, qué futuro queremos y por qué cuesta tanto que los distintos actores se coordinen.' },
+      { titulo: 'Qué impulsa el progreso de la IA', texto: 'De qué depende el avance, qué pueden hacer ya los sistemas más capaces y cómo podría acelerarse.' },
+      { titulo: 'Vías hacia el daño', texto: 'Pérdida de control, autoritarismo y uso indebido en biología.' },
+      { titulo: 'Estrategias para la transición', texto: 'El reto técnico, cómo gobernar la transición, a qué ritmo avanzar y las principales objeciones.' },
+      { titulo: 'Empieza a contribuir', texto: 'Eliges un área, profundizas en ella y haces tu plan.' },
+    ],
+    testimoniosTitle: 'Qué dicen quienes lo hicieron',
+    bandaTitle: 'Curso de Estrategia ante la IA General',
+    bandaTexto: ['Gratis y en línea', 'Inscripciones hasta el 13 de diciembre'],
     note: '**BlueDot Impact** es el principal acelerador de talento para una IA segura, y desde **iaS** somos referente en seguridad de la inteligencia artificial en español, formando y acompañando a profesionales en la orientación de sus carreras y apoyando proyectos dedicados a construir una IA más segura.',
   },
   en: {
-    eyebrow: 'TRAINING',
-    pageTitle: 'AGI Strategy Course',
+    eyebrow: 'AGI Strategy Course',
+    pageTitle: 'Understand what is at stake with AGI and leave with a plan to act',
     heroText: {
-      before: 'Specialized program on Artificial General Intelligence (AGI) strategy, organized by **iaS** and based on the ',
+      before: 'Five weeks to understand how AI is advancing, what could go well and what could go wrong, and what can be done to steer it toward a better future. Run by **iaS** using the ',
       link: 'BlueDot Impact',
       href: 'https://bluedot.org/courses/agi-strategy',
       after: ' curriculum.',
     },
+    chips: ['Free', 'Online', 'In Spanish', '5 weeks, about 5 h per week', 'No technical background needed'],
     cohortDates: 'January 11 to February 14, 2027',
-    cohortFormat: ['Online', '5 weeks', 'about 5 h per week'],
+    deadline: 'Apply by December 13',
     heroCta: 'Apply',
-    inPersonNote: 'This first cohort will be **online**, from **January 11 to February 14, 2027**.',
+    ctaHint: '5-minute form. You will know whether you have a place before December 21.',
     startNowNote: {
       before: 'If you want to get started now, BlueDot Impact offers ',
       link: 'The Future of AI',
       href: 'https://bluedot.org/courses/future-of-ai',
       after: ', a free, self-paced course that takes about two hours and requires no application.',
     },
-    formatNote: 'Five weeks, about five hours per week: around three hours of reading and written exercises on your own, plus a two-hour online group session to discuss the content.',
-    formTitle: 'Register AGI Strategy',
-    formDescription: 'Complete the form to reserve your place in this first cohort.',
-    formButtonLabel: 'Open form',
-    formNote: 'It will open in a new tab.',
-    whyTitle: 'Who is this course for?',
-    whyText: 'This course is a deep dive into what is happening in the development of artificial intelligence, what positive and negative outcomes could emerge, and what can be done to steer AI toward better futures.\nIt is designed for people with experience in policy, safety, operations, or engineering who want to redirect their skills; for those moving into technical safety or governance roles who want strategic insight; and for newcomers to AI safety who want to take action with high impact. If you are unsure whether you fit the profiles mentioned above, we still encourage you to apply, because recent cohorts have included teachers, lawyers, engineers, and grassroots organizers.',
-    listTitle: 'What you will find',
-    items: [
-      'An overview of how AI is being developed',
-      'The risks and opportunities of different future outcomes',
-      'How to steer AI toward better scenarios',
-      'A strategic framework to act with impact',
+    beneficiosTitle: 'What you get',
+    beneficios: [
+      { titulo: 'Understand the landscape', texto: 'What drives AI progress, where it could go, and the pathways through which it could cause serious harm.' },
+      { titulo: 'Discuss with others', texto: 'Every week, a two-hour group discussion with people from very different backgrounds who take the problem seriously.' },
+      { titulo: 'Leave with a plan', texto: 'In the final week you choose an area, go deep into it, and build your own plan to contribute.' },
     ],
+    alumniCitasTitle: 'What people trained by BlueDot say',
+    alumniOtrosTitle: 'Also trained by BlueDot:',
+    alumniTitle: 'More than 1,500 people trained by BlueDot Impact now work in the field, at organizations such as:',
+    paraQuienTitle: 'Who is it for?',
+    perfiles: [
+      { titulo: 'You have professional experience', texto: 'You come from policy, security, operations, or engineering and want to redirect your skills toward AI safety.' },
+      { titulo: 'You are heading into research or governance', texto: 'You are preparing for a technical or governance role and want the strategic picture first.' },
+      { titulo: 'You are new to the field', texto: 'You have no background in the topic, but you want to take steps that have real impact.' },
+    ],
+    noEncajas: 'Not sure you fit? Apply anyway: recent BlueDot cohorts have included teachers, lawyers, engineers, and grassroots organizers.',
+    comoTitle: 'How it works',
+    pasos: [
+      { etiqueta: 'Step 1', titulo: 'Apply in 5 minutes', texto: 'Fill in the form by December 13. You will know whether you have a place before December 21, with time to get organized.' },
+      { etiqueta: 'Step 2', titulo: 'Five weeks online', texto: 'January 11 to February 14, 2027. Each week, about three hours of reading and exercises at your own pace, plus a two-hour online group session to discuss the content.' },
+      { etiqueta: 'Step 3', titulo: 'And then', texto: 'You finish with your own plan and the next steps the course suggests: deeper-dive courses and programs to apply to.' },
+    ],
+    temarioTitle: 'Curriculum',
+    semanaLabel: 'Week',
+    unidades: [
+      { titulo: 'The race to AGI', texto: 'What is at stake, what future we want, and why coordination between actors is so hard.' },
+      { titulo: 'Drivers of AI progress', texto: 'What progress depends on, what the most capable systems can already do, and how it could accelerate.' },
+      { titulo: 'Pathways to harm', texto: 'Loss of control, authoritarianism, and biological misuse.' },
+      { titulo: 'Strategies for the transition', texto: 'The technical challenge, governing the transition, pacing, and the main objections.' },
+      { titulo: 'Start contributing', texto: 'You choose an area, go deep into it, and make your plan.' },
+    ],
+    testimoniosTitle: 'What participants say',
+    bandaTitle: 'AGI Strategy Course',
+    bandaTexto: ['Free and online', 'Apply by December 13'],
     note: '**BlueDot Impact** is the leading talent accelerator for safe AI, and from **iaS** we are a reference point in AI safety in Spanish—training and supporting professionals in shaping their careers and backing projects dedicated to building safer AI.',
   },
 } as const;
