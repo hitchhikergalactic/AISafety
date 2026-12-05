@@ -32,8 +32,6 @@ export const queEsLaSeguridadDeLaIaContent = {
       'inteligencia artificial general',
       'jailbreak',
       'gobernanza',
-      'Plan IA360',
-      'Instituto de Seguridad de la IA',
     ],
   },
 } as const;

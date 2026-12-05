@@ -24,7 +24,7 @@ Imaginamos un futuro cercano en el que:
 
 - quien prepara una decisión en un ministerio de Madrid, en las Cortes o en una delegación ante la ONU encuentra en español, completo y revisado, el conocimiento de referencia sobre los riesgos de la IA avanzada;
 - una periodista de Ciudad de México o un estudiante de Malabo pueden formarse en seguridad de la IA sin que el idioma sea una barrera, y su talento se suma al campo;
-- el Instituto de Seguridad de la IA de España incluye la pérdida de control en sus evaluaciones, y los países hispanohablantes llevan los riesgos catastróficos a sus posiciones en la Unión Europea y en la ONU;
+- quien evalúe en España los modelos más avanzados incluye la pérdida de control en sus evaluaciones, y los países hispanohablantes llevan los riesgos catastróficos a sus posiciones en la Unión Europea y en la ONU;
 - el debate público en español trata estos riesgos con rigor, sin alarmismo ni ciencia ficción.
 
 En ese futuro, la seguridad de la IA avanzada no es una conversación ajena que nos llega tarde y traducida, sino un esfuerzo en el que el mundo hispanohablante participa con conocimiento, talento e instituciones propias. Trabajamos para que empiece a hacerse realidad en 2028.
@@ -35,7 +35,7 @@ En ese futuro, la seguridad de la IA avanzada no es una conversación ajena que 
 
 En julio de 2026, un panel de cuarenta científicos convocado por la ONU llegó a una conclusión inquietante: la ciencia no puede garantizar que la inteligencia artificial avanzada no cause daños catastróficos, porque sus capacidades crecen más deprisa que nuestra capacidad para entenderla y gobernarla. Como casi todo lo que importa en este campo, la advertencia se escribió en inglés.
 
-Mientras tanto, las decisiones que nos afectan se toman en español. El Gobierno saliente previó crear un Instituto de Seguridad de la IA, y el que salga de las elecciones del 29 de noviembre de 2026 decidirá si sigue adelante. La ONU celebrará en Nueva York, en mayo de 2027, la segunda sesión de su Diálogo Global sobre gobernanza de la IA, copresidido por El Salvador. Y de Ciudad de México a Madrid y Malabo, quienes preparan esas decisiones apenas encuentran en su lengua el conocimiento que necesitan para tomarlas bien: de los grandes informes internacionales solo existe en español el resumen.
+Mientras tanto, las decisiones que nos afectan se toman en español. La ONU celebrará en Nueva York, en mayo de 2027, la segunda sesión de su Diálogo Global sobre gobernanza de la IA, copresidido por El Salvador. Y de Ciudad de México a Madrid y Malabo, quienes preparan esas decisiones apenas encuentran en su lengua el conocimiento que necesitan para tomarlas bien: de los grandes informes internacionales solo existe en español el resumen.
 
 [iaS](/) nació en febrero de 2026 para cambiar eso. Empezó sin financiación, sin oficina y sin personal remunerado, con una idea sencilla: si el conocimiento existe en español y alguien lo pone delante de quien decide, las decisiones mejoran. Desde marzo de 2026 ha organizado 18 eventos, con 611 personas inscritas de más de 20 países, y reunió a 70 personas en su primer encuentro presencial, junto a BlueDot Impact, en la sede de Celonis en Madrid. Quienes asisten lo valoran con un 4,6 sobre 5, y una de cada tres personas vuelve.
 

@@ -24,7 +24,7 @@ We imagine a near future in which:
 
 - someone preparing a decision in a ministry in Madrid, in the Spanish Parliament or in a delegation to the UN finds, in Spanish, complete and reviewed, the reference knowledge on the risks of advanced AI;
 - a journalist in Mexico City or a student in Malabo can train in AI safety without language being a barrier, and their talent joins the field;
-- Spain's AI Safety Institute includes loss of control in its evaluations, and Spanish-speaking countries bring catastrophic risks into their positions in the European Union and at the UN;
+- whoever evaluates the most advanced models in Spain includes loss of control in their evaluations, and Spanish-speaking countries bring catastrophic risks into their positions in the European Union and at the UN;
 - public debate in Spanish treats these risks rigorously, without alarmism or science fiction.
 
 In that future, advanced AI safety is not someone else's conversation that reaches us late and in translation, but an effort in which the Spanish-speaking world takes part with its own knowledge, talent and institutions. We are working for it to begin becoming reality in 2028.
@@ -35,7 +35,7 @@ In that future, advanced AI safety is not someone else's conversation that reach
 
 In July 2026, a panel of forty scientists convened by the UN reached a troubling conclusion: science cannot guarantee that advanced artificial intelligence will not cause catastrophic harm, because its capabilities are growing faster than our ability to understand and govern it. Like almost everything that matters in this field, the warning was written in English.
 
-Meanwhile, the decisions that affect us are made in Spanish. Spain's outgoing government planned an AI Safety Institute, and the one formed after the general election of 29 November 2026 will decide whether to go ahead with it. In May 2027, the UN will hold in New York the second session of its Global Dialogue on AI Governance, co-chaired by El Salvador. And from Mexico City to Madrid and Malabo, those preparing these decisions can barely find in their own language the knowledge they need to make them well: of the major international reports, only the summary exists in Spanish.
+Meanwhile, the decisions that affect us are made in Spanish. In May 2027, the UN will hold in New York the second session of its Global Dialogue on AI Governance, co-chaired by El Salvador. And from Mexico City to Madrid and Malabo, those preparing these decisions can barely find in their own language the knowledge they need to make them well: of the major international reports, only the summary exists in Spanish.
 
 [iaS](/en) was founded in February 2026 to change that. It started with no funding, no office and no paid staff, and with a simple idea: if the knowledge exists in Spanish and someone puts it in front of decision-makers, decisions improve. Since March 2026 it has organized 18 events, with 611 people registered from more than 20 countries, and brought together 70 people at its first in-person event, with BlueDot Impact, at Celonis's offices in Madrid. Attendees rate it 4.6 out of 5, and one in three comes back.
 

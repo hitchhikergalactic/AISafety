@@ -76,11 +76,11 @@ No hace falta que suscribas lo que pide. Muchos investigadores serios creen que 
 
 ## En España y en el mundo hispanohablante
 
-Casi todo lo que se sabe sobre estos riesgos se estudia y se debate en inglés, y de los grandes informes internacionales solo existe en español el resumen. Mientras tanto, en el mundo hispanohablante se toman decisiones que durarán años. El [Plan IA360](https://www.lamoncloa.gob.es/presidente/actividades/Documents/2026/20260920%20Plan%20IA360.pdf "Plan IA360, Presidencia del Gobierno (PDF)") que presentó en septiembre de 2026 el Gobierno saliente hacía de la seguridad «la condición del despliegue» y preveía crear dentro de la AESIA un Instituto de Seguridad de la IA que evaluaría los modelos más avanzados antes y después de que lleguen al mercado, informaría periódicamente de sus capacidades y riesgos y prepararía protocolos ante incidentes causados por modelos o agentes avanzados. El Gobierno que salga de las elecciones del 29 de noviembre de 2026 decidirá si sigue adelante, y de esa decisión depende que los riesgos que describe esta página pasen a ser trabajo de una institución española. A eso se suman la aplicación del reglamento de IA de la Unión Europea y las posiciones ante el Diálogo Global de la ONU de mayo de 2027.
+Casi todo lo que se sabe sobre estos riesgos se estudia y se debate en inglés, y de los grandes informes internacionales solo existe en español el resumen. Mientras tanto, en el mundo hispanohablante se toman decisiones que durarán años. Entre ellas, la aplicación del reglamento de IA de la Unión Europea y las posiciones ante el Diálogo Global de la ONU de mayo de 2027.
 
 El mundo hispanohablante no desarrolla los modelos más avanzados, pero tiene voto allí donde se fijan las reglas: España en la Unión Europea, y una veintena de Estados en la ONU, donde El Salvador copreside el Diálogo Global.
 
-Para que esas decisiones tengan en cuenta los riesgos de esta página, el público y quienes deciden tienen que conocerlos en su lengua y a tiempo, y hacen falta personas formadas para evaluarlos, que es lo que el propio Plan IA360 señalaba como el punto más débil de España: el talento especializado, en el puesto 23 del mundo. Ese es el trabajo de iaS, como contamos en nuestra [Teoría del Cambio](/teoria-del-cambio).
+Para que esas decisiones tengan en cuenta los riesgos de esta página, el público y quienes deciden tienen que conocerlos en su lengua y a tiempo, y hacen falta personas formadas para evaluarlos. Ese es el trabajo de iaS, como contamos en nuestra [Teoría del Cambio](/teoria-del-cambio).
 
 ## Para seguir leyendo
 

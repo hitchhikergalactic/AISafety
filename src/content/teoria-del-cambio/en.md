@@ -6,7 +6,7 @@ canonical: https://aisafety.es/en/theory-of-change
 
 ## The problem
 
-The labs developing the most advanced AI are in the United States, the United Kingdom and China, and almost everything known about its most serious risks is studied and debated in English: of the major international reports, only the summary exists in Spanish. Meanwhile, the Spanish-speaking world is making decisions that will last for years, such as the future of the AI Safety Institute planned in the outgoing Spanish government's [IA360 Plan](https://www.lamoncloa.gob.es/presidente/actividades/Documents/2026/20260920%20Plan%20IA360.pdf "IA360 Plan, Spanish Prime Minister's Office (PDF, in Spanish)"), which would evaluate the most advanced models before and after they reach the market, or the positions for the UN Global Dialogue in May 2027, and those preparing them can barely find that knowledge in their own language.
+The labs developing the most advanced AI are in the United States, the United Kingdom and China, and almost everything known about its most serious risks is studied and debated in English: of the major international reports, only the summary exists in Spanish. Meanwhile, the Spanish-speaking world is making decisions that will last for years, such as the application of the European Union's AI regulation or the positions for the UN Global Dialogue in May 2027, and those preparing them can barely find that knowledge in their own language.
 
 ---
 

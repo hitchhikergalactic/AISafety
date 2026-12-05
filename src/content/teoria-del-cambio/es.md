@@ -6,7 +6,7 @@ canonical: https://aisafety.es/teoria-del-cambio
 
 ## El problema
 
-Los laboratorios que desarrollan la IA más avanzada están en Estados Unidos, el Reino Unido y China, y casi todo lo que se sabe sobre sus riesgos más graves se estudia y se debate en inglés: de los grandes informes internacionales solo existe en español el resumen. Mientras tanto, en el mundo hispanohablante se están tomando decisiones que durarán años, como el futuro del Instituto de Seguridad de la IA previsto en el [Plan IA360](https://www.lamoncloa.gob.es/presidente/actividades/Documents/2026/20260920%20Plan%20IA360.pdf "Plan IA360, Presidencia del Gobierno (PDF)"), del Gobierno saliente, que evaluaría los modelos más avanzados antes y después de llegar al mercado, o las posiciones ante el Diálogo Global de la ONU de mayo de 2027, y quienes las preparan apenas encuentran ese conocimiento en su lengua.
+Los laboratorios que desarrollan la IA más avanzada están en Estados Unidos, el Reino Unido y China, y casi todo lo que se sabe sobre sus riesgos más graves se estudia y se debate en inglés: de los grandes informes internacionales solo existe en español el resumen. Mientras tanto, en el mundo hispanohablante se están tomando decisiones que durarán años, como la aplicación del reglamento de IA de la Unión Europea o las posiciones ante el Diálogo Global de la ONU de mayo de 2027, y quienes las preparan apenas encuentran ese conocimiento en su lengua.
 
 ---
 
