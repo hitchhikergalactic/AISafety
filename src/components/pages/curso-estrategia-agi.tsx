@@ -9,7 +9,8 @@ import {
   cursoAlumniBlueDot,
 } from '@data/cursoEstrategiaAgi';
 import { parseText } from '@utils/parseText';
-import { ArrowUpRight, Gift, Monitor, Languages, CalendarDays, Clock, Users } from 'lucide-react';
+import { translations } from '@locales/translations';
+import { ArrowUpRight, Pause, Play, Gift, Monitor, Languages, CalendarDays, Clock, Users } from 'lucide-react';
 import fotoPortada from '../../assets/madrid/primer-evento-publico.webp';
 
 // Formulario de inscripción a la cohorte (Jotform)
@@ -59,6 +60,8 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
   const content = cursoEstrategiaAgiContent[lang];
   const [showModal, setShowModal] = useState(false);
   const testimonios = cursoTestimonios.filter((t) => t.cita[lang]);
+  const [logosPausados, setLogosPausados] = useState(false);
+  const textosLogos = translations[lang].speakersOrgs;
 
   return (
     <>
@@ -136,16 +139,37 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
         <section className="bg-secundarios-gray dark:bg-white/5 py-16 md:py-20">
           <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-8">
             <p className="text-center font-sans text-lg text-secundarios-dark dark:text-secundarios-light mb-10 text-balance">{content.alumniTitle}</p>
-            <ul className="flex flex-wrap justify-center items-center gap-x-10 gap-y-8">
-              {cursoLogosAlumni.map((logo) => {
-                const nombre = typeof logo.nombre === 'string' ? logo.nombre : logo.nombre[lang];
-                return (
-                  <li key={nombre} className="rounded-lg dark:bg-secundarios-light px-2 py-1">
-                    <img src={logo.src} alt={nombre} title={nombre} loading="lazy" className="h-8 md:h-10 w-auto max-w-[10rem] object-contain grayscale opacity-80 mix-blend-multiply dark:mix-blend-normal" />
-                  </li>
-                );
-              })}
-            </ul>
+            {/* Cinta continua, la misma que la franja de ponentes de la portada y el Seminario (.franja-logos en global.css):
+                la lista va dos veces y la segunda copia se oculta a los lectores de pantalla. Sin loading="lazy": los logos
+                entran en pantalla por la animación, no por el scroll. */}
+            <div className={`franja-logos${logosPausados ? ' is-paused' : ''}`}>
+              <ul className="franja-logos-pista items-center" aria-label={content.alumniTitle} style={{ '--franja-duracion': `${cursoLogosAlumni.length * 3}s` } as React.CSSProperties}>
+                {[false, true].map((copia) =>
+                  cursoLogosAlumni.map((logo) => {
+                    const nombre = typeof logo.nombre === 'string' ? logo.nombre : logo.nombre[lang];
+                    return (
+                      <li key={`${copia ? 'b' : 'a'}-${nombre}`} aria-hidden={copia || undefined} className="shrink-0 px-6 md:px-8">
+                        <span className="flex items-center rounded-lg dark:bg-secundarios-light px-2 py-1">
+                          <img src={logo.src} alt={copia ? '' : nombre} title={nombre} decoding="async" className="h-8 md:h-10 w-auto max-w-[10rem] object-contain grayscale opacity-80 mix-blend-multiply dark:mix-blend-normal" />
+                        </span>
+                      </li>
+                    );
+                  })
+                )}
+              </ul>
+            </div>
+            {/* El movimiento continuo debe poder detenerse (WCAG 2.2.2) */}
+            <div className="mt-6 text-center">
+              <button
+                type="button"
+                onClick={() => setLogosPausados((v) => !v)}
+                aria-pressed={logosPausados}
+                className="inline-flex items-center gap-1.5 rounded-full border border-secundarios-dark/20 dark:border-secundarios-light/30 px-3 py-1 font-sans text-xs font-semibold text-secundarios-dark dark:text-secundarios-light hover:border-principal hover:text-principal transition-colors"
+              >
+                {logosPausados ? <Play size={14} aria-hidden="true" /> : <Pause size={14} aria-hidden="true" />}
+                {logosPausados ? textosLogos.play : textosLogos.pause}
+              </button>
+            </div>
           </div>
         </section>
 
