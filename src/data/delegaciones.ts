@@ -639,7 +639,7 @@ export const delegacionBarcelonaContent = {
     whatTitle: 'Qué hacen',
     what: [
       { title: 'Entender el campo', text: 'Talleres con contexto técnico y de gobernanza, clubes de lectura y presentaciones de artículos, sin requisitos previos.' },
-      { title: 'Conocer a la gente', text: 'Eventos abiertos en Barcelona y contacto con quienes ya trabajan en esto, aquí y en laboratorios e instituciones de fuera.' },
+      { title: 'Conocer a otras personas', text: 'Eventos abiertos en Barcelona y contacto con quienes ya trabajan en esto, aquí y en laboratorios e instituciones de fuera.' },
       { title: 'Hacer trabajo útil', text: 'Hackatones de un fin de semana para pasar de leer sobre seguridad de la IA a producir algo propio, con mentores a mano.' },
     ],
     linkTitle: 'Parte de iaS',

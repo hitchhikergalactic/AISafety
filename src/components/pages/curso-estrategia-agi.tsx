@@ -10,14 +10,14 @@ import {
   cursoAlumniBlueDot,
 } from '@data/cursoEstrategiaAgi';
 import { parseText } from '@utils/parseText';
-import { ArrowUpRight, Gift, Monitor, Languages, CalendarDays, Clock, Users } from 'lucide-react';
+import { ArrowUpRight, BookOpen, Gift, Monitor, Languages, CalendarDays, Clock, Users } from 'lucide-react';
 import fotoPortada from '../../assets/madrid/primer-evento-publico.webp';
 
 // Formulario de inscripción a la cohorte (Jotform)
 const FORMULARIO = 'https://form.jotform.com/262144003863046';
 
 // Un icono por etiqueta de la franja naranja, en el mismo orden que `chips`
-const ICONOS_CHIPS = [Gift, Monitor, Languages, CalendarDays, Clock, Users];
+const ICONOS_CHIPS = [Gift, Monitor, Languages, CalendarDays, Clock, BookOpen, Users];
 
 type Language = 'es' | 'en';
 

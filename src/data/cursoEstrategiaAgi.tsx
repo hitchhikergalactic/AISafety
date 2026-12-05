@@ -138,7 +138,8 @@ export const cursoEstrategiaAgiContent = {
       href: 'https://bluedot.org/courses/agi-strategy',
       after: '.',
     },
-    chips: ['Gratis', 'En línea', 'En español', '5 semanas', 'Unas 5 h a la semana', 'Sin requisitos técnicos'],
+    // La única cita fija es la reunión semanal de 2 h; las lecturas se hacen cuando cada cual quiera (no poner «5 h a la semana»: suena a 5 h fijas)
+    chips: ['Gratis', 'En línea', 'En español', '5 semanas', 'Una reunión de 2 h a la semana', 'Lecturas a tu ritmo', 'Sin requisitos técnicos'],
     // Tarjeta de la portada, junto al título
     heroCard: 'Un curso gratuito de cinco semanas, en línea y en español, para entender la estrategia ante la IA General y salir con un plan propio para contribuir.',
     heroCardMeta: 'Del 11 de enero al 14 de febrero de 2027',
@@ -171,7 +172,7 @@ export const cursoEstrategiaAgiContent = {
     comoTitle: 'Cómo funciona',
     pasos: [
       { etiqueta: 'Paso 1', titulo: 'Inscríbete en 5 minutos', texto: 'Rellena el formulario antes del 13 de diciembre. Sabrás si tienes plaza antes del 21 de diciembre, con tiempo para organizarte.' },
-      { etiqueta: 'Paso 2', titulo: 'Cinco semanas en línea', texto: 'Del 11 de enero al 14 de febrero de 2027. Cada semana, unas tres horas de lectura y ejercicios a tu ritmo y una sesión en grupo de dos horas, en línea, para debatir el contenido.' },
+      { etiqueta: 'Paso 2', titulo: 'Cinco semanas en línea', texto: 'Del 11 de enero al 14 de febrero de 2027. La única cita fija es una reunión en grupo de dos horas a la semana, en línea, para debatir el contenido. Las lecturas y los ejercicios, unas tres horas, los haces a tu ritmo, cuando te venga bien.' },
       { etiqueta: 'Paso 3', titulo: 'Y después', texto: 'Terminas con un plan propio y con los siguientes pasos que propone el curso: cursos para profundizar y programas a los que presentarte.' },
     ],
     temarioTitle: 'Temario',
@@ -197,7 +198,7 @@ export const cursoEstrategiaAgiContent = {
       href: 'https://bluedot.org/courses/agi-strategy',
       after: ' curriculum.',
     },
-    chips: ['Free', 'Online', 'In Spanish', '5 weeks', 'About 5 h per week', 'No technical background needed'],
+    chips: ['Free', 'Online', 'In Spanish', '5 weeks', 'One 2-hour meeting a week', 'Readings at your own pace', 'No technical background needed'],
     heroCard: 'A free five-week course, online and in Spanish, to understand AGI strategy and leave with your own plan to contribute.',
     heroCardMeta: 'January 11 to February 14, 2027',
     heroCtaPlazo: 'Apply by December 13',
@@ -228,7 +229,7 @@ export const cursoEstrategiaAgiContent = {
     comoTitle: 'How it works',
     pasos: [
       { etiqueta: 'Step 1', titulo: 'Apply in 5 minutes', texto: 'Fill in the form by December 13. You will know whether you have a place before December 21, with time to get organized.' },
-      { etiqueta: 'Step 2', titulo: 'Five weeks online', texto: 'January 11 to February 14, 2027. Each week, about three hours of reading and exercises at your own pace, plus a two-hour online group session to discuss the content.' },
+      { etiqueta: 'Step 2', titulo: 'Five weeks online', texto: 'January 11 to February 14, 2027. The only fixed commitment is a two-hour online group meeting each week to discuss the content. The readings and exercises, about three hours, you do at your own pace, whenever suits you.' },
       { etiqueta: 'Step 3', titulo: 'And then', texto: 'You finish with your own plan and the next steps the course suggests: deeper-dive courses and programs to apply to.' },
     ],
     temarioTitle: 'Curriculum',
