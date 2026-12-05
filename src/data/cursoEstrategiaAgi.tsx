@@ -1,18 +1,21 @@
+import openaiSimbolo from '@assets/ponentes/openai.webp';
+import anthropicSimbolo from '@assets/curso/simbolos/anthropic.webp';
+import deepmindSimbolo from '@assets/curso/simbolos/deepmind.webp';
+import aisiSimbolo from '@assets/curso/simbolos/aisi.webp';
+import comisionSimbolo from '@assets/curso/simbolos/comision-europea.webp';
+import onuSimbolo from '@assets/curso/simbolos/onu.webp';
+import otanSimbolo from '@assets/curso/simbolos/otan.webp';
+import govaiSimbolo from '@assets/curso/simbolos/govai.webp';
+import randSimbolo from '@assets/curso/simbolos/rand.webp';
+import apolloSimbolo from '@assets/curso/simbolos/apollo.webp';
+import metrSimbolo from '@assets/curso/simbolos/metr.webp';
+import securebioSimbolo from '@assets/curso/simbolos/securebio.webp';
+import coefficientSimbolo from '@assets/curso/simbolos/coefficient-giving.webp';
 import silviaImg from '@assets/equipo/silvia-santano.webp';
 import tlaieImg from '@assets/curso/alumni/tlaie.webp';
 import jaramilloImg from '@assets/curso/alumni/jaramillo.webp';
 import ceronImg from '@assets/curso/alumni/ceron.webp';
 import morontaImg from '@assets/curso/alumni/moronta.webp';
-import anthropicLogo from '@assets/curso/logos/anthropic.svg';
-import deepmindLogo from '@assets/curso/logos/deepmind.svg';
-import openaiLogo from '@assets/curso/logos/openai.svg';
-import aisiLogo from '@assets/curso/logos/aisi.webp';
-import onuLogo from '@assets/curso/logos/un.webp';
-import otanLogo from '@assets/curso/logos/nato.webp';
-import apolloLogo from '@assets/curso/logos/apollo.svg';
-import metrLogo from '@assets/curso/logos/metr.svg';
-import securebioLogo from '@assets/curso/logos/securebio.webp';
-import coefficientLogo from '@assets/curso/logos/coefficient-giving.webp';
 
 export const cursoEstrategiaAgiNavLabels = {
   es: 'Curso Estrategia AGI',
@@ -53,21 +56,42 @@ export const cursoTestimonios: {
   },
 ];
 
-// Logos de organizaciones donde trabajan personas formadas por BlueDot Impact (bluedot.org/courses/agi-strategy,
-// «Our alumni work at»; archivos descargados de esa página). La cifra de 1500 sale de bluedot.org:
-// «1,500+ alumni now work in the field». GovAI, RAND y la Comisión Europea se quedaron fuera: su logo no se lee en pequeño sobre fondo claro.
-export const cursoLogosAlumni = [
-  { nombre: 'Anthropic', src: anthropicLogo.src },
-  { nombre: 'Google DeepMind', src: deepmindLogo.src },
-  { nombre: 'OpenAI', src: openaiLogo.src },
-  { nombre: 'AI Security Institute', src: aisiLogo.src },
-  { nombre: { es: 'Naciones Unidas', en: 'United Nations' }, src: onuLogo.src },
-  { nombre: { es: 'OTAN', en: 'NATO' }, src: otanLogo.src },
-  { nombre: 'Apollo Research', src: apolloLogo.src },
-  { nombre: 'METR', src: metrLogo.src },
-  { nombre: 'SecureBio', src: securebioLogo.src },
-  { nombre: 'Coefficient Giving', src: coefficientLogo.src },
-];
+// Organizaciones donde trabajan personas formadas por BlueDot Impact (bluedot.org/courses/agi-strategy, «Our alumni
+// work at»). Van en la misma cinta que los ponentes (FranjaPonentes): símbolo de 160 × 160 sacado del icono de la web
+// de cada organización; ONU y OTAN, de su emblema en Wikimedia Commons. La cifra de 1500 sale de bluedot.org:
+// «1,500+ alumni now work in the field».
+export const cursoOrganizacionesAlumni = {
+  es: [
+    { nombre: 'Anthropic', logo: anthropicSimbolo },
+    { nombre: 'Google DeepMind', logo: deepmindSimbolo },
+    { nombre: 'OpenAI', logo: openaiSimbolo },
+    { nombre: 'AI Security Institute', logo: aisiSimbolo },
+    { nombre: 'Comisión Europea', logo: comisionSimbolo },
+    { nombre: 'Naciones Unidas', logo: onuSimbolo },
+    { nombre: 'OTAN', logo: otanSimbolo },
+    { nombre: 'RAND', logo: randSimbolo },
+    { nombre: 'Centre for the Governance of AI', logo: govaiSimbolo },
+    { nombre: 'Apollo Research', logo: apolloSimbolo },
+    { nombre: 'METR', logo: metrSimbolo },
+    { nombre: 'SecureBio', logo: securebioSimbolo },
+    { nombre: 'Coefficient Giving', logo: coefficientSimbolo },
+  ],
+  en: [
+    { nombre: 'Anthropic', logo: anthropicSimbolo },
+    { nombre: 'Google DeepMind', logo: deepmindSimbolo },
+    { nombre: 'OpenAI', logo: openaiSimbolo },
+    { nombre: 'AI Security Institute', logo: aisiSimbolo },
+    { nombre: 'European Commission', logo: comisionSimbolo },
+    { nombre: 'United Nations', logo: onuSimbolo },
+    { nombre: 'NATO', logo: otanSimbolo },
+    { nombre: 'RAND', logo: randSimbolo },
+    { nombre: 'Centre for the Governance of AI', logo: govaiSimbolo },
+    { nombre: 'Apollo Research', logo: apolloSimbolo },
+    { nombre: 'METR', logo: metrSimbolo },
+    { nombre: 'SecureBio', logo: securebioSimbolo },
+    { nombre: 'Coefficient Giving', logo: coefficientSimbolo },
+  ],
+};
 
 // Personas formadas por BlueDot Impact, tal como aparecen en bluedot.org/alumni (nombre, cargo y enlace de LinkedIn
 // copiados de esa página; citas traducidas del original en inglés). Son de BlueDot, no de la cohorte de iaS.

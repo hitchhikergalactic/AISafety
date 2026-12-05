@@ -13,12 +13,15 @@ interface FranjaPonentesProps {
     portada?: boolean;
     // Dentro de la franja de credibilidad bajo la cabecera: sin título propio (lo pone la franja), logos en gris y más bajos
     enFranja?: boolean;
+    // Otra lista de organizaciones con su título (p. ej., dónde trabajan quienes se formaron con BlueDot, en el curso)
+    organizaciones?: { nombre: string; logo: ImageMetadata }[];
+    titulo?: string;
 }
 
-const FranjaPonentes: React.FC<FranjaPonentesProps> = ({ lang, portada = false, enFranja = false }) => {
+const FranjaPonentes: React.FC<FranjaPonentesProps> = ({ lang, portada = false, enFranja = false, organizaciones: lista, titulo }) => {
     const t = translations[lang].speakersOrgs;
     const [pausada, setPausada] = useState(false);
-    const organizaciones = organizacionesPonentes.filter((o) => !(portada || enFranja) || o.enPortada !== false);
+    const organizaciones = lista ?? organizacionesPonentes.filter((o) => !(portada || enFranja) || o.enPortada !== false);
 
     // La segunda copia solo sirve para que la cinta no se corte: se oculta a los lectores de pantalla.
     // Sin loading="lazy": los logos entran en pantalla por la animación, no por el scroll, y el navegador no los cargaba
@@ -67,7 +70,7 @@ const FranjaPonentes: React.FC<FranjaPonentesProps> = ({ lang, portada = false, 
 
     return (
         <div className="text-center">
-            <p className={`!font-sans font-semibold !mb-6 text-secundarios-dark dark:text-secundarios-light ${portada ? 'text-left !text-xl md:!text-2xl' : '!text-base md:!text-lg'}`}>{t.title}</p>
+            <p className={`!font-sans font-semibold !mb-6 text-secundarios-dark dark:text-secundarios-light ${portada ? 'text-left !text-xl md:!text-2xl' : '!text-base md:!text-lg'}`}>{titulo ?? t.title}</p>
             <div className={`franja-logos${pausada ? ' is-paused' : ''}`}>
                 <ul className="franja-logos-pista" style={{ '--franja-duracion': `${organizaciones.length * 2.5}s` } as React.CSSProperties}>
                     {elementos(false)}
