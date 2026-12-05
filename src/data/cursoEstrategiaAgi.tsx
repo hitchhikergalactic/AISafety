@@ -155,7 +155,7 @@ export const cursoEstrategiaAgiContent = {
     beneficiosTitle: 'Qué te llevas',
     beneficios: [
       { titulo: 'Entender el panorama', texto: 'Qué impulsa el progreso de la IA, hacia dónde puede ir y por qué vías podría causar daños graves.' },
-      { titulo: 'Debatir con otras personas', texto: 'Cada semana, dos horas de debate en grupo con gente de perfiles muy distintos que se toma en serio el problema.' },
+      { titulo: 'Debatir con otras personas', texto: 'Cada semana, dos horas de debate en grupo con personas de perfiles muy distintos que se toman en serio el problema.' },
       { titulo: 'Salir con un plan', texto: 'La última semana eliges un área, profundizas en ella y preparas tu propio plan para contribuir.' },
     ],
     alumniTitle: 'Más de 1500 personas formadas por BlueDot Impact trabajan hoy en el campo, en organizaciones como:',
@@ -167,7 +167,7 @@ export const cursoEstrategiaAgiContent = {
       { titulo: 'Vas hacia la investigación o la gobernanza', texto: 'Te preparas para un puesto técnico o de gobernanza y quieres tener antes la visión estratégica.' },
       { titulo: 'Acabas de llegar al campo', texto: 'No tienes experiencia en el tema, pero quieres dar pasos que tengan un impacto real.' },
     ],
-    noEncajas: '¿Dudas de si encajas? Inscríbete de todos modos: en cohortes recientes de BlueDot ha habido gente de la docencia, el derecho, la ingeniería y la organización social.',
+    noEncajas: '¿Dudas de si encajas? Inscríbete de todos modos: en cohortes recientes de BlueDot ha habido personas de la docencia, el derecho, la ingeniería y la organización social.',
     comoTitle: 'Cómo funciona',
     pasos: [
       { etiqueta: 'Paso 1', titulo: 'Inscríbete en 5 minutos', texto: 'Rellena el formulario antes del 13 de diciembre. Sabrás si tienes plaza antes del 21 de diciembre, con tiempo para organizarte.' },

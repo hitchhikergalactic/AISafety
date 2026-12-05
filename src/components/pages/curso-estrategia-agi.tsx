@@ -37,13 +37,13 @@ const BotonInscripcion: React.FC<{ texto: string }> = ({ texto }) => (
   </a>
 );
 
-// Tres columnas separadas por líneas finas, sin cajas (como «Qué te llevas» y «¿Para quién es?»)
+// Tres columnas separadas por líneas finas, sin cajas; por debajo de 1024 px van una bajo otra (en tableta, tres columnas parten los títulos palabra a palabra) (como «Qué te llevas» y «¿Para quién es?»)
 const Columnas: React.FC<{ items: readonly { titulo: string; texto: string }[] }> = ({ items }) => (
-  <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-0">
+  <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-0">
     {items.map((item, i) => (
       <div
         key={item.titulo}
-        className={`md:px-8 ${i > 0 ? 'border-t md:border-t-0 md:border-l border-secundarios-dark/20 dark:border-white/20 pt-8 md:pt-0' : 'md:pl-0'}`}
+        className={`lg:px-8 ${i > 0 ? 'border-t lg:border-t-0 lg:border-l border-secundarios-dark/20 dark:border-white/20 pt-8 lg:pt-0' : 'lg:pl-0'}`}
       >
         <div className="font-sans font-bold text-2xl md:text-3xl leading-tight mb-3 text-secundarios-dark dark:text-secundarios-light">
           {item.titulo}
@@ -79,7 +79,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
           />
           <div className="absolute inset-0 -z-10 bg-gradient-to-r from-secundarios-dark/95 via-secundarios-dark/80 to-secundarios-dark/50" aria-hidden="true" />
 
-          <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-8 pt-16 md:pt-24 pb-14 md:pb-20 grid grid-cols-1 lg:grid-cols-[1fr_24rem] gap-10 lg:gap-16 items-end">
+          <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-8 pt-16 md:pt-24 pb-14 md:pb-20 grid grid-cols-1 xl:grid-cols-[1fr_24rem] gap-10 xl:gap-16 items-end">
             <div>
               <h5 className="mb-4 uppercase !text-white/90">{content.eyebrow}</h5>
               <h1 className="como-h2 mb-6 leading-tight tracking-tight text-balance !text-white">{content.pageTitle}</h1>
