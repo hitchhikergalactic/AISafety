@@ -12,14 +12,14 @@ The labs developing the most advanced AI are in the United States, the United Ki
 
 ## Why Spain and the Spanish-speaking world
 
-Spain and the Spanish-speaking countries do not develop the most advanced models, but they are middle powers with a voice of their own where the rules are set: Spain in the European Union, which already has an AI regulation, and in Ibero-America; Mexico, Argentina, Colombia or Chile in their regions; and, together, some twenty states with a vote at the UN, where El Salvador co-chairs the Global Dialogue. In 2026, Spain [championed an alliance of middle powers for trustworthy AI](https://www.eleconomista.es/tecnologia/noticias/13921084/05/26/espana-propone-una-alianza-de-europa-con-potencias-medianas-para-crear-una-ia-confiable.html "elEconomista article, in Spanish").
+More than 635 million people speak Spanish, and almost none of them can find, in their own language and with rigor, what is known about the most serious risks of advanced AI. And the Spanish-speaking world has a vote where the rules are set: Spain in the European Union, which already has an AI regulation, and some twenty states at the UN, where El Salvador co-chairs the Global Dialogue.
 
 <figure class="foto-doc">
 <img src="/asamblea-general-onu.webp" alt="The United Nations General Assembly Hall in New York, with delegations in their seats" width="1600" height="900" loading="lazy" decoding="async">
 <figcaption>United Nations General Assembly, New York. Photo: <a href="https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg">Basil D Soufi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en">CC BY-SA 3.0</a>.</figcaption>
 </figure>
 
-A middle power does not compete to have the biggest model: it gains influence by joining forces with others, setting safety conditions for anyone who wants access to its market and bringing common positions to international forums. To do this well it needs its own knowledge of the most serious risks, in its own language and within reach of decision-makers, and trained people to evaluate them, which the IA360 Plan itself identifies as Spain's weakest point. That is the gap iaS fills.
+For those decisions to take the most serious risks into account, the public and decision-makers need to know about them in their own language and in time. That is the gap iaS fills.
 
 ---
 
@@ -44,7 +44,7 @@ We work along three paths that do not depend on one another:
 
 ## Why we believe it works
 
-There is demand: 18 AI safety events in Spanish since March 2026, 611 people registered from more than 20 countries, 70 people at our first in-person event, a rating of 4.6 out of 5, and one in three attendees coming back. It has to be done well, because machine translation helps but still fails on specialist terminology. And the time is now: the role of middle powers in AI safety is under debate, with proposals for them to [join forces ahead of the Geneva summit in June 2027](https://www.project-syndicate.org/commentary/middle-powers-must-lead-ai-safety-frontier-development-by-gordon-laforge-1-and-robert-c-orr-2026-10 "Gordon LaForge and Robert C. Orr, Project Syndicate").
+There is demand: 18 AI safety events in Spanish since March 2026, 611 people registered from more than 20 countries, 70 people at our first in-person event, a rating of 4.6 out of 5, and one in three attendees coming back. It has to be done well, because machine translation helps but still fails on specialist terminology. And the time is now: decisions on advanced AI are being made in these months, in the European Union and at the UN.
 
 ---
 
@@ -53,7 +53,7 @@ There is demand: 18 AI safety events in Spanish since March 2026, 611 people reg
 This theory rests on four assumptions that we test rather than take for granted:
 
 1. **That language is a real barrier.** People preparing decisions in the Spanish-speaking world stop using knowledge about the most serious risks when it only exists in English, and it is not just a matter of preference.
-2. **That Spain has room to influence.** Its positions carry weight in the European Union and at the UN when they rest on solid knowledge and on alliances with other middle powers.
+2. **That informing works.** When the public and decision-makers know about the most serious risks, they take them into account in public debate, in the European Union and at the UN.
 3. **That safeguards reduce risk.** Safety requirements in Spain and the European Union make the development of advanced AI safer, rather than pushing it to countries with fewer requirements.
 4. **That there is time.** This plan looks to 2028. If advanced AI arrives sooner, as leading researchers such as Paul Christiano now warn, we will not wait: we will prioritize informing more people in Spanish, faster, and opening the debate on whether its development should slow down.
 

@@ -12,14 +12,14 @@ Los laboratorios que desarrollan la IA más avanzada están en Estados Unidos, e
 
 ## Por qué España y el mundo hispanohablante
 
-España y los países hispanohablantes no desarrollan los modelos más avanzados, pero son potencias medias con voz propia allí donde se fijan las reglas: España en la Unión Europea, que ya cuenta con un reglamento de IA, y en Iberoamérica; México, Argentina, Colombia o Chile en sus regiones, y todos juntos, una veintena de Estados con voto en la ONU, donde El Salvador copreside el Diálogo Global. España [defendió en 2026 una alianza de potencias medias por una IA confiable](https://www.eleconomista.es/tecnologia/noticias/13921084/05/26/espana-propone-una-alianza-de-europa-con-potencias-medianas-para-crear-una-ia-confiable.html "Noticia de elEconomista").
+Más de 635 millones de personas hablan español, y casi ninguna encuentra en su lengua, con rigor, lo que se sabe sobre los riesgos más graves de la IA avanzada. Y el mundo hispanohablante tiene voto allí donde se fijan las reglas: España en la Unión Europea, que ya cuenta con un reglamento de IA, y una veintena de Estados en la ONU, donde El Salvador copreside el Diálogo Global.
 
 <figure class="foto-doc">
 <img src="/asamblea-general-onu.webp" alt="Salón de la Asamblea General de las Naciones Unidas, en Nueva York, con las delegaciones en sus escaños" width="1600" height="900" loading="lazy" decoding="async">
 <figcaption>Asamblea General de las Naciones Unidas, en Nueva York. Foto: <a href="https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg">Basil D Soufi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es">CC BY-SA 3.0</a>.</figcaption>
 </figure>
 
-Una potencia media no compite por tener el modelo más grande: influye uniendo fuerzas con otras, poniendo condiciones de seguridad a quien quiera acceder a su mercado y llevando posiciones comunes a los foros internacionales. Para hacerlo bien necesita conocimiento propio sobre los riesgos más graves, en su lengua y al alcance de quien decide, y personas formadas para evaluarlos, que es lo que el propio Plan IA360 señala como el punto más débil de España. Ese es el hueco que cubre iaS.
+Para que esas decisiones tengan en cuenta los riesgos más graves, el público y quienes deciden tienen que conocerlos en su lengua y a tiempo. Ese es el hueco que cubre iaS.
 
 ---
 
@@ -44,7 +44,7 @@ Trabajamos por tres caminos que no dependen unos de otros:
 
 ## Por qué creemos que funciona
 
-Hay demanda: 18 eventos de seguridad de la IA en español desde marzo de 2026, 611 personas inscritas de más de 20 países, 70 personas en nuestro primer encuentro presencial, una valoración de 4,6 sobre 5 y una de cada tres personas que vuelve. Hace falta hacerlo bien, porque la traducción automática ayuda pero sigue fallando en la terminología especializada. Y el momento es ahora: el papel de las potencias medias en la seguridad de la IA se está debatiendo, con propuestas para que [unan fuerzas antes de la cumbre de Ginebra de junio de 2027](https://www.project-syndicate.org/commentary/middle-powers-must-lead-ai-safety-frontier-development-by-gordon-laforge-1-and-robert-c-orr-2026-10/spanish "Gordon LaForge y Robert C. Orr, «Las potencias intermedias pueden liderar la seguridad en materia de IA», Project Syndicate").
+Hay demanda: 18 eventos de seguridad de la IA en español desde marzo de 2026, 611 personas inscritas de más de 20 países, 70 personas en nuestro primer encuentro presencial, una valoración de 4,6 sobre 5 y una de cada tres personas que vuelve. Hace falta hacerlo bien, porque la traducción automática ayuda pero sigue fallando en la terminología especializada. Y el momento es ahora: las decisiones sobre la IA avanzada se están tomando estos meses, en la Unión Europea y en la ONU.
 
 ---
 
@@ -53,7 +53,7 @@ Hay demanda: 18 eventos de seguridad de la IA en español desde marzo de 2026, 6
 Esta teoría se apoya en cuatro supuestos que ponemos a prueba, no que damos por hechos:
 
 1. **Que el idioma sea una barrera real.** Quien prepara las decisiones en el mundo hispanohablante deja de usar el conocimiento sobre los riesgos más graves cuando solo existe en inglés, y no es solo una cuestión de preferencia.
-2. **Que España tenga margen para influir.** Sus posiciones pesan en la Unión Europea y en la ONU cuando se apoyan en conocimiento sólido y en alianzas con otras potencias medias.
+2. **Que informar sirva.** Cuando el público y quienes deciden conocen los riesgos más graves, los tienen en cuenta en el debate público, en la Unión Europea y en la ONU.
 3. **Que las salvaguardas reduzcan el riesgo.** Las exigencias de seguridad en España y en la Unión Europea hacen más seguro el desarrollo de la IA avanzada, en lugar de llevarlo a países con menos exigencias.
 4. **Que haya tiempo.** Este plan mira a 2028. Si la IA avanzada llega antes, como ya advierten investigadores de referencia como Paul Christiano, no esperaremos: daremos prioridad a informar en español, a más gente y más deprisa, y a abrir el debate sobre si hay que frenar su desarrollo.
 
