@@ -12,7 +12,7 @@ Los laboratorios que desarrollan la IA más avanzada están en Estados Unidos, e
 
 ## Por qué España y el mundo hispanohablante
 
-Unos 640 millones de personas hablan español, y casi ninguna encuentra en su lengua, con rigor, lo que se sabe sobre los riesgos más graves de la IA avanzada. Y el mundo hispanohablante tiene voto allí donde se fijan las reglas: España en la Unión Europea, que ya cuenta con un reglamento de IA, y una veintena de Estados en la ONU, donde El Salvador copreside el Diálogo Global.
+650 millones de personas hablan español, y casi ninguna encuentra en su lengua, con rigor, lo que se sabe sobre los riesgos más graves de la IA avanzada. Y el mundo hispanohablante tiene voto allí donde se fijan las reglas: España en la Unión Europea, que ya cuenta con un reglamento de IA, y una veintena de Estados en la ONU, donde El Salvador copreside el Diálogo Global.
 
 <figure class="foto-doc">
 <img src="/asamblea-general-onu.webp" alt="Salón de la Asamblea General de las Naciones Unidas, en Nueva York, con las delegaciones en sus escaños" width="1600" height="900" loading="lazy" decoding="async">

@@ -12,7 +12,7 @@ The labs developing the most advanced AI are in the United States, the United Ki
 
 ## Why Spain and the Spanish-speaking world
 
-Some 640 million people speak Spanish, and almost none of them can find, in their own language and with rigor, what is known about the most serious risks of advanced AI. And the Spanish-speaking world has a vote where the rules are set: Spain in the European Union, which already has an AI regulation, and some twenty states at the UN, where El Salvador co-chairs the Global Dialogue.
+650 million people speak Spanish, and almost none of them can find, in their own language and with rigor, what is known about the most serious risks of advanced AI. And the Spanish-speaking world has a vote where the rules are set: Spain in the European Union, which already has an AI regulation, and some twenty states at the UN, where El Salvador co-chairs the Global Dialogue.
 
 <figure class="foto-doc">
 <img src="/asamblea-general-onu.webp" alt="The United Nations General Assembly Hall in New York, with delegations in their seats" width="1600" height="900" loading="lazy" decoding="async">

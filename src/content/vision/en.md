@@ -11,7 +11,7 @@ description: "Vision and summary of Inteligencia Artificial Segura (iaS): refere
 
 Advanced artificial intelligence is progressing faster than our ability to understand and govern it. The decisions that will determine whether its most serious risks, from loss of control to catastrophic harm, are kept in check are being made now, and almost all the knowledge needed to make them well is written in English.
 
-We believe that the Spanish-speaking world, with more than 640 million speakers and its own voice in Europe, Ibero-America, Africa and the United Nations, is essential to the global effort to prevent advanced AI from causing a catastrophe, and that it cannot take part in that effort on borrowed terms.
+We believe that the Spanish-speaking world, with 650 million speakers and its own voice in Europe, Ibero-America, Africa and the United Nations, is essential to the global effort to prevent advanced AI from causing a catastrophe, and that it cannot take part in that effort on borrowed terms.
 
 <figure class="mapa-idioma">
 <img class="mapa-claro" src="/mapa-espanol-mundo-claro.webp" alt="World map showing Spanish as an official language in Spain, Latin America and Equatorial Guinea, and as an important or significant minority language in countries such as the United States, Canada, Brazil, Morocco and Australia." width="1600" height="821" loading="lazy" decoding="async">
