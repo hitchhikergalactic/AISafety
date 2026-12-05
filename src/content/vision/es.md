@@ -11,7 +11,7 @@ description: "Visión y resumen de Inteligencia Artificial Segura (iaS): conocim
 
 La inteligencia artificial avanzada progresa más deprisa que nuestra capacidad para entenderla y gobernarla. Las decisiones que determinarán si sus riesgos más graves, desde la pérdida de control hasta los daños catastróficos, se mantienen bajo control se están tomando ahora, y casi todo el conocimiento necesario para tomarlas bien está escrito en inglés.
 
-Creemos que el mundo hispanohablante, con más de 635 millones de hablantes y voz propia en Europa, en Iberoamérica, en África y en la ONU, es imprescindible en el esfuerzo global por evitar que la IA avanzada provoque una catástrofe, y que no puede participar en él de prestado.
+Creemos que el mundo hispanohablante, con más de 640 millones de hablantes y voz propia en Europa, en Iberoamérica, en África y en la ONU, es imprescindible en el esfuerzo global por evitar que la IA avanzada provoque una catástrofe, y que no puede participar en él de prestado.
 
 <figure class="mapa-idioma">
 <img class="mapa-claro" src="/mapa-espanol-mundo-claro.webp" alt="Mapa del mundo que colorea el español como lengua oficial en España, Hispanoamérica y Guinea Ecuatorial, y como minoría importante o significativa en países como Estados Unidos, Canadá, Brasil, Marruecos y Australia." width="1600" height="821" loading="lazy" decoding="async">
