@@ -1,3 +1,21 @@
+import openaiSimbolo from '@assets/ponentes/openai.webp';
+import anthropicSimbolo from '@assets/curso/simbolos/anthropic.webp';
+import deepmindSimbolo from '@assets/curso/simbolos/deepmind.webp';
+import aisiSimbolo from '@assets/curso/simbolos/aisi.webp';
+import comisionSimbolo from '@assets/curso/simbolos/comision-europea.webp';
+import onuSimbolo from '@assets/curso/simbolos/onu.webp';
+import otanSimbolo from '@assets/curso/simbolos/otan.webp';
+import govaiSimbolo from '@assets/curso/simbolos/govai.webp';
+import randSimbolo from '@assets/curso/simbolos/rand.webp';
+import apolloSimbolo from '@assets/curso/simbolos/apollo.webp';
+import metrSimbolo from '@assets/curso/simbolos/metr.webp';
+import securebioSimbolo from '@assets/curso/simbolos/securebio.webp';
+import coefficientSimbolo from '@assets/curso/simbolos/coefficient-giving.webp';
+import silviaImg from '@assets/equipo/silvia-santano.webp';
+import tlaieImg from '@assets/curso/alumni/tlaie.webp';
+import jaramilloImg from '@assets/curso/alumni/jaramillo.webp';
+import ceronImg from '@assets/curso/alumni/ceron.webp';
+import morontaImg from '@assets/curso/alumni/moronta.webp';
 
 export const cursoEstrategiaAgiNavLabels = {
   es: 'Curso Estrategia AGI',
@@ -19,57 +37,94 @@ export const cursoTestimonios: {
   nombre: string;
   cargo: string;
   linkedin: string;
+  foto: string;
   cita: { es: string; en: string };
 }[] = [
   {
     nombre: 'Silvia Santano',
     cargo: 'AI Safety Researcher | Technical AI Governance | Software Engineer',
     linkedin: 'https://www.linkedin.com/in/silviasantano/',
+    foto: silviaImg.src,
     cita: { es: '', en: '' },
   },
   {
     nombre: 'Dani Lupión',
     cargo: 'Principal Software Engineer at The Workshop - Inventors of Play',
     linkedin: 'https://www.linkedin.com/in/dani-lupion/',
+    foto: '/seminario_disertantes/Dani_Lupion.jpg',
     cita: { es: '', en: '' },
   },
 ];
 
-// Organizaciones donde trabajan quienes se formaron con BlueDot Impact (bluedot.org/courses/agi-strategy,
-// «Our alumni work at»). La cifra de 1500 sale de bluedot.org: «1,500+ alumni now work in the field».
+// Organizaciones donde trabajan personas formadas por BlueDot Impact (bluedot.org/courses/agi-strategy, «Our alumni
+// work at»). Van en la misma cinta que los ponentes (FranjaPonentes): símbolo de 160 × 160 sacado del icono de la web
+// de cada organización; ONU y OTAN, de su emblema en Wikimedia Commons. La cifra de 1500 sale de bluedot.org:
+// «1,500+ alumni now work in the field».
 export const cursoOrganizacionesAlumni = {
-  es: ['Anthropic', 'Google DeepMind', 'OpenAI', 'AI Security Institute (Reino Unido)', 'Comisión Europea', 'Naciones Unidas', 'OTAN', 'RAND', 'Centre for the Governance of AI', 'Apollo Research', 'METR', 'SecureBio', 'Coefficient Giving'],
-  en: ['Anthropic', 'Google DeepMind', 'OpenAI', 'UK AI Security Institute', 'European Commission', 'United Nations', 'NATO', 'RAND', 'Centre for the Governance of AI', 'Apollo Research', 'METR', 'SecureBio', 'Coefficient Giving'],
-} as const;
+  es: [
+    { nombre: 'Anthropic', logo: anthropicSimbolo },
+    { nombre: 'Google DeepMind', logo: deepmindSimbolo },
+    { nombre: 'OpenAI', logo: openaiSimbolo },
+    { nombre: 'AI Security Institute', logo: aisiSimbolo },
+    { nombre: 'Comisión Europea', logo: comisionSimbolo },
+    { nombre: 'Naciones Unidas', logo: onuSimbolo },
+    { nombre: 'OTAN', logo: otanSimbolo },
+    { nombre: 'RAND', logo: randSimbolo },
+    { nombre: 'Centre for the Governance of AI', logo: govaiSimbolo },
+    { nombre: 'Apollo Research', logo: apolloSimbolo },
+    { nombre: 'METR', logo: metrSimbolo },
+    { nombre: 'SecureBio', logo: securebioSimbolo },
+    { nombre: 'Coefficient Giving', logo: coefficientSimbolo },
+  ],
+  en: [
+    { nombre: 'Anthropic', logo: anthropicSimbolo },
+    { nombre: 'Google DeepMind', logo: deepmindSimbolo },
+    { nombre: 'OpenAI', logo: openaiSimbolo },
+    { nombre: 'AI Security Institute', logo: aisiSimbolo },
+    { nombre: 'European Commission', logo: comisionSimbolo },
+    { nombre: 'United Nations', logo: onuSimbolo },
+    { nombre: 'NATO', logo: otanSimbolo },
+    { nombre: 'RAND', logo: randSimbolo },
+    { nombre: 'Centre for the Governance of AI', logo: govaiSimbolo },
+    { nombre: 'Apollo Research', logo: apolloSimbolo },
+    { nombre: 'METR', logo: metrSimbolo },
+    { nombre: 'SecureBio', logo: securebioSimbolo },
+    { nombre: 'Coefficient Giving', logo: coefficientSimbolo },
+  ],
+};
 
 // Personas formadas por BlueDot Impact, tal como aparecen en bluedot.org/alumni (nombre, cargo y enlace de LinkedIn
 // copiados de esa página; citas traducidas del original en inglés). Son de BlueDot, no de la cohorte de iaS.
-export const cursoAlumniBlueDot = {
-  citas: [
-    {
-      nombre: 'Alejandro Tlaie Boria',
-      cargo: 'Senior Technical Product Manager, AI Oversight, OpenMined',
-      linkedin: 'https://www.linkedin.com/in/alejandro-tlaie/',
-      cita: {
-        es: 'Quería ver si dar el salto tenía sentido para mí, viniendo de un perfil técnico. Unas semanas después estoy haciendo entrevistas para puestos en este campo, con la ilusión de haber descubierto un campo nuevo en el que de verdad siento que puedo aportar.',
-        en: 'I wanted to explore whether a pivot was suitable for me, coming from a technical background. Some weeks after, I am currently interviewing for position in this space, excited to have discovered a whole new exciting field, where I actually feel like I can contribute!',
-      },
+export const cursoAlumniBlueDot: {
+  nombre: string;
+  cargo: string;
+  linkedin: string;
+  foto: string;
+  cita?: { es: string; en: string };
+}[] = [
+  {
+    nombre: 'Alejandro Tlaie Boria',
+    cargo: 'Senior Technical Product Manager, AI Oversight, OpenMined',
+    linkedin: 'https://www.linkedin.com/in/alejandro-tlaie/',
+    foto: tlaieImg.src,
+    cita: {
+      es: 'Quería ver si dar el salto tenía sentido para mí, viniendo de un perfil técnico. Unas semanas después estoy haciendo entrevistas para puestos en este campo, con la ilusión de haber descubierto un campo nuevo en el que de verdad siento que puedo aportar.',
+      en: 'I wanted to explore whether a pivot was suitable for me, coming from a technical background. Some weeks after, I am currently interviewing for position in this space, excited to have discovered a whole new exciting field, where I actually feel like I can contribute!',
     },
-    {
-      nombre: 'Giovanna Jaramillo Gutierrez',
-      cargo: 'Technology Specialist AI Safety, EU AI Office',
-      linkedin: 'https://www.linkedin.com/in/giovanna-jaramillogutierrez/',
-      cita: {
-        es: 'El curso de gobernanza de la IA da una base sólida en las dimensiones técnicas, éticas y geopolíticas de los riesgos de la IA de frontera: justo el tipo de contenido estructurado y de calidad que necesitamos para preparar a quienes hacen política, investigan o trabajan en el sector ante los retos que vienen.',
-        en: 'The AI governance course offers a solid grounding in the technical, ethical, and geopolitical dimensions of frontier AI risks, exactly the kind of structured, high-quality content we need more of to prepare policymakers, researchers, and practitioners for the challenges ahead.',
-      },
+  },
+  {
+    nombre: 'Giovanna Jaramillo Gutierrez',
+    cargo: 'Technology Specialist AI Safety, EU AI Office',
+    linkedin: 'https://www.linkedin.com/in/giovanna-jaramillogutierrez/',
+    foto: jaramilloImg.src,
+    cita: {
+      es: 'El curso de gobernanza de la IA da una base sólida en las dimensiones técnicas, éticas y geopolíticas de los riesgos de la IA de frontera: justo el tipo de contenido estructurado y de calidad que necesitamos para preparar a quienes hacen política, investigan o trabajan en el sector ante los retos que vienen.',
+      en: 'The AI governance course offers a solid grounding in the technical, ethical, and geopolitical dimensions of frontier AI risks, exactly the kind of structured, high-quality content we need more of to prepare policymakers, researchers, and practitioners for the challenges ahead.',
     },
-  ],
-  otros: [
-    { nombre: 'Juan Felipe Ceron Uribe', cargo: 'AI Alignment Research Engineer, OpenAI', linkedin: 'https://www.linkedin.com/in/juan-felipe-ceron-uribe/' },
-    { nombre: 'Felix Moronta', cargo: 'International Centre for Genetic Engineering & Biotechnology', linkedin: 'https://www.linkedin.com/in/morontafelix/' },
-  ],
-};
+  },
+  { nombre: 'Juan Felipe Ceron Uribe', cargo: 'AI Alignment Research Engineer, OpenAI', linkedin: 'https://www.linkedin.com/in/juan-felipe-ceron-uribe/', foto: ceronImg.src },
+  { nombre: 'Felix Moronta', cargo: 'International Centre for Genetic Engineering & Biotechnology', linkedin: 'https://www.linkedin.com/in/morontafelix/', foto: morontaImg.src },
+];
 
 export const cursoEstrategiaAgiContent = {
   es: {
@@ -83,10 +138,12 @@ export const cursoEstrategiaAgiContent = {
       href: 'https://bluedot.org/courses/agi-strategy',
       after: '.',
     },
-    chips: ['Gratis', 'En línea', 'En español', '5 semanas, unas 5 h a la semana', 'Sin requisitos técnicos'],
-    cohortDates: 'Del 11 de enero al 14 de febrero de 2027',
-    deadline: 'Inscripciones hasta el 13 de diciembre',
-    heroCta: 'Inscríbete',
+    chips: ['Gratis', 'En línea', 'En español', '5 semanas', 'Unas 5 h a la semana', 'Sin requisitos técnicos'],
+    // Tarjeta de la portada, junto al título
+    heroCard: 'Un curso gratuito de cinco semanas, en línea y en español, para entender la estrategia ante la IA General y salir con un plan propio para contribuir.',
+    heroCardMeta: 'Del 11 de enero al 14 de febrero de 2027',
+    heroCtaPlazo: 'Inscríbete hasta el 13 de diciembre',
+    heroImageAlt: 'Público en un evento de iaS en Madrid, con el logo de BlueDot Impact en la pantalla.',
     ctaHint: 'Formulario de 5 minutos. Sabrás si tienes plaza antes del 21 de diciembre.',
     // Párrafo con enlace: el texto de «link» es el que se enlaza a «href»
     startNowNote: {
@@ -101,9 +158,9 @@ export const cursoEstrategiaAgiContent = {
       { titulo: 'Debatir con otras personas', texto: 'Cada semana, dos horas de debate en grupo con gente de perfiles muy distintos que se toma en serio el problema.' },
       { titulo: 'Salir con un plan', texto: 'La última semana eliges un área, profundizas en ella y preparas tu propio plan para contribuir.' },
     ],
-    alumniCitasTitle: 'Lo que cuentan personas formadas por BlueDot',
-    alumniOtrosTitle: 'También se formaron con BlueDot:',
     alumniTitle: 'Más de 1500 personas formadas por BlueDot Impact trabajan hoy en el campo, en organizaciones como:',
+    personasTitle: 'Se formaron con BlueDot',
+    personasIntro: 'Algunas de las personas que pasaron por los cursos de BlueDot Impact (citas traducidas del inglés):',
     paraQuienTitle: '¿Para quién es?',
     perfiles: [
       { titulo: 'Tienes experiencia profesional', texto: 'Vienes de la política, la seguridad, las operaciones o la ingeniería y quieres reorientar lo que sabes hacia la seguridad de la IA.' },
@@ -127,8 +184,8 @@ export const cursoEstrategiaAgiContent = {
       { titulo: 'Empieza a contribuir', texto: 'Eliges un área, profundizas en ella y haces tu plan.' },
     ],
     testimoniosTitle: 'Qué dicen quienes lo hicieron',
-    bandaTitle: 'Curso de Estrategia ante la IA General',
-    bandaTexto: ['Gratis y en línea', 'Inscripciones hasta el 13 de diciembre'],
+    bandaEyebrow: 'Curso gratuito en línea · 5 semanas',
+    bandaTitle: 'Entiende qué está en juego con la IA General y sal con un plan para actuar',
     note: '**BlueDot Impact** es el principal acelerador de talento para una IA segura, y desde **iaS** somos referente en seguridad de la inteligencia artificial en español, formando y acompañando a profesionales en la orientación de sus carreras y apoyando proyectos dedicados a construir una IA más segura.',
   },
   en: {
@@ -140,10 +197,11 @@ export const cursoEstrategiaAgiContent = {
       href: 'https://bluedot.org/courses/agi-strategy',
       after: ' curriculum.',
     },
-    chips: ['Free', 'Online', 'In Spanish', '5 weeks, about 5 h per week', 'No technical background needed'],
-    cohortDates: 'January 11 to February 14, 2027',
-    deadline: 'Apply by December 13',
-    heroCta: 'Apply',
+    chips: ['Free', 'Online', 'In Spanish', '5 weeks', 'About 5 h per week', 'No technical background needed'],
+    heroCard: 'A free five-week course, online and in Spanish, to understand AGI strategy and leave with your own plan to contribute.',
+    heroCardMeta: 'January 11 to February 14, 2027',
+    heroCtaPlazo: 'Apply by December 13',
+    heroImageAlt: 'Audience at an iaS event in Madrid, with the BlueDot Impact logo on screen.',
     ctaHint: '5-minute form. You will know whether you have a place before December 21.',
     startNowNote: {
       before: 'If you want to get started now, BlueDot Impact offers ',
@@ -157,8 +215,8 @@ export const cursoEstrategiaAgiContent = {
       { titulo: 'Discuss with others', texto: 'Every week, a two-hour group discussion with people from very different backgrounds who take the problem seriously.' },
       { titulo: 'Leave with a plan', texto: 'In the final week you choose an area, go deep into it, and build your own plan to contribute.' },
     ],
-    alumniCitasTitle: 'What people trained by BlueDot say',
-    alumniOtrosTitle: 'Also trained by BlueDot:',
+    personasTitle: 'They trained with BlueDot',
+    personasIntro: 'Some of the people who took BlueDot Impact courses:',
     alumniTitle: 'More than 1,500 people trained by BlueDot Impact now work in the field, at organizations such as:',
     paraQuienTitle: 'Who is it for?',
     perfiles: [
@@ -183,8 +241,8 @@ export const cursoEstrategiaAgiContent = {
       { titulo: 'Start contributing', texto: 'You choose an area, go deep into it, and make your plan.' },
     ],
     testimoniosTitle: 'What participants say',
-    bandaTitle: 'AGI Strategy Course',
-    bandaTexto: ['Free and online', 'Apply by December 13'],
+    bandaEyebrow: 'Free online course · 5 weeks',
+    bandaTitle: 'Understand what is at stake with AGI and leave with a plan to act',
     note: '**BlueDot Impact** is the leading talent accelerator for safe AI, and from **iaS** we are a reference point in AI safety in Spanish—training and supporting professionals in shaping their careers and backing projects dedicated to building safer AI.',
   },
 } as const;
