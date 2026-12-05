@@ -215,7 +215,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
             {cursoAlumniBlueDot.map((p) => (
               <figure key={p.nombre}>
                 <a href={p.linkedin} target="_blank" rel="noopener noreferrer" className="block group">
-                  <img src={p.foto} alt={p.nombre} loading="lazy" className="aspect-[4/3] w-full rounded-anthro object-cover object-top mb-4" />
+                  <img src={p.foto} alt={p.nombre} loading="lazy" className="aspect-square w-full rounded-anthro object-cover object-[50%_30%] bg-secundarios-gray mb-4" />
                   <span className="block font-sans font-bold text-xl text-secundarios-dark dark:text-secundarios-light group-hover:text-principal-texto">
                     {p.nombre}
                   </span>
