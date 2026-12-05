@@ -44,13 +44,17 @@ export const crearDelegacionContent = {
     titleDark: 'Lleva iaS',
     titleAccent: 'a tu ciudad',
     subtitle:
-      'Crear una delegación local de iaS es una de las formas más efectivas de multiplicar el impacto de la seguridad de la IA en el mundo hispanohablante.',
+      'Monta una delegación local de iaS: organiza encuentros, forma a gente con el currículo del curso en español y conecta tu ciudad con la red.',
     subtitleHighlight: 'Ponemos a tu disposición todo lo necesario para empezar.',
-    imageAlt:
-      'Ilustración de un grupo diverso de personas que comen, charlan y ríen alrededor de una mesa en una sala de reuniones.',
+    imageAlt: 'Grupo de asistentes al primer evento de iaS en Madrid, de pie y sonriendo a la cámara.',
+    // Tarjeta de la portada, junto al título
+    cardText: '¿Quieres montar iaS en tu ciudad? Escríbenos y te contamos cómo empezar.',
+    cardEmail: 'hola@aisafety.es',
+    // Franja naranja bajo la portada
+    chips: ['Sin constituir entidad legal', 'Con la marca iaS', 'Con mentoría', 'Con materiales en español'],
     aportesTitle: 'Lo que iaS aporta a las nuevas delegaciones',
     aportes: [
-      'La marca iaS y su reconocimiento en la organización hispanohablante de seguridad de la IA',
+      'La marca iaS y su reconocimiento en el ámbito hispanohablante de la seguridad de la IA',
       'Manuales operativos y guías de referencia',
       'Currículo del AGI Strategy Course en español y material de facilitación',
       'Infraestructura digital compartida',
@@ -59,7 +63,10 @@ export const crearDelegacionContent = {
       'Sin necesidad de constituir entidad legal propia',
       'Conexión con la red nacional',
     ],
+    existentesTitle: 'Ya funcionan',
+    existentesCta: 'Ver la página',
     pasosTitle: 'Cómo empezar',
+    pasoLabel: 'Paso',
     pasos: [
       'Ponte en contacto con iaS expresando tu interés en montar una delegación',
       'El equipo de iaS te acompaña en el arranque de la delegación',
@@ -68,20 +75,23 @@ export const crearDelegacionContent = {
       'Organiza tu primer encuentro o evento',
       'Valora impartir el AGI Strategy Course en español',
     ],
-    ctaLabel: 'Expresar interés',
+    bandaTitle: 'Lleva iaS a tu ciudad',
+    ctaLabel: 'Escríbenos',
   },
   en: {
     eyebrow: 'Start a chapter',
     titleDark: 'Bring iaS',
     titleAccent: 'to your city',
     subtitle:
-      'Starting a local iaS chapter is one of the most effective ways to multiply the impact of AI safety across the Spanish-speaking world.',
+      'Start a local iaS chapter: run meetups, train people with the course curriculum in Spanish, and connect your city to the network.',
     subtitleHighlight: 'We give you everything you need to get started.',
-    imageAlt:
-      'Illustration of a diverse group of people eating, chatting and laughing around a table in a meeting room.',
+    imageAlt: 'Attendees at the first iaS event in Madrid, standing and smiling at the camera.',
+    cardText: 'Want to bring iaS to your city? Write to us and we will tell you how to get started.',
+    cardEmail: 'hola@aisafety.es',
+    chips: ['No legal entity needed', 'With the iaS brand', 'With mentorship', 'With materials in Spanish'],
     aportesTitle: 'What iaS brings to new chapters',
     aportes: [
-      'The iaS brand and its recognition in the Spanish-speaking AI safety organization',
+      'The iaS brand and its recognition across Spanish-speaking AI safety',
       'Operating manuals and reference guides',
       'AGI Strategy Course curriculum in Spanish and facilitation material',
       'Shared digital infrastructure',
@@ -90,7 +100,10 @@ export const crearDelegacionContent = {
       'No need to set up your own legal entity',
       'Connection to the national network',
     ],
+    existentesTitle: 'Already running',
+    existentesCta: 'See the page',
     pasosTitle: 'How to get started',
+    pasoLabel: 'Step',
     pasos: [
       'Reach out to us expressing your interest in starting a chapter',
       'The iaS team supports you through the chapter launch',
@@ -99,7 +112,8 @@ export const crearDelegacionContent = {
       'Organize your first meetup or event',
       'Consider running the AGI Strategy Course in Spanish',
     ],
-    ctaLabel: 'Express interest',
+    bandaTitle: 'Bring iaS to your city',
+    ctaLabel: 'Write to us',
   },
 } as const;
 
