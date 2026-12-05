@@ -28,7 +28,7 @@ Una potencia media no compite por tener el modelo más grande: influye uniendo f
 Trabajamos por tres caminos que no dependen unos de otros:
 
 1. **Conocimiento abierto.** Traducimos, con revisión humana, investigación de referencia sobre los riesgos de la IA avanzada y la publicamos en abierto en nuestra [Biblioteca abierta](/biblioteca-papers).
-2. **Formación y debate.** Organizamos encuentros, derivamos a cursos en español y trabajamos con universidades, prensa y nuestra red en Buenos Aires, México y Colombia.
+2. **Información, formación y debate.** Publicamos cada semana el boletín Semana iaS, organizamos encuentros, derivamos a cursos en español y trabajamos con universidades, prensa y nuestra red en Buenos Aires, México y Colombia.
 3. **Incidencia.** Llevamos ese conocimiento a quienes deciden en España y en el mundo hispanohablante: el Instituto de Seguridad de la IA, las Cortes y las posiciones en la Unión Europea y en la ONU.
 
 ---
@@ -36,7 +36,7 @@ Trabajamos por tres caminos que no dependen unos de otros:
 ## El cambio que buscamos
 
 - Hasta octubre de 2027, con nuestro equipo voluntario, construimos la base: conocimiento abierto, encuentros, web y aportaciones a consultas públicas.
-- Con financiación, incorporamos personal que lleve ese respaldo a los despachos y las redacciones.
+- Con financiación, llevamos a escala lo que ya hacemos: informar en español a más gente y más deprisa, abrir el debate sobre si hay que frenar el desarrollo de la IA avanzada y llevar ese respaldo a los despachos y las redacciones.
 - En 2028, el conocimiento se usa en español y al menos una institución incorpora los riesgos graves a sus decisiones.
 - A largo plazo, contribuimos a reducir el riesgo de que la IA avanzada provoque una catástrofe. Nuestra parte de ese resultado global no se puede medir, pero cada paso que lleva a él sí.
 
@@ -50,11 +50,12 @@ Hay demanda: 18 eventos de seguridad de la IA en español desde marzo de 2026, 6
 
 ## Lo que tiene que ser cierto
 
-Esta teoría se apoya en tres supuestos que ponemos a prueba, no que damos por hechos:
+Esta teoría se apoya en cuatro supuestos que ponemos a prueba, no que damos por hechos:
 
 1. **Que el idioma sea una barrera real.** Quien prepara las decisiones en el mundo hispanohablante deja de usar el conocimiento sobre los riesgos más graves cuando solo existe en inglés, y no es solo una cuestión de preferencia.
 2. **Que España tenga margen para influir.** Sus posiciones pesan en la Unión Europea y en la ONU cuando se apoyan en conocimiento sólido y en alianzas con otras potencias medias.
 3. **Que las salvaguardas reduzcan el riesgo.** Las exigencias de seguridad en España y en la Unión Europea hacen más seguro el desarrollo de la IA avanzada, en lugar de llevarlo a países con menos exigencias.
+4. **Que haya tiempo.** Este plan mira a 2028. Si la IA avanzada llega antes, como ya advierten investigadores de referencia como Paul Christiano, no esperaremos: daremos prioridad a informar en español, a más gente y más deprisa, y a abrir el debate sobre si hay que frenar su desarrollo.
 
 Si alguno resulta falso, cambiaremos de camino y lo contaremos en nuestro balance público.
 
