@@ -20,7 +20,7 @@ export const translations = {
       // Portada: etiqueta, promesa y frase de datos ({eventos} y {personas} salen de las cifras de impacto)
       eyebrow: "Hub de seguridad de la IA",
       promesa: "Conocimiento riguroso sobre los riesgos más graves de la IA",
-      bajadaPortada: "Formamos, informamos y llevamos ese conocimiento a quienes deciden en España y en el mundo hispanohablante: {eventos} eventos y {personas} personas de más de 20 países desde marzo de 2026.",
+      bajadaPortada: "Informamos, formamos y llevamos ese conocimiento a quienes deciden en España y en el mundo hispanohablante: {eventos} eventos y {personas} personas de más de 20 países desde marzo de 2026.",
     }, 
     // Portada: puertas de entrada según quién visita
     empezar: {
@@ -211,7 +211,7 @@ export const translations = {
       sponsoredBy: "Sponsored by",
       eyebrow: "Spanish-language AI safety hub",
       promesa: "Spanish-language knowledge on the most serious risks of AI",
-      bajadaPortada: "We train, inform and bring that knowledge to decision-makers in Spain and across the Spanish-speaking world: {eventos} events and {personas} people from more than 20 countries since March 2026.",
+      bajadaPortada: "We inform, train and bring that knowledge to decision-makers in Spain and across the Spanish-speaking world: {eventos} events and {personas} people from more than 20 countries since March 2026.",
     },
     empezar: {
       title: "Where do you want to start?",
