@@ -140,7 +140,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
               {cursoLogosAlumni.map((logo) => {
                 const nombre = typeof logo.nombre === 'string' ? logo.nombre : logo.nombre[lang];
                 return (
-                  <li key={nombre} className="rounded-lg bg-white/0 dark:bg-white px-2 py-1">
+                  <li key={nombre} className="rounded-lg dark:bg-secundarios-light px-2 py-1">
                     <img src={logo.src} alt={nombre} title={nombre} loading="lazy" className="h-8 md:h-10 w-auto max-w-[10rem] object-contain grayscale opacity-80 mix-blend-multiply dark:mix-blend-normal" />
                   </li>
                 );
@@ -188,7 +188,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
         </section>
 
         {/* Franja oscura con la llamada a inscribirse */}
-        <section className="bg-secundarios-dark dark:bg-black/40 text-white py-20 md:py-24">
+        <section className="bg-secundarios-dark dark:border-y dark:border-secundarios-gray/20 text-white py-20 md:py-24">
           <div className="max-w-5xl mx-auto px-6 md:px-12 lg:px-8 text-center">
             <p className="font-sans text-white/80 mb-4">{content.bandaEyebrow}</p>
             <h2 className="!text-3xl md:!text-5xl !leading-tight text-balance !text-white mb-8">{content.bandaTitle}</h2>
