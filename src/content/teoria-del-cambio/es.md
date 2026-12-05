@@ -6,7 +6,7 @@ canonical: https://aisafety.es/teoria-del-cambio
 
 ## El problema
 
-Los laboratorios que desarrollan la IA más avanzada están en Estados Unidos, el Reino Unido y China, y casi todo lo que se sabe sobre sus riesgos más graves se estudia y se debate en inglés: de los grandes informes internacionales solo existe en español el resumen. Mientras tanto, en el mundo hispanohablante se están tomando decisiones que durarán años, como el Instituto de Seguridad de la IA previsto en el [Plan IA360](https://www.lamoncloa.gob.es/presidente/actividades/Documents/2026/20260920%20Plan%20IA360.pdf "Plan IA360, Presidencia del Gobierno (PDF)"), aún sin calendario, que evaluará los modelos más avanzados antes y después de llegar al mercado, o las posiciones ante el Diálogo Global de la ONU de mayo de 2027, y quienes las preparan apenas encuentran ese conocimiento en su lengua.
+Los laboratorios que desarrollan la IA más avanzada están en Estados Unidos, el Reino Unido y China, y casi todo lo que se sabe sobre sus riesgos más graves se estudia y se debate en inglés: de los grandes informes internacionales solo existe en español el resumen. Mientras tanto, en el mundo hispanohablante se están tomando decisiones que durarán años, como el futuro del Instituto de Seguridad de la IA previsto en el [Plan IA360](https://www.lamoncloa.gob.es/presidente/actividades/Documents/2026/20260920%20Plan%20IA360.pdf "Plan IA360, Presidencia del Gobierno (PDF)"), del Gobierno saliente, que evaluaría los modelos más avanzados antes y después de llegar al mercado, o las posiciones ante el Diálogo Global de la ONU de mayo de 2027, y quienes las preparan apenas encuentran ese conocimiento en su lengua.
 
 ---
 
@@ -29,7 +29,7 @@ Trabajamos por tres caminos que no dependen unos de otros:
 
 1. **Conocimiento abierto.** Traducimos, con revisión humana, investigación de referencia sobre los riesgos de la IA avanzada y la publicamos en abierto en nuestra [Biblioteca abierta](/biblioteca-papers).
 2. **Información, formación y debate.** Publicamos cada semana el boletín Semana iaS, organizamos encuentros, derivamos a cursos en español y trabajamos con universidades, prensa y nuestra red en Buenos Aires, México y Colombia.
-3. **Incidencia.** Llevamos ese conocimiento a quienes deciden en España y en el mundo hispanohablante: el Instituto de Seguridad de la IA, las Cortes y las posiciones en la Unión Europea y en la ONU.
+3. **Incidencia.** Llevamos ese conocimiento a quienes deciden en España y en el mundo hispanohablante: el Gobierno, las Cortes y las posiciones en la Unión Europea y en la ONU.
 
 ---
 

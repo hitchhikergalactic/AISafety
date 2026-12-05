@@ -6,7 +6,7 @@ canonical: https://aisafety.es/en/theory-of-change
 
 ## The problem
 
-The labs developing the most advanced AI are in the United States, the United Kingdom and China, and almost everything known about its most serious risks is studied and debated in English: of the major international reports, only the summary exists in Spanish. Meanwhile, the Spanish-speaking world is making decisions that will last for years, such as the AI Safety Institute planned in Spain's [IA360 Plan](https://www.lamoncloa.gob.es/presidente/actividades/Documents/2026/20260920%20Plan%20IA360.pdf "IA360 Plan, Spanish Prime Minister's Office (PDF, in Spanish)"), still without a timeline, which will evaluate the most advanced models before and after they reach the market, or the positions for the UN Global Dialogue in May 2027, and those preparing them can barely find that knowledge in their own language.
+The labs developing the most advanced AI are in the United States, the United Kingdom and China, and almost everything known about its most serious risks is studied and debated in English: of the major international reports, only the summary exists in Spanish. Meanwhile, the Spanish-speaking world is making decisions that will last for years, such as the future of the AI Safety Institute planned in the outgoing Spanish government's [IA360 Plan](https://www.lamoncloa.gob.es/presidente/actividades/Documents/2026/20260920%20Plan%20IA360.pdf "IA360 Plan, Spanish Prime Minister's Office (PDF, in Spanish)"), which would evaluate the most advanced models before and after they reach the market, or the positions for the UN Global Dialogue in May 2027, and those preparing them can barely find that knowledge in their own language.
 
 ---
 
@@ -29,7 +29,7 @@ We work along three paths that do not depend on one another:
 
 1. **Open knowledge.** We translate reference research on the risks of advanced AI, with human review, and publish it openly in our [Open access library](/en/biblioteca-papers).
 2. **Information, training and debate.** We publish our weekly newsletter, Semana iaS, organize events, refer people to courses in Spanish and work with universities, the press and our network in Buenos Aires, Mexico and Colombia.
-3. **Advocacy.** We bring that knowledge to decision-makers in Spain and across the Spanish-speaking world: the AI Safety Institute, the Spanish Parliament and positions in the European Union and at the UN.
+3. **Advocacy.** We bring that knowledge to decision-makers in Spain and across the Spanish-speaking world: the Spanish Government, the Spanish Parliament and positions in the European Union and at the UN.
 
 ---
 
