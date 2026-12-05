@@ -44,11 +44,11 @@ export const crearDelegacionContent = {
     titleDark: 'Lleva iaS',
     titleAccent: 'a tu ciudad',
     subtitle:
-      'Monta una delegación local de iaS: organiza encuentros, forma a gente con el currículo del curso en español y conecta tu ciudad con la red.',
+      'Crea una delegación local de iaS: organiza encuentros, forma a personas con el currículo del curso en español y conecta tu ciudad con la red.',
     subtitleHighlight: 'Ponemos a tu disposición todo lo necesario para empezar.',
     imageAlt: 'Grupo de asistentes al primer evento de iaS en Madrid, de pie y sonriendo a la cámara.',
     // Tarjeta de la portada, junto al título
-    cardText: '¿Quieres montar iaS en tu ciudad? Escríbenos y te contamos cómo empezar.',
+    cardText: '¿Quieres llevar iaS a tu ciudad? Escríbenos y te explicamos cómo empezar.',
     cardEmail: 'hola@aisafety.es',
     // Franja naranja bajo la portada
     chips: ['Sin constituir entidad legal', 'Con la marca iaS', 'Con mentoría', 'Con materiales en español'],
@@ -68,7 +68,7 @@ export const crearDelegacionContent = {
     pasosTitle: 'Cómo empezar',
     pasoLabel: 'Paso',
     pasos: [
-      'Ponte en contacto con iaS expresando tu interés en montar una delegación',
+      'Ponte en contacto con iaS para expresar tu interés en crear una delegación',
       'El equipo de iaS te acompaña en el arranque de la delegación',
       'Te incorporamos al Discord de iaS',
       'Haz la difusión inicial en tu ciudad',
