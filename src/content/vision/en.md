@@ -27,7 +27,7 @@ We imagine a near future in which:
 - whoever evaluates the most advanced models in Spain includes loss of control in their evaluations, and Spanish-speaking countries bring catastrophic risks into their positions in the European Union and at the UN;
 - public debate in Spanish treats these risks rigorously, without alarmism or science fiction.
 
-In that future, advanced AI safety is not someone else's conversation that reaches us late and in translation, but an effort in which the Spanish-speaking world takes part with its own knowledge, talent and institutions. We are working for it to begin becoming reality in 2028.
+In that future, advanced AI safety is not someone else's conversation that reaches us late and in translation, but an effort in which the Spanish-speaking world takes part with its own knowledge, talent and institutions. We are working for it to begin becoming reality as soon as possible, because there may not be much time.
 
 ---
 
@@ -47,8 +47,8 @@ We work along three paths at once, so that none depends on the others:
 
 iaS is independent and non-partisan: we engage with every parliamentary group.
 
-Until October 2027 we are building the foundations with our volunteer team: translations, events, a website with all the material openly available, and contributions to public consultations. The next step is to scale up what we already do: informing more people in Spanish, faster, opening the debate on whether the development of advanced AI should slow down, and bringing that support into government offices and newsrooms. That needs dedicated people, and that is why we are seeking support.
+Today we do this with a volunteer team: Semana iaS every week, events, translations and a website with all the material openly available. The next step is to scale it up: informing more people in Spanish, faster, including the 44.9 million Spanish speakers in the United States, calling for the development of the most advanced AI to slow down until it can be shown to be safe, and bringing that support into government offices and newsrooms. That needs dedicated people, and that is why we are seeking support.
 
-Our goal for 2028 is for this knowledge to be used in Spanish and for at least one institution to build it into its decisions, as a Spanish-speaking contribution to the global effort to prevent advanced AI from causing a catastrophe.
+Our goal is for this knowledge, before the end of 2027, to be used in Spanish and for at least one institution to build it into its decisions, as a Spanish-speaking contribution to the global effort to prevent advanced AI from causing a catastrophe.
 
 **Join us.** What is decided in the coming years will affect us all, and there is room for everyone: as a reader, translator, speaker or funder.

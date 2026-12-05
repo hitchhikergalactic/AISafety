@@ -31,11 +31,11 @@ export const translations = {
       instituciones: { q: "¿Prensa, universidad o institución?", cta: "Escríbenos" },
     },
     why: {
-      title: "¿Por qué un Hub de seguridad de la IA en español?",
+      title: "¿Por qué ahora y por qué en español?",
       text1: 'Los laboratorios que desarrollan la IA más avanzada del mundo se encuentran principalmente en EE. UU., Reino Unido y China. Las decisiones sobre cómo se despliega, quién la controla y qué valores incorpora se toman, mayoritariamente, en inglés.',
-      text2: "Pero no es solo una cuestión de idioma: es un desafío de seguridad.",
-      text3: 'Las evaluaciones de seguridad de los modelos de lenguaje se diseñan en inglés, y su comportamiento varía entre idiomas y categorías de riesgo. El español, oficial en 21 países y presente en todos los continentes, no tenía quien reuniera esa evidencia y la llevara a reguladores y desarrolladores.',
-      text4: 'iaS nace para hacerlo.',
+      text2: "Y puede que no haya mucho tiempo.",
+      text3: "Paul Christiano, que dirigió la seguridad de la IA en el instituto del Gobierno de EE. UU., cree que hay una probabilidad real de que en un año haya sistemas de IA mucho mejores que los humanos en casi todo. 650 millones de personas hablan español, 44,9 millones de ellas en Estados Unidos, donde se decide buena parte del futuro de la IA, y casi nadie se lo está contando en su lengua. Allí, el 61 % de los votantes latinos ya apoya pausar la IA más avanzada hasta que haya normas de seguridad, según una encuesta de YouGov para DDIA.",
+      text4: "iaS nace para que lo sepan a tiempo y para pedir que se frene hasta que sea segura.",
       mapAlt: 'Mapa de los 21 países con el español como lengua oficial: España, Guinea Ecuatorial, México, Centroamérica, el Caribe hispanohablante y Sudamérica salvo Brasil y las Guayanas.',
       mapCaption: 'Los 21 países con el español como lengua oficial',
       impactFigures: {
@@ -217,11 +217,11 @@ export const translations = {
       instituciones: { q: "Press, university or institution?", cta: "Write to us" },
     },
     why: {
-        title: "Why an AI safety Hub in Spanish?",
+        title: "Why now, and why in Spanish?",
         text1: "The laboratories developing the world's most advanced AI are primarily located in the US, the UK, and China. Decisions about how it is deployed, who controls it, and what values it incorporates are, for the most part, made in english.",
-        text2: "But this is not just a language issue: it is a safety challenge.",
-        text3: "Safety evaluations of language models are designed in English, and their behavior varies across languages and risk categories. Spanish, an official language in 21 countries and present on every continent, had no one gathering that evidence and bringing it to regulators and developers.",
-        text4: "iaS was born to do that.",
+        text2: "And there may not be much time.",
+        text3: "Paul Christiano, who led AI safety at the US government's AI Safety Institute, thinks there is a real chance that within a year there will be AI systems much better than humans at almost everything. 650 million people speak Spanish, 44.9 million of them in the United States, where much of the future of AI is being decided, and almost no one is telling them in their own language. There, 61% of Latino voters already support pausing the most advanced AI until safety standards are in place, according to a YouGov poll for DDIA.",
+        text4: "iaS was born so that they know in time, and to call for a slowdown until it is safe.",
         mapAlt: "Map of the 21 countries where Spanish is an official language: Spain, Equatorial Guinea, Mexico, Central America, the Spanish-speaking Caribbean and South America except Brazil and the Guianas.",
         mapCaption: "The 21 countries where Spanish is an official language",
     impactFigures: {

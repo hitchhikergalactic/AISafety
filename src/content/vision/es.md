@@ -27,7 +27,7 @@ Imaginamos un futuro cercano en el que:
 - quien evalúe en España los modelos más avanzados incluye la pérdida de control en sus evaluaciones, y los países hispanohablantes llevan los riesgos catastróficos a sus posiciones en la Unión Europea y en la ONU;
 - el debate público en español trata estos riesgos con rigor, sin alarmismo ni ciencia ficción.
 
-En ese futuro, la seguridad de la IA avanzada no es una conversación ajena que nos llega tarde y traducida, sino un esfuerzo en el que el mundo hispanohablante participa con conocimiento, talento e instituciones propias. Trabajamos para que empiece a hacerse realidad en 2028.
+En ese futuro, la seguridad de la IA avanzada no es una conversación ajena que nos llega tarde y traducida, sino un esfuerzo en el que el mundo hispanohablante participa con conocimiento, talento e instituciones propias. Trabajamos para que empiece a hacerse realidad cuanto antes, porque puede que no haya mucho tiempo.
 
 ---
 
@@ -47,8 +47,8 @@ Trabajamos por tres caminos a la vez, para que ninguno dependa de los demás:
 
 iaS es independiente y no partidista: dialogamos con todos los grupos parlamentarios.
 
-Hasta octubre de 2027 construimos la base con nuestro equipo voluntario: traducciones, encuentros, una web con todo el material en abierto y aportaciones a consultas públicas. El paso siguiente es llevar a escala lo que ya hacemos: informar en español a más gente y más deprisa, abrir el debate sobre si hay que frenar el desarrollo de la IA avanzada y llevar ese respaldo a los despachos y a las redacciones. Para eso necesitamos personas dedicadas, y buscamos apoyo.
+Hoy lo hacemos con un equipo voluntario: Semana iaS cada semana, encuentros, traducciones y una web con todo el material en abierto. El paso siguiente es llevarlo a escala: informar en español a más gente y más deprisa, también a los 44,9 millones de hispanohablantes de Estados Unidos, pedir que se frene el desarrollo de la IA más avanzada hasta que se pueda demostrar que es segura y llevar ese respaldo a los despachos y a las redacciones. Para eso necesitamos personas dedicadas, y buscamos apoyo.
 
-Nuestro objetivo para 2028 es que este conocimiento se use en español y que al menos una institución lo incorpore a sus decisiones, como contribución hispanohablante al esfuerzo global por evitar que la IA avanzada provoque una catástrofe.
+Nuestro objetivo es que, antes de que acabe 2027, este conocimiento se use en español y que al menos una institución lo incorpore a sus decisiones, como contribución hispanohablante al esfuerzo global por evitar que la IA avanzada provoque una catástrofe.
 
 **Súmate.** Lo que se decida en los próximos años nos afectará a todos, y hay sitio para cada cual: como lector, como traductor, como ponente o como financiador.

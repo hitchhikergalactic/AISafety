@@ -12,7 +12,7 @@ The labs developing the most advanced AI are in the United States, the United Ki
 
 ## Why Spain and the Spanish-speaking world
 
-650 million people speak Spanish, and almost none of them can find, in their own language and with rigor, what is known about the most serious risks of advanced AI. And the Spanish-speaking world has a vote where the rules are set: Spain in the European Union, which already has an AI regulation, and some twenty states at the UN, where El Salvador co-chairs the Global Dialogue.
+650 million people speak Spanish, [44.9 million of them in the United States](https://usafacts.org/explainers/how-many-people-speak-a-language-other-than-english-at-home/language/spanish "USAFacts"), where the most advanced labs are, and almost none of them can find, in their own language and with rigor, what is known about the most serious risks of advanced AI. And the Spanish-speaking world has a vote where the rules are set: Spain in the European Union, which already has an AI regulation, and some twenty states at the UN, where El Salvador co-chairs the Global Dialogue.
 
 <figure class="foto-doc">
 <img src="/asamblea-general-onu.webp" alt="The United Nations General Assembly Hall in New York, with delegations in their seats" width="1600" height="900" loading="lazy" decoding="async">
@@ -29,15 +29,15 @@ We work along three paths that do not depend on one another:
 
 1. **Open knowledge.** We translate reference research on the risks of advanced AI, with human review, and publish it openly in our [Open access library](/en/biblioteca-papers).
 2. **Information, training and debate.** We publish our weekly newsletter, Semana iaS, organize events, refer people to courses in Spanish and work with universities, the press and our network in Buenos Aires, Mexico and Colombia.
-3. **Advocacy.** We bring that knowledge to decision-makers in Spain and across the Spanish-speaking world: the Spanish Government, the Spanish Parliament and positions in the European Union and at the UN.
+3. **Advocacy.** We bring that knowledge to decision-makers in Spain and across the Spanish-speaking world: the Spanish Government, the Spanish Parliament and positions in the European Union and at the UN. And we call for the development of the most advanced AI to slow down until it can be shown to be safe.
 
 ---
 
 ## The change we seek
 
-- Until October 2027, with our volunteer team, we build the foundations: open knowledge, events, a website and contributions to public consultations.
-- With funding, we scale up what we already do: informing more people in Spanish, faster, opening the debate on whether the development of advanced AI should slow down, and taking that support into government offices and newsrooms.
-- In 2028, the knowledge is used in Spanish and at least one institution builds serious risks into its decisions.
+- Today, with our volunteer team, we inform every week through Semana iaS, organize events, and translate and publish openly.
+- With funding, we scale it up: getting what is known about the most serious risks into Spanish in days, not months, for Spain, Latin America and the 44.9 million Spanish speakers in the United States, and calling for the development of the most advanced AI to slow down until it can be shown to be safe.
+- Before the end of 2027, millions of Spanish speakers know about these risks and that public pressure reaches decision-makers in the United States, the European Union and the UN.
 - In the long term, we help reduce the risk of advanced AI causing a catastrophe. Our share of that global outcome cannot be measured, but every step towards it can.
 
 ---
@@ -53,9 +53,9 @@ There is demand: 18 AI safety events in Spanish since March 2026, 611 people reg
 This theory rests on four assumptions that we test rather than take for granted:
 
 1. **That language is a real barrier.** People preparing decisions in the Spanish-speaking world stop using knowledge about the most serious risks when it only exists in English, and it is not just a matter of preference.
-2. **That informing works.** When the public and decision-makers know about the most serious risks, they take them into account in public debate, in the European Union and at the UN.
+2. **That informing works.** When the public and decision-makers know about the most serious risks, they take them into account in public debate, at the ballot box and in positions at the European Union and the UN.
 3. **That safeguards reduce risk.** Safety requirements in Spain and the European Union make the development of advanced AI safer, rather than pushing it to countries with fewer requirements.
-4. **That there is time.** This plan looks to 2028. If advanced AI arrives sooner, as leading researchers such as Paul Christiano now warn, we will not wait: we will prioritize informing more people in Spanish, faster, and opening the debate on whether its development should slow down.
+4. **That there is still time.** Paul Christiano, who led AI safety at the US government's AI Safety Institute, thinks there is a real chance that within a year there will be AI systems much better than humans at almost everything. If so, what matters is informing people now and slowing down while we still can, and that is why it is our priority.
 
 If any of them proves false, we will change course and say so in our public review.
 
@@ -68,6 +68,6 @@ If any of them proves false, we will change course and say so in our public revi
 - **March 2027.** Our website with all the material openly available, and our first study.
 - **May 2027.** A study on Spanish-speaking positions for the UN Global Dialogue.
 - **October 2027.** Our first public review of what we have achieved.
-- **2028.** The knowledge is used in Spanish and informs the decisions of at least one institution.
+- **Before the end of 2027.** These risks are known in Spanish and inform the decisions of at least one institution.
 
 **Join us.** What is decided in the coming years will affect us all, and there is room for everyone: as a reader, translator, speaker or funder.
