@@ -63,6 +63,65 @@ const hreflangEN = alternates ? new URL(alternates.en) : new URL(enPath, 'https:
     
     <!-- Analytics -->
     <script defer src="https://cloud.umami.is/script.js" data-website-id="66ab54eb-84bb-4a7e-b165-4e423d010a45"></script>
+    <script is:inline>
+      // Medición de conversiones para informes a financiadores (BlueDot Impact, Coefficient Giving).
+      // Un único escuchador global registra en Umami los clics hacia inscripciones, eventos, boletín y
+      // comunidad, y los envíos de formularios, sin tocar cada componente. Nunca envía datos personales:
+      // solo el tipo de acción, el destino y la página de origen.
+      (function () {
+        var track = function (name, data) {
+          try {
+            if (window.umami && typeof window.umami.track === 'function') window.umami.track(name, data);
+          } catch (e) {}
+        };
+        var reglas = [
+          { test: /jotform\.com/i, evento: 'inscripcion-curso-agi' },
+          { test: /(^|\.)luma\.com|lu\.ma/i, evento: 'click-luma' },
+          { test: /substack\.com/i, evento: 'click-newsletter' },
+          { test: /discord\.(com|gg)/i, evento: 'click-discord' },
+          { test: /bluedot\.org/i, evento: 'click-bluedot' },
+          { test: /altruismoeficaz\.net/i, evento: 'click-lecturas' },
+          { test: /youtube\.com|youtu\.be/i, evento: 'click-youtube' },
+          { test: /linkedin\.com/i, evento: 'click-linkedin' }
+        ];
+        var pagina = function () { return location.pathname; };
+
+        document.addEventListener('click', function (ev) {
+          var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+          if (!a || a.hasAttribute('data-umami-event')) return;
+          var href = a.getAttribute('href') || '';
+          if (/^mailto:/i.test(href)) {
+            track('contacto-email', { pagina: pagina() });
+            return;
+          }
+          var url;
+          try { url = new URL(href, location.href); } catch (e) { return; }
+          if (url.hostname === location.hostname || !/^https?:$/.test(url.protocol)) return;
+          for (var i = 0; i < reglas.length; i++) {
+            if (reglas[i].test.test(url.hostname)) {
+              track(reglas[i].evento, { pagina: pagina(), destino: url.hostname + url.pathname });
+              return;
+            }
+          }
+          track('click-externo', { pagina: pagina(), destino: url.hostname });
+        }, true);
+
+        document.addEventListener('submit', function (ev) {
+          var form = ev.target;
+          if (!form || form.tagName !== 'FORM') return;
+          var action = form.getAttribute('action') || '';
+          var asunto = form.querySelector('input[name="_subject"]');
+          var tipo = /formsubmit\.co/i.test(action) ? 'registro-evento'
+            : /script\.google/i.test(action) ? 'suscripcion'
+            : 'otro';
+          track('envio-formulario', {
+            tipo: tipo,
+            asunto: asunto ? asunto.value : '',
+            pagina: pagina()
+          });
+        }, true);
+      })();
+    </script>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
