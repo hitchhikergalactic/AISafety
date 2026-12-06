@@ -41,6 +41,7 @@ const EmbedAlPulsar: React.FC<EmbedAlPulsarProps> = ({ lang, proveedor, src, tit
         ) : proveedor === 'youtube' ? (
           <button
             type="button"
+            data-embed={proveedor}
             onClick={() => setCargado(true)}
             className="absolute inset-0 block w-full text-left group cursor-pointer"
             aria-label={textos.boton}
@@ -66,7 +67,8 @@ const EmbedAlPulsar: React.FC<EmbedAlPulsarProps> = ({ lang, proveedor, src, tit
             )}
             <button
               type="button"
-              onClick={() => setCargado(true)}
+              data-embed={proveedor}
+            onClick={() => setCargado(true)}
               className="relative inline-flex items-center justify-center rounded-xl bg-principal px-8 py-4 text-[1.1875rem] text-white font-bold hover:bg-principal/90 transition-all shadow-md cursor-pointer"
             >
               {textos.boton}
