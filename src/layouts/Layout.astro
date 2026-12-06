@@ -76,18 +76,29 @@ const hreflangEN = alternates ? new URL(alternates.en) : new URL(enPath, 'https:
         };
         var reglas = [
           { test: /jotform\.com/i, evento: 'inscripcion-curso-agi' },
+          { test: /airtable\.com\/appjg7pwM6YVmobZ6\/pagaXjWme216UK4rV/i, evento: 'formulario-directorio' },
+          { test: /airtable\.com/i, evento: 'click-airtable' },
           { test: /(^|\.)luma\.com|lu\.ma/i, evento: 'click-luma' },
           { test: /substack\.com/i, evento: 'click-newsletter' },
           { test: /discord\.(com|gg)/i, evento: 'click-discord' },
           { test: /bluedot\.org/i, evento: 'click-bluedot' },
           { test: /altruismoeficaz\.net/i, evento: 'click-lecturas' },
           { test: /youtube\.com|youtu\.be/i, evento: 'click-youtube' },
-          { test: /linkedin\.com/i, evento: 'click-linkedin' }
+          { test: /linkedin\.com/i, evento: 'click-linkedin' },
+          { test: /instagram\.com/i, evento: 'click-instagram' }
         ];
         var pagina = function () { return location.pathname; };
 
-        document.addEventListener('click', function (ev) {
-          var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+        var onClick = function (ev) {
+          if (ev.type === 'auxclick' && ev.button !== 1) return;
+          var t = ev.target && ev.target.closest ? ev.target : null;
+          if (!t) return;
+          // Botón «¡Quiero formar parte!»: abre el formulario de alta (el envío se mide aparte).
+          if (t.closest('[data-alta]')) { track('abrir-formulario-alta', { pagina: pagina() }); return; }
+          // Vídeo de YouTube, calendario de Luma o directorio de Airtable que se cargan al pulsar.
+          var emb = t.closest('[data-embed]');
+          if (emb) { track('cargar-' + emb.getAttribute('data-embed'), { pagina: pagina() }); return; }
+          var a = t.closest('a[href]');
           if (!a || a.hasAttribute('data-umami-event')) return;
           var href = a.getAttribute('href') || '';
           if (/^mailto:/i.test(href)) {
@@ -98,13 +109,16 @@ const hreflangEN = alternates ? new URL(alternates.en) : new URL(enPath, 'https:
           try { url = new URL(href, location.href); } catch (e) { return; }
           if (url.hostname === location.hostname || !/^https?:$/.test(url.protocol)) return;
           for (var i = 0; i < reglas.length; i++) {
-            if (reglas[i].test.test(url.hostname)) {
+            if (reglas[i].test.test(url.hostname + url.pathname)) {
               track(reglas[i].evento, { pagina: pagina(), destino: url.hostname + url.pathname });
               return;
             }
           }
           track('click-externo', { pagina: pagina(), destino: url.hostname });
-        }, true);
+        };
+        // click cubre clic normal, Ctrl/Cmd+clic y Enter; auxclick, el clic con la rueda (abrir en pestaña nueva).
+        document.addEventListener('click', onClick, true);
+        document.addEventListener('auxclick', onClick, true);
 
         document.addEventListener('submit', function (ev) {
           var form = ev.target;

@@ -12,10 +12,16 @@ La web carga Umami en `src/layouts/Layout.astro`, y en ese mismo archivo hay un 
 | `click-discord` | Clic hacia el Discord | pagina, destino |
 | `click-bluedot` | Clic hacia bluedot.org | pagina, destino |
 | `click-lecturas` | Clic hacia las lecturas de altruismoeficaz.net | pagina, destino |
-| `click-youtube`, `click-linkedin` | Clic hacia esas redes | pagina, destino |
+| `click-youtube`, `click-linkedin`, `click-instagram` | Clic hacia esas redes | pagina, destino |
+| `formulario-directorio` | Clic hacia el formulario de Airtable del directorio de la red | pagina, destino |
+| `click-airtable` | Cualquier otro enlace a Airtable | pagina, destino |
+| `abrir-formulario-alta` | Clic en un botón «¡Quiero formar parte!» (abre el formulario; el envío es `envio-formulario`) | pagina |
+| `cargar-youtube`, `cargar-luma`, `cargar-airtable` | Clic para cargar un vídeo, el calendario de Luma o el directorio incrustados | pagina |
 | `click-externo` | Cualquier otro enlace externo | pagina, destino |
 | `contacto-email` | Clic en un enlace `mailto:` | pagina |
 | `envio-formulario` | Envío de cualquier formulario de la web | tipo (`suscripcion`, `registro-evento`, `otro`), asunto, pagina |
+
+También se registra el clic con la rueda del ratón (abrir en pestaña nueva). Lo que ocurre dentro de un vídeo, calendario o directorio ya cargado (reproducir, pausar, inscribirse en el calendario incrustado) no lo ve Umami.
 
 Si un enlace ya lleva `data-umami-event`, el escuchador lo ignora y manda el evento propio de Umami.
 
