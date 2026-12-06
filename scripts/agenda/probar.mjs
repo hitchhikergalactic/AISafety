@@ -1,6 +1,6 @@
 // Pruebas del núcleo de la agenda, sin red: node scripts/agenda/probar.mjs
 import assert from 'node:assert/strict';
-import { isoDay, modeOf, cityOf, compatible, route, merge, normalizeAISafety, isWomenFocused, fetchAISafety } from './core.mjs';
+import { isoDay, modeOf, cityOf, compatible, route, merge, normalizeAISafety, isWomenFocused, fetchAISafety, parseLumaCalendar, fetchLumaCalendars, weightOf, isMajor } from './core.mjs';
 
 const ev = (id, city, location, start, end = start, extra = {}) => ({ id, name: id, city, location, start, end, mode: 'in-person', category: 'safety', ...extra });
 
@@ -54,5 +54,30 @@ assert.deepEqual(m.map((e) => e.id), ['manual']);
 
 // Si la API responde con error, se lanza (y el script no toca el archivo guardado)
 await assert.rejects(fetchAISafety({ fetchImpl: async () => ({ ok: false, status: 503 }) }), /503/);
+
+// Luma: lee __NEXT_DATA__, usa el día local del evento, distingue en línea y presencial, y filtra con `onlyWomen`
+const next = (items) => `<html><script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ props: { pageProps: { initialData: { data: { calendar: { api_id: 'cal-x' }, featured_items: items } } } } })}</script></html>`;
+const html = next([
+  { event: { api_id: 'e1', name: 'Wine Wednesdays with WISE', start_at: '2027-01-14T00:30:00Z', timezone: 'America/New_York', location_type: 'offline', geo_address_info: { city: 'Washington', country: 'United States' }, url: 'abc', visibility: 'public' } },
+  { event: { api_id: 'e2', name: 'WISE Global Webinar', start_at: '2027-01-20T17:00:00Z', location_type: 'zoom', url: 'def' } },
+  { event: { api_id: 'e3', name: 'Privado', start_at: '2027-01-21T17:00:00Z', visibility: 'private' } },
+]);
+const wise = parseLumaCalendar(html, { slug: 'wisecommunity', host: 'WISE', women: true });
+assert.deepEqual(wise.map((e) => [e.id, e.start, e.mode, e.city, e.women]), [['luma-e1', '2027-01-13', 'in-person', 'Washington', true], ['luma-e2', '2027-01-20', 'online', null, true]]);
+const bluedot = parseLumaCalendar(next([
+  { event: { api_id: 'b1', name: 'Women in AI Safety - Speed Friending', start_at: '2027-02-01T18:00:00Z', location_type: 'offline', geo_address_info: { city: 'London' }, url: 'x' } },
+  { event: { api_id: 'b2', name: 'Alignment course kickoff', start_at: '2027-02-02T18:00:00Z', location_type: 'offline', geo_address_info: { city: 'London' }, url: 'y' } },
+]), { slug: 'bluedotevents', host: 'BlueDot', onlyWomen: true });
+assert.deepEqual(bluedot.map((e) => e.id), ['luma-b1']);
+assert.throws(() => parseLumaCalendar('<html></html>', { slug: 'x' }), /no trae los datos/);
+// Un calendario que falla no tumba a los demás
+const r3 = await fetchLumaCalendars([{ slug: 'roto', host: 'Roto' }, { slug: 'wisecommunity', host: 'WISE', women: true }], { fixtures: { roto: '<html></html>', wisecommunity: html } });
+assert.deepEqual(r3.report.map((x) => x.count), [0, 2]);
+
+// Las grandes citas para mujeres reciben el extra entero; una quedada para mujeres solo suma uno
+assert.equal(weightOf({ name: 'Wine Wednesdays with WISE', type: 'Meetup', category: 'safety', women: true }, { womenBonus: 3 }), 2);
+assert.equal(weightOf({ name: 'AI Safety & Security Summit', type: 'Meetup', category: 'safety', women: true }, { womenBonus: 3 }), 6);
+assert.ok(isMajor({ name: 'AI Safety & Security Summit', type: 'Meetup', category: 'safety' }));
+assert.ok(!isMajor({ name: 'Wine Wednesdays with WISE', type: 'Meetup', category: 'safety' }));
 
 console.log('Pruebas de la agenda: todo bien.');

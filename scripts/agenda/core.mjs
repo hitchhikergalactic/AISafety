@@ -8,6 +8,7 @@
 //   y el script se detiene (sin tocar los datos guardados) si la respuesta no trae eventos con fecha.
 // - Una lista manual (agenda-manual.json) con las cumbres y congresos que la API no recoge. Cada entrada lleva la URL
 //   de la que salen sus fechas; si solo las publican terceros, va con `confirmed: false` y la web lo indica.
+// - Calendarios públicos de Luma (opcional), leídos como scripts/update-events.mjs: los datos van en __NEXT_DATA__.
 import { readFileSync, writeFileSync } from 'node:fs';
 
 export const AISAFETY_API = 'https://aisafety.com/api/v1/events';
@@ -121,6 +122,86 @@ export function normalizeAISafety(ev, matched = new Set()) {
   return e;
 }
 
+// ---------- Luma ----------
+
+// Día local del evento (AAAA-MM-DD) en su zona horaria: un evento a las 19:00 en Washington no pasa al día siguiente.
+const localDay = (iso, tz) => {
+  if (!iso) return null;
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return null;
+  try { return d.toLocaleDateString('sv-SE', { timeZone: tz || 'UTC' }); } catch { return d.toISOString().slice(0, 10); }
+};
+
+// Saca los eventos públicos del HTML de un calendario de Luma. `cal` = { slug, host, women, onlyWomen }:
+// `women: true` marca todos sus eventos como de mujeres; `onlyWomen: true` se queda solo con los que lo son por su nombre
+// (para calendarios generales, como el de BlueDot, que también organiza eventos para mujeres).
+export function parseLumaCalendar(html, cal) {
+  const json = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/)?.[1];
+  if (!json) throw new Error(`luma.com/${cal.slug} no trae los datos del calendario`);
+  const data = JSON.parse(json)?.props?.pageProps?.initialData?.data;
+  if (!data?.calendar) throw new Error(`luma.com/${cal.slug} no es un calendario`);
+  const seen = new Map();
+  const walk = (node) => {
+    if (Array.isArray(node)) return node.forEach(walk);
+    if (!node || typeof node !== 'object') return;
+    const ev = node.event;
+    if (ev && typeof ev === 'object' && ev.start_at && ev.api_id && !seen.has(ev.api_id)) seen.set(ev.api_id, ev);
+    Object.values(node).forEach(walk);
+  };
+  walk(data);
+  return [...seen.values()]
+    .filter((ev) => ev.visibility === undefined || ev.visibility === 'public')
+    .map((ev) => {
+      const place = ev.geo_address_info ?? {};
+      const online = ev.location_type && ev.location_type !== 'offline';
+      const location = online ? 'Online' : [place.city, place.country].filter(Boolean).join(', ') || null;
+      const name = String(ev.name ?? '').trim();
+      const e = {
+        id: `luma-${ev.api_id}`,
+        name,
+        start: localDay(ev.start_at, ev.timezone),
+        end: localDay(ev.end_at ?? ev.start_at, ev.timezone),
+        deadline: null,
+        location,
+        city: online ? null : place.city ?? null,
+        mode: online ? 'online' : 'in-person',
+        type: 'Meetup',
+        host: cal.host,
+        cost: null,
+        url: ev.url ? `https://luma.com/${ev.url}` : `https://luma.com/${cal.slug}`,
+        source: `Luma: ${cal.host}`,
+        confirmed: true,
+        category: 'safety',
+      };
+      e.women = Boolean(cal.women) || isWomenFocused(name);
+      return e;
+    })
+    .filter((e) => e.name && e.start && (!cal.onlyWomen || e.women));
+}
+
+export async function fetchLumaCalendars(calendars, { fetchImpl = fetch, fixtures = null } = {}) {
+  const out = { events: [], report: [] };
+  for (const cal of calendars) {
+    try {
+      let html = fixtures?.[cal.slug];
+      if (html === undefined && fixtures) throw new Error('sin datos de prueba');
+      if (html === undefined) {
+        const res = await fetchImpl(`https://luma.com/${cal.slug}`, { headers: { 'User-Agent': 'Mozilla/5.0 (women4aisafety.com)' } });
+        if (!res.ok) throw new Error(`luma.com/${cal.slug} respondió ${res.status}`);
+        html = await res.text();
+      }
+      const evs = parseLumaCalendar(html, cal);
+      out.events.push(...evs);
+      out.report.push({ name: cal.host, url: `https://luma.com/${cal.slug}`, count: evs.length });
+    } catch (error) {
+      // Un calendario que falla no tumba los demás: se anota y se sigue.
+      console.warn(`Luma ${cal.slug}: ${error.message}`);
+      out.report.push({ name: cal.host, url: `https://luma.com/${cal.slug}`, count: 0, error: error.message });
+    }
+  }
+  return out;
+}
+
 // ---------- unión ----------
 
 const key = (e) => `${e.start}|${e.name.toLowerCase().replace(/[^a-z0-9]+/g, '')}`;
@@ -141,7 +222,7 @@ export function merge(lists, today = todayMadrid()) {
 // Peso de cada evento al elegir la ruta: las grandes citas pesan más que una quedada local.
 // Las entradas de la lista manual pueden fijar el suyo con `weight` (p. ej., menos a una cumbre solo por invitación).
 export function weightOf(e, { womenBonus = 0 } = {}) {
-  if (typeof e.weight === 'number') return e.weight + (e.women ? womenBonus : 0);
+  if (typeof e.weight === 'number') return e.weight + (e.women ? (e.weight >= 3 ? womenBonus : Math.min(1, womenBonus)) : 0);
   let w = 1;
   if (e.category === 'governance') w = 6;
   else if (/EA Global/i.test(e.name) && !/EAGx/i.test(e.name)) w = 6;
@@ -150,7 +231,8 @@ export function weightOf(e, { womenBonus = 0 } = {}) {
   else if (/EAGx|EA Summit/i.test(e.name)) w = 4;
   else if (/workshop|summit|symposium/i.test(`${e.type ?? ''} ${e.name}`)) w = 3;
   else if (/hackathon|fair/i.test(`${e.type ?? ''} ${e.name}`)) w = 2;
-  if (e.women) w += womenBonus;
+  // El extra por ser para mujeres va entero a las grandes citas; a una quedada solo le suma uno, para que no desplace a un congreso.
+  if (e.women) w += w >= 3 ? womenBonus : Math.min(1, womenBonus);
   return w;
 }
 
@@ -179,6 +261,9 @@ const regionOf = (location) => {
   return Object.keys(REGION).find((r) => REGION[r].includes(country)) ?? null;
 };
 const days = (a, b) => Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 864e5);
+
+// Una cita grande (congreso, cumbre, taller, foro) frente a una quedada o una charla.
+export const isMajor = (e) => weightOf(e) >= 3;
 
 // Se puede ir a `b` después de `a` si da tiempo a viajar: en la misma ciudad basta con que `b` no empiece antes que `a`;
 // en la misma región hace falta empezar al día siguiente de terminar `a`; entre regiones, dos días después.
