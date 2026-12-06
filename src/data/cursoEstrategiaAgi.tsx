@@ -128,8 +128,8 @@ export const cursoAlumniBlueDot: {
 
 // «Lo que dicen quienes deciden»: las mismas citas, personas y fuentes que «What leaders are saying» de
 // bluedot.org/courses/agi-strategy, en el mismo orden. En inglés, el texto original; en español, traducción de iaS.
-// FOTOS: de Wikimedia Commons con licencia libre (crédito en `creditoFotos`). Amodei, sin foto: las que hay en Commons
-// tienen la licencia en duda (Getty, Crown copyright). Mientras `foto` esté vacío se muestran las iniciales. Para poner una, guarda la imagen
+// FOTOS: von der Leyen, Pichai y Sacks, de Wikimedia Commons con licencia libre (crédito en `creditoFotos`); la de Amodei
+// la aportó iaS. Mientras `foto` esté vacío se muestran las iniciales. Para poner una, guarda la imagen
 // cuadrada en public/images/citas/ con el nombre de `fotoPrevista` y copia esa ruta en `foto`.
 export const cursoCitasLideres: {
   nombre: string;
@@ -150,6 +150,7 @@ export const cursoCitasLideres: {
     },
     fuente: 'https://arstechnica.com/ai/2025/01/anthropic-chief-says-ai-could-surpass-almost-all-humans-at-almost-everything-shortly-after-2027/',
     fotoPrevista: '/images/citas/amodei.jpg',
+    foto: '/images/citas/amodei.jpg', // foto aportada por iaS (06-12-2026)
   },
   {
     nombre: 'Ursula von der Leyen',
