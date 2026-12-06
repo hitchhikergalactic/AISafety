@@ -42,11 +42,6 @@ const Eventos: React.FC<{ lang: Language }> = ({ lang }) => {
             <div>
               <h1 className="como-h2 text-secundarios-dark dark:text-white !mb-3">{c.titulo}</h1>
               <p className="!mb-0 text-balance">{c.entradilla}</p>
-              {lang === 'es' && (
-                <a href="/agenda" className="inline-block mt-3 font-sans font-bold text-principal-texto underline underline-offset-4 hover:no-underline">
-                  Agenda mundial: congresos, cumbres y plazos de solicitud →
-                </a>
-              )}
             </div>
             <a
               href={conUtm(CALENDARIO_LUMA, 'eventos')}
