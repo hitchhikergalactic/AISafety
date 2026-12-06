@@ -19,6 +19,7 @@ const papersCollection = defineCollection({
     image: z.string().optional(),
     imageAlt: z.string().optional(),
     translatedByUrl: z.string().url().optional(),
+    writtenByUrl: z.string().url().optional(),
   }),
 });
 
@@ -40,6 +41,7 @@ const papersEnCollection = defineCollection({
     image: z.string().optional(),
     imageAlt: z.string().optional(),
     translatedByUrl: z.string().url().optional(),
+    writtenByUrl: z.string().url().optional(),
   }),
 });
 

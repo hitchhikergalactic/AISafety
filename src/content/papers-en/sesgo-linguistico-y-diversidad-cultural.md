@@ -3,6 +3,7 @@ title: "Linguistic Bias and Cultural Diversity in the Evaluation of Language Mod
 summary: "This editorial reflects on how the biases of language models can particularly affect those of us who use AI in Spanish. Drawing on the findings of SESGO and the concept of Digital Linguistic Bias, it examines how the unequal representation of Spanish varieties and the lack of cultural context can lead these systems to reproduce, and even reinforce, existing inequalities. In light of this, it highlights the need to develop an AI that not only speaks Spanish, but is also able to represent the diversity of those who speak it."
 originalAuthors: ["Robles Melissa", "Catalina Bernal", "Denniss Raigoso", "Mateo Dulce Rubio"]
 writtenBy: "Lucía Kubusch Ramírez"
+writtenByUrl: "https://www.linkedin.com/in/lucia-kubusch/"
 authorBio: "A lawyer specialized in Technology Law and a graduate in International Relations and International and European Law, she focuses on how artificial intelligence is transforming our institutions, rights, and societies. Her work explores questions of AI governance, regulation, and safety, as well as the social and cultural challenges associated with its development. She currently takes part in several initiatives in this field, combining legal, social, and ethical perspectives."
 translatedBy: "iaS Team"
 originalPaperUrl: "https://ojs.aaai.org/index.php/AIES/article/view/36707/38845"
