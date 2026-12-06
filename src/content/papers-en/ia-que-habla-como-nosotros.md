@@ -1,12 +1,13 @@
 ---
 title: "An AI That Speaks Like Us Can Also Prejudge Like Us"
 summary: "This editorial examines the challenge of adapting language models to Spanish and Catalan without reproducing the stereotypes present in the social contexts from which they learn. Drawing on EsBBQ and CaBBQ, it analyzes how the evaluated models tend to fail in ambiguous scenarios and how, in this benchmark, better performance may coincide with greater reliance on social biases. These results are considered alongside Gamboa et al.'s review of multilingual bias, Hofmann et al.'s study of dialect prejudice, and Google's proposal to incorporate cultural context and local collaboration. It argues that linguistic and cultural adaptation should be accompanied by evaluations specific to the communities and contexts in which these systems are used."
-originalAuthors: ["Ruiz-Fernández, V.", "Mina, M.", "Falcão, J.", "Vasquez Reina, L. A.", "Salles, A.", "Gonzalez-Agirre, A.", "Perez-de-Viñaspre, O."]
+originalAuthors: ["Valle Ruiz-Fernández", "Mario Mina", "Júlia Falcão", "Luis Vasquez-Reina", "Anna Sallés", "Aitor Gonzalez-Agirre", "Olatz Perez-de-Viñaspre"]
 writtenBy: "Lucía Kubusch Ramírez"
 authorBio: "A lawyer specialized in Technology Law and a graduate in International Relations and International and European Law, she focuses on how artificial intelligence is transforming our institutions, rights, and societies. Her work explores questions of AI governance, regulation, and safety, as well as the social and cultural challenges associated with its development. She currently takes part in several initiatives in this field, combining legal, social, and ethical perspectives."
 translatedBy: "Lucía Kubusch Ramírez"
 translatedByUrl: "https://www.linkedin.com/in/lucia-kubusch/"
-originalPaperUrl: "https://doi.org/10.63317/2u47873noowf"
+originalPaperUrl: "https://www.aisafety.es/EsBBQ-CaBBQ-Ruiz-Fernandez-et-al.pdf"
+traslationPaperUrl: "/EsBBQ-CaBBQ-traduccion-ES.pdf"
 keywords: ["Large language models (LLMs)", "Social bias", "Spanish", "Catalan", "AI evaluation"]
 image: "/biblioteca/ia-que-habla-como-nosotros.png"
 imageAlt: "Two speech bubbles, in Spanish and Catalan, with the same question: the model picks a person instead of answering that it cannot be known."
