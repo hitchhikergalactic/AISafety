@@ -208,6 +208,7 @@ export const cursoEstrategiaAgiContent = {
     heroCard: 'Un curso gratuito de cinco semanas, en línea y en español, para entender la estrategia ante la IA General y salir con un plan propio para contribuir.',
     heroCardMeta: 'Del 11 de enero al 14 de febrero de 2027',
     heroCtaPlazo: 'Inscríbete hasta el 13 de diciembre',
+    opcionIngles: { antes: '¿Prefieres hacerlo en inglés?', enlace: 'Inscríbete en el curso de BlueDot Impact' },
     heroImageAlt: 'Público en un evento de iaS en Madrid, con el logo de BlueDot Impact en la pantalla.',
     ctaHint: 'Formulario de 5 minutos. Sabrás si tienes plaza antes del 21 de diciembre.',
     // Párrafo con enlace: el texto de «link» es el que se enlaza a «href»
@@ -272,6 +273,7 @@ export const cursoEstrategiaAgiContent = {
     heroCard: 'A free five-week course, online and in Spanish, to understand AGI strategy and leave with your own plan to contribute.',
     heroCardMeta: 'January 11 to February 14, 2027',
     heroCtaPlazo: 'Apply by December 13',
+    opcionIngles: { antes: 'Prefer to take it in English?', enlace: 'Apply to the BlueDot Impact course' },
     heroImageAlt: 'Audience at an iaS event in Madrid, with the BlueDot Impact logo on screen.',
     ctaHint: '5-minute form. You will know whether you have a place before December 21.',
     startNowNote: {

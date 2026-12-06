@@ -42,6 +42,23 @@ const BotonInscripcion: React.FC<{ texto: string }> = ({ texto }) => (
   </a>
 );
 
+// Curso de BlueDot en inglés: la otra salida de la página, siempre bajo el botón de inscripción y en segundo plano.
+// Quien no se apunta a la cohorte en español tiene que salir con el curso en inglés, no con las manos vacías
+const CURSO_BLUEDOT = 'https://bluedot.org/courses/agi-strategy';
+const OpcionIngles: React.FC<{ texto: { antes: string; enlace: string }; oscuro?: boolean }> = ({ texto, oscuro = false }) => (
+  <p className={`font-sans text-sm ${oscuro ? 'text-white/80' : 'text-secundarios-dark/80 dark:text-secundarios-light/80'}`}>
+    {texto.antes}{' '}
+    <a
+      href={CURSO_BLUEDOT}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={`font-semibold underline underline-offset-4 hover:no-underline ${oscuro ? 'text-white' : 'text-principal-texto'}`}
+    >
+      {texto.enlace}
+    </a>
+  </p>
+);
+
 // Tres columnas separadas por líneas finas, sin cajas; por debajo de 1024 px van una bajo otra (en tableta, tres columnas parten los títulos palabra a palabra) (como «Qué te llevas» y «¿Para quién es?»)
 const Columnas: React.FC<{ items: readonly { titulo: string; texto: string }[] }> = ({ items }) => (
   <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-0">
@@ -87,7 +104,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
           <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-8 pt-16 md:pt-24 pb-14 md:pb-20 grid grid-cols-1 xl:grid-cols-[1fr_24rem] gap-10 xl:gap-16 items-end">
             <div>
               {/* Logo de BlueDot (blanco: la portada es oscura en los dos modos). El SVG trae margen transparente (lienzo 261×101), que se compensa con margen negativo, como en la portada de la web */}
-              <a href="https://bluedot.org/" target="_blank" rel="noopener noreferrer" className="mb-8 inline-flex flex-col items-start gap-1 no-underline transition-opacity hover:opacity-80">
+              <a href={CURSO_BLUEDOT} target="_blank" rel="noopener noreferrer" className="mb-8 inline-flex flex-col items-start gap-1 no-underline transition-opacity hover:opacity-80">
                 <span className="font-sans text-xs font-bold uppercase tracking-[0.12em] text-white/70">{content.curriculoDe}</span>
                 <img src={logoBlueDotBlanco.src} alt="BlueDot Impact" width={261} height={101} className="w-[200px] h-auto -my-[24px] -mx-[11px]" />
               </a>
@@ -107,6 +124,9 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
               <p className="font-sans text-sm text-white/80 mb-6">{content.heroCardMeta}</p>
               <BotonInscripcion texto={content.heroCtaPlazo} />
               <p className="mt-4 font-sans text-sm text-white/80">{content.ctaHint}</p>
+              <div className="mt-4 border-t border-white/15 pt-4">
+                <OpcionIngles texto={content.opcionIngles} oscuro />
+              </div>
             </div>
           </div>
         </section>
@@ -236,6 +256,9 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
             <p className="font-sans text-white/80 mb-4">{content.bandaEyebrow}</p>
             <h2 className="!text-3xl md:!text-5xl !leading-tight text-balance !text-white mb-8">{content.bandaTitle}</h2>
             <BotonInscripcion texto={content.heroCtaPlazo} />
+            <div className="mt-6">
+              <OpcionIngles texto={content.opcionIngles} oscuro />
+            </div>
           </div>
         </section>
 
@@ -292,6 +315,11 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
           <p className="max-w-3xl text-secundarios-dark/80 dark:text-secundarios-light/80 leading-relaxed">
             {parseText(content.note)}
           </p>
+          {/* Cierre de la página: las dos salidas otra vez, para que nadie llegue al final sin una */}
+          <div className="mt-10 flex flex-col items-start gap-4">
+            <BotonInscripcion texto={content.heroCtaPlazo} />
+            <OpcionIngles texto={content.opcionIngles} />
+          </div>
         </section>
       </main>
 
