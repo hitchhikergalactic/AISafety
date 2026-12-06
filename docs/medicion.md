@@ -12,7 +12,7 @@ La web carga Umami en `src/layouts/Layout.astro`, y en ese mismo archivo hay un 
 | `click-discord` | Clic hacia el Discord | pagina, destino |
 | `click-bluedot` | Clic hacia bluedot.org | pagina, destino |
 | `click-lecturas` | Clic hacia las lecturas de altruismoeficaz.net | pagina, destino |
-| `click-youtube`, `click-linkedin` | Clic hacia esas redes | pagina, destino |
+| `click-youtube`, `click-linkedin`, `click-instagram` | Clic hacia esas redes | pagina, destino |
 | `click-externo` | Cualquier otro enlace externo | pagina, destino |
 | `contacto-email` | Clic en un enlace `mailto:` | pagina |
 | `envio-formulario` | Envío de cualquier formulario de la web | tipo (`suscripcion`, `registro-evento`, `otro`), asunto, pagina |
