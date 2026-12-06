@@ -110,6 +110,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
               </a>
               <h5 className="mb-4 uppercase !text-white/90">{content.eyebrow}</h5>
               <h1 className="como-h2 mb-6 leading-tight tracking-tight text-balance !text-white">{content.pageTitle}</h1>
+              <p className="mb-6 max-w-2xl border-l-2 border-principal pl-4 font-sans !text-sm md:!text-base !text-white/85 leading-relaxed">{parseText(content.definicion)}</p>
               <p className="bajadapages !mb-0 max-w-2xl !text-white/90 leading-relaxed">
                 {parseText(content.heroText.before)}
                 <a href={content.heroText.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-white underline underline-offset-4 hover:no-underline">

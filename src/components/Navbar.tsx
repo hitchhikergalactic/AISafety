@@ -98,7 +98,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang }) => {
           { label: "Mapa conceptual", path: "/mapa-conceptual" },
         ] : []),
         { label: t.seminario?.submenu || "Seminario BlueDot", path: "/seminario-bluedot-impact" },
-        { label: lang === 'es' ? "Curso Estrategia AGI" : "AGI Strategy Course", path: "/curso-estrategia-agi" },
+        { label: lang === 'es' ? "Curso Estrategia IAG" : "AGI Strategy Course", path: "/curso-estrategia-agi" },
         { label: lang === 'es' ? "Radar de papers" : "Paper digest", path: "/biblioteca-papers" }
       ]
     },

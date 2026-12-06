@@ -41,7 +41,7 @@ export const eventosPropios: Evento[] = [
   },
   {
     id: 'curso-estrategia-agi-2027-1',
-    nombre: 'Curso de Estrategia ante la IA General',
+    nombre: 'Curso de Estrategia ante la IAG',
     nombreEn: 'AGI Strategy Course',
     url: 'https://form.jotform.com/262144003863046',
     inicio: '2027-01-11T00:00:00+01:00',
