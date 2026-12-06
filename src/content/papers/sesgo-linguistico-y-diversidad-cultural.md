@@ -4,7 +4,8 @@ summary: "Esta editorial reflexiona sobre cómo los sesgos de los modelos de len
 originalAuthors: ["Robles Melissa", "Catalina Bernal", "Denniss Raigoso", "Mateo Dulce Rubio"]
 writtenBy: "Lucía Kubusch Ramírez"
 authorBio: "Jurista especializada en Derecho Tecnológico y graduada en Relaciones Internacionales y Derecho Internacional y Europeo, centra su interés en cómo la inteligencia artificial está transformando nuestras instituciones, derechos y sociedades. Su trabajo explora cuestiones de gobernanza, regulación y seguridad de la IA, así como los retos sociales y culturales asociados a su desarrollo. Actualmente participa en distintas iniciativas en este ámbito, desde una perspectiva que combina sus dimensiones jurídicas, sociales y éticas."
-translatedBy: "Equipo iaS"
+translatedBy: "Osmani Redondo"
+translatedByUrl: "https://www.linkedin.com/in/osmani/"
 originalPaperUrl: "https://ojs.aaai.org/index.php/AIES/article/view/36707/38845"
 traslationPaperUrl: "/SESGO-Spanish-Evaluation-of-Stereotypical-Generative-Output-ES.pdf"
 translationNote: "el presente artículo acompaña la traducción no oficial al español de una investigación publicada en AAAI/ACM 'Conference on AI, Ethics, and Society (AIES 2025)'. La herramienta utilizada para la traducción es DeepL."
