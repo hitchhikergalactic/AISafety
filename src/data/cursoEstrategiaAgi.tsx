@@ -128,7 +128,8 @@ export const cursoAlumniBlueDot: {
 
 // «Lo que dicen quienes deciden»: las mismas citas, personas y fuentes que «What leaders are saying» de
 // bluedot.org/courses/agi-strategy, en el mismo orden. En inglés, el texto original; en español, traducción de iaS.
-// FOTOS: aún no hay. Mientras `foto` esté vacío se muestran las iniciales. Para poner una, guarda la imagen
+// FOTOS: de Wikimedia Commons con licencia libre (crédito en `creditoFotos`). Amodei, sin foto: las que hay en Commons
+// tienen la licencia en duda (Getty, Crown copyright). Mientras `foto` esté vacío se muestran las iniciales. Para poner una, guarda la imagen
 // cuadrada en public/images/citas/ con el nombre de `fotoPrevista` y copia esa ruta en `foto`.
 export const cursoCitasLideres: {
   nombre: string;
@@ -160,6 +161,7 @@ export const cursoCitasLideres: {
     },
     fuente: 'https://neighbourhood-enlargement.ec.europa.eu/news/2023-state-union-address-president-von-der-leyen-2023-09-13_en',
     fotoPrevista: '/images/citas/von-der-leyen.jpg',
+    foto: '/images/citas/von-der-leyen.jpg', // Commons: «Ursula von der Leyen 2024.jpg», EPP/Benjamin Brolet, CC BY 2.0
   },
   {
     nombre: 'Sundar Pichai',
@@ -171,6 +173,7 @@ export const cursoCitasLideres: {
     },
     fuente: 'https://garrisonlovely.substack.com/p/a-compilation-of-tech-executives',
     fotoPrevista: '/images/citas/pichai.jpg',
+    foto: '/images/citas/pichai.jpg', // Commons: «Sundar Pichai - 2023 (cropped).jpg», © UE/Lukasz Kobus, CC BY 4.0
   },
   {
     nombre: 'David Sacks',
@@ -182,6 +185,7 @@ export const cursoCitasLideres: {
     },
     fuente: 'https://x.com/HumanHarlan/status/1864858286065111298',
     fotoPrevista: '/images/citas/sacks.jpg',
+    foto: '/images/citas/sacks.jpg', // Commons: «David Sacks in March 2025.jpg», Casa Blanca, dominio público
   },
 ];
 
@@ -245,6 +249,8 @@ export const cursoEstrategiaAgiContent = {
     ],
     testimoniosTitle: 'Qué dicen quienes lo han hecho',
     lideresTitle: 'Lo que dicen quienes deciden',
+    curriculoDe: 'Con el currículo de',
+    creditoFotos: 'Fotos: EPP/Benjamin Brolet (CC BY 2.0); © Unión Europea/Lukasz Kobus (CC BY 4.0); Casa Blanca (dominio público), vía Wikimedia Commons.',
     fuenteLabel: 'Fuente',
     fuenteAria: 'Fuente de la cita de',
     pestanaNueva: 'se abre en una pestaña nueva',
@@ -306,6 +312,8 @@ export const cursoEstrategiaAgiContent = {
     ],
     testimoniosTitle: 'What participants say',
     lideresTitle: 'What leaders are saying',
+    curriculoDe: 'Curriculum by',
+    creditoFotos: 'Photos: EPP/Benjamin Brolet (CC BY 2.0); © European Union/Lukasz Kobus (CC BY 4.0); The White House (public domain), via Wikimedia Commons.',
     fuenteLabel: 'Source',
     fuenteAria: 'Source of the quote by',
     pestanaNueva: 'opens in a new tab',

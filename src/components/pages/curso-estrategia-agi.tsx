@@ -13,6 +13,10 @@ import {
 import { parseText } from '@utils/parseText';
 import { ArrowRight, ArrowUpRight, BookOpen, Gift, Monitor, Languages, CalendarDays, Clock, Users } from 'lucide-react';
 import fotoPortada from '../../assets/madrid/primer-evento-publico.webp';
+import logoBlueDot from '../../assets/logos__bluedot_impact.svg';
+import logoBlueDotBlanco from '../../assets/logos__bluedot_impact_white.svg';
+import logoIas from '../../assets/logo-ias-color.svg';
+import logoIasBlanco from '../../assets/logo-ias-blanco.svg';
 
 // Formulario de inscripción a la cohorte (Jotform)
 const FORMULARIO = 'https://form.jotform.com/262144003863046';
@@ -82,6 +86,11 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
 
           <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-8 pt-16 md:pt-24 pb-14 md:pb-20 grid grid-cols-1 xl:grid-cols-[1fr_24rem] gap-10 xl:gap-16 items-end">
             <div>
+              {/* Logo de BlueDot (blanco: la portada es oscura en los dos modos). El SVG trae margen transparente (lienzo 261×101), que se compensa con margen negativo, como en la portada de la web */}
+              <a href="https://bluedot.org/" target="_blank" rel="noopener noreferrer" className="mb-8 inline-flex flex-col items-start gap-1 no-underline transition-opacity hover:opacity-80">
+                <span className="font-sans text-xs font-bold uppercase tracking-[0.12em] text-white/70">{content.curriculoDe}</span>
+                <img src={logoBlueDotBlanco.src} alt="BlueDot Impact" width={261} height={101} className="w-[200px] h-auto -my-[24px] -mx-[11px]" />
+              </a>
               <h5 className="mb-4 uppercase !text-white/90">{content.eyebrow}</h5>
               <h1 className="como-h2 mb-6 leading-tight tracking-tight text-balance !text-white">{content.pageTitle}</h1>
               <p className="bajadapages !mb-0 max-w-2xl !text-white/90 leading-relaxed">
@@ -217,6 +226,8 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
               ))}
             </ul>
           </div>
+          {/* Crédito de las fotos que exigen las licencias CC BY */}
+          <div className="mt-10 lg:ml-[calc(33.333%+1rem)] font-sans text-xs text-secundarios-dark/70 dark:text-secundarios-light/70">{content.creditoFotos}</div>
         </section>
 
         {/* Franja oscura con la llamada a inscribirse */}
@@ -270,6 +281,14 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
         </section>
 
         <section className="max-w-7xl mx-auto px-6 md:px-12 lg:px-8 pb-20 md:pb-28">
+          {/* iaS × BlueDot Impact, como en las tarjetas del meetup: versión de color en modo claro y blanca en oscuro */}
+          <div className="mb-6 flex items-center gap-3 md:gap-5">
+            <img src={logoIas.src} alt="iaS" width={160} height={70} className="h-8 md:h-10 w-auto dark:hidden" />
+            <img src={logoIasBlanco.src} alt="iaS" width={160} height={70} className="h-8 md:h-10 w-auto hidden dark:block" />
+            <span aria-hidden="true" className="font-sans text-2xl font-bold text-secundarios-dark/50 dark:text-secundarios-light/50">×</span>
+            <img src={logoBlueDot.src} alt="BlueDot Impact" width={261} height={101} className="w-[200px] md:w-[260px] h-auto -my-[24px] -mx-[11px] md:-my-[31px] md:-mx-[14px] dark:hidden" />
+            <img src={logoBlueDotBlanco.src} alt="BlueDot Impact" width={261} height={101} className="w-[200px] md:w-[260px] h-auto -my-[24px] -mx-[11px] md:-my-[31px] md:-mx-[14px] hidden dark:block" />
+          </div>
           <p className="max-w-3xl text-secundarios-dark/80 dark:text-secundarios-light/80 leading-relaxed">
             {parseText(content.note)}
           </p>
