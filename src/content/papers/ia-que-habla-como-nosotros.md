@@ -1,12 +1,13 @@
 ---
 title: "Una IA que habla como nosotros también puede prejuzgar como nosotros"
 summary: "Este editorial examina el reto de adaptar los modelos de lenguaje al español y al catalán sin reproducir los estereotipos presentes en los contextos sociales de los que aprenden. A partir de EsBBQ y CaBBQ, analiza cómo los modelos evaluados tienden a fallar en escenarios ambiguos y cómo, en esta prueba, un mejor rendimiento puede coincidir con una mayor dependencia de los sesgos sociales; estos resultados se ponen en relación con la revisión de Gamboa et al. sobre el sesgo multilingüe, con el estudio de Hofmann et al. sobre los prejuicios asociados al dialecto y con la propuesta de Google de incorporar el contexto cultural y la colaboración local. Sostiene, por último, que la adaptación lingüística y cultural debe ir acompañada de evaluaciones específicas para las comunidades y los contextos en los que se utilizan estos sistemas."
-originalAuthors: ["Ruiz-Fernández, V.", "Mina, M.", "Falcão, J.", "Vasquez Reina, L. A.", "Salles, A.", "Gonzalez-Agirre, A.", "Perez-de-Viñaspre, O."]
+originalAuthors: ["Valle Ruiz-Fernández", "Mario Mina", "Júlia Falcão", "Luis Vasquez-Reina", "Anna Sallés", "Aitor Gonzalez-Agirre", "Olatz Perez-de-Viñaspre"]
 writtenBy: "Lucía Kubusch Ramírez"
 authorBio: "Jurista especializada en Derecho Tecnológico y graduada en Relaciones Internacionales y Derecho Internacional y Europeo, centra su interés en cómo la inteligencia artificial está transformando nuestras instituciones, derechos y sociedades. Su trabajo explora cuestiones de gobernanza, regulación y seguridad de la IA, así como los retos sociales y culturales asociados a su desarrollo. Actualmente participa en distintas iniciativas en este ámbito, desde una perspectiva que combina sus dimensiones jurídicas, sociales y éticas."
 translatedBy: "Lucía Kubusch Ramírez"
 translatedByUrl: "https://www.linkedin.com/in/lucia-kubusch/"
-originalPaperUrl: "https://doi.org/10.63317/2u47873noowf"
+originalPaperUrl: "https://www.aisafety.es/EsBBQ-CaBBQ-Ruiz-Fernandez-et-al.pdf"
+traslationPaperUrl: "/EsBBQ-CaBBQ-traduccion-ES.pdf"
 keywords: ["Modelos de lenguaje masivos (MLM)", "Sesgo social", "Español", "Catalán", "Evaluación de IA"]
 image: "/biblioteca/ia-que-habla-como-nosotros.png"
 imageAlt: "Dos bocadillos de diálogo, en español y en catalán, con la misma pregunta: el modelo elige a una persona en lugar de responder que no se puede saber."
