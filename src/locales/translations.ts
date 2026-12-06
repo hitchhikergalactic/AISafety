@@ -165,7 +165,7 @@ export const translations = {
       keywords: "Palabras clave",
       noPapers: "No hay papers disponibles en la biblioteca en este momento.",
       writtenBy: "Escrito por",
-      translatedBy: "Traducido por",
+      translatedBy: "Traducción del estudio",
       originalAuthors: "Investigadores",
     },
     subscribe: {
@@ -354,7 +354,7 @@ export const translations = {
       keywords: "Keywords",
       noPapers: "No papers available in the library at the moment.",
       writtenBy: "By",
-      translatedBy: "Translated by",
+      translatedBy: "Study translated by",
       originalAuthors: "Original authors",
       traslationPaperUrl: "Read Spanish Translation"
     },
