@@ -126,6 +126,65 @@ export const cursoAlumniBlueDot: {
   { nombre: 'Felix Moronta', cargo: 'International Centre for Genetic Engineering & Biotechnology', linkedin: 'https://www.linkedin.com/in/morontafelix/', foto: morontaImg.src },
 ];
 
+// «Lo que dicen quienes deciden»: las mismas citas, personas y fuentes que «What leaders are saying» de
+// bluedot.org/courses/agi-strategy, en el mismo orden. En inglés, el texto original; en español, traducción de iaS.
+// FOTOS: aún no hay. Mientras `foto` esté vacío se muestran las iniciales. Para poner una, guarda la imagen
+// cuadrada en public/images/citas/ con el nombre de `fotoPrevista` y copia esa ruta en `foto`.
+export const cursoCitasLideres: {
+  nombre: string;
+  iniciales: string;
+  cargo: { es: string; en: string };
+  cita: { es: string; en: string };
+  fuente: string;
+  fotoPrevista: string;
+  foto?: string;
+}[] = [
+  {
+    nombre: 'Dario Amodei',
+    iniciales: 'DA',
+    cargo: { es: 'Consejero delegado de Anthropic', en: 'CEO, Anthropic' },
+    cita: {
+      es: 'La IA podría superar a casi todos los seres humanos en casi todo poco después de 2027.',
+      en: 'AI could surpass almost all humans at almost everything shortly after 2027.',
+    },
+    fuente: 'https://arstechnica.com/ai/2025/01/anthropic-chief-says-ai-could-surpass-almost-all-humans-at-almost-everything-shortly-after-2027/',
+    fotoPrevista: '/images/citas/amodei.jpg',
+  },
+  {
+    nombre: 'Ursula von der Leyen',
+    iniciales: 'UL',
+    cargo: { es: 'Presidenta de la Comisión Europea', en: 'President, European Commission' },
+    cita: {
+      es: 'No debemos subestimar las amenazas reales que plantea la IA [mientras] tenemos una ventana de oportunidad cada vez más estrecha para guiar esta tecnología de forma responsable.',
+      en: 'We should not underestimate the real threats coming from AI [while] we have a narrowing window of opportunity to guide this technology responsibly.',
+    },
+    fuente: 'https://neighbourhood-enlargement.ec.europa.eu/news/2023-state-union-address-president-von-der-leyen-2023-09-13_en',
+    fotoPrevista: '/images/citas/von-der-leyen.jpg',
+  },
+  {
+    nombre: 'Sundar Pichai',
+    iniciales: 'SP',
+    cargo: { es: 'Consejero delegado de Google', en: 'CEO, Google' },
+    cita: {
+      es: 'Siempre he pensado que la IA es la tecnología más profunda en la que trabaja la humanidad. Más profunda que el fuego, la electricidad o cualquier cosa que hayamos hecho antes… El riesgo es que, en algún momento, la humanidad pierda el control de la tecnología que está desarrollando.',
+      en: "I've always thought of AI as the most profound technology humanity is working on. More profound than fire or electricity or anything that we've done in the past… The downside is, at some point, that humanity loses control of the technology it's developing.",
+    },
+    fuente: 'https://garrisonlovely.substack.com/p/a-compilation-of-tech-executives',
+    fotoPrevista: '/images/citas/pichai.jpg',
+  },
+  {
+    nombre: 'David Sacks',
+    iniciales: 'DS',
+    cargo: { es: 'Responsable de IA y criptomonedas de la Casa Blanca', en: 'White House AI and Crypto Czar' },
+    cita: {
+      es: 'Estoy totalmente a favor de acelerar el progreso tecnológico, pero hay algo inquietante en que OpenAI declare abiertamente que su misión es crear la IA General… La IA General es una posible especie sucesora… En la medida en que de verdad pueda lograrse, es motivo de preocupación.',
+      en: "I'm all in favor of accelerating technological progress, but there is something unsettling about the way OpenAI explicitly declares its mission to be the creation of AGI… AGI is a potential successor species… To the extent it might actually succeed, it's a reason for concern.",
+    },
+    fuente: 'https://x.com/HumanHarlan/status/1864858286065111298',
+    fotoPrevista: '/images/citas/sacks.jpg',
+  },
+];
+
 export const cursoEstrategiaAgiContent = {
   es: {
     eyebrow: 'Curso de Estrategia ante la IA General',
@@ -185,6 +244,10 @@ export const cursoEstrategiaAgiContent = {
       { titulo: 'Empieza a contribuir', texto: 'Eliges un área, profundizas en ella y haces tu plan.' },
     ],
     testimoniosTitle: 'Qué dicen quienes lo han hecho',
+    lideresTitle: 'Lo que dicen quienes deciden',
+    fuenteLabel: 'Fuente',
+    fuenteAria: 'Fuente de la cita de',
+    pestanaNueva: 'se abre en una pestaña nueva',
     bandaEyebrow: 'Curso gratuito en línea · 5 semanas',
     bandaTitle: 'Entiende qué está en juego con la IA General y sal con un plan para actuar',
     note: '**BlueDot Impact** es el principal acelerador de talento para una IA segura, y desde **iaS** somos referente en seguridad de la inteligencia artificial en español, formando y acompañando a profesionales en la orientación de sus carreras y apoyando proyectos dedicados a construir una IA más segura.',
@@ -242,6 +305,10 @@ export const cursoEstrategiaAgiContent = {
       { titulo: 'Start contributing', texto: 'You choose an area, go deep into it, and make your plan.' },
     ],
     testimoniosTitle: 'What participants say',
+    lideresTitle: 'What leaders are saying',
+    fuenteLabel: 'Source',
+    fuenteAria: 'Source of the quote by',
+    pestanaNueva: 'opens in a new tab',
     bandaEyebrow: 'Free online course · 5 weeks',
     bandaTitle: 'Understand what is at stake with AGI and leave with a plan to act',
     note: '**BlueDot Impact** is the leading talent accelerator for safe AI, and from **iaS** we are a reference point in AI safety in Spanish—training and supporting professionals in shaping their careers and backing projects dedicated to building safer AI.',
