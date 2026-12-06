@@ -226,6 +226,8 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
               ))}
             </ul>
           </div>
+          {/* Crédito de las fotos que exigen las licencias CC BY */}
+          <div className="mt-10 lg:ml-[calc(33.333%+1rem)] font-sans text-xs text-secundarios-dark/70 dark:text-secundarios-light/70">{content.creditoFotos}</div>
         </section>
 
         {/* Franja oscura con la llamada a inscribirse */}
