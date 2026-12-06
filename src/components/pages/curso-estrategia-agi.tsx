@@ -8,9 +8,10 @@ import {
   cursoOrganizacionesAlumni,
   cursoTestimonios,
   cursoAlumniBlueDot,
+  cursoCitasLideres,
 } from '@data/cursoEstrategiaAgi';
 import { parseText } from '@utils/parseText';
-import { ArrowUpRight, BookOpen, Gift, Monitor, Languages, CalendarDays, Clock, Users } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, BookOpen, Gift, Monitor, Languages, CalendarDays, Clock, Users } from 'lucide-react';
 import fotoPortada from '../../assets/madrid/primer-evento-publico.webp';
 
 // Formulario de inscripción a la cohorte (Jotform)
@@ -176,6 +177,45 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
                 </li>
               ))}
             </ol>
+          </div>
+        </section>
+
+        {/* Lo que dicen quienes deciden (como «What leaders are saying» de BlueDot): título a la izquierda y citas a la derecha; en móvil, una cosa bajo otra */}
+        <section className="max-w-7xl mx-auto px-6 md:px-12 lg:px-8 py-20 md:py-28">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+            <h2 className={`${tituloSeccion} lg:col-span-4`}>{content.lideresTitle}</h2>
+            <ul className="lg:col-span-8 max-w-2xl divide-y divide-secundarios-dark/15 dark:divide-white/15">
+              {cursoCitasLideres.map((c) => (
+                <li key={c.nombre} className="flex gap-5 py-8 first:pt-0 last:pb-0">
+                  {/* Foto cuadrada de 72 px; sin foto, las iniciales (ver `foto` en cursoCitasLideres) */}
+                  {c.foto ? (
+                    <img src={c.foto} alt={c.nombre} loading="lazy" className="h-[72px] w-[72px] shrink-0 rounded-lg object-cover" />
+                  ) : (
+                    <span aria-hidden="true" className="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-lg bg-secundarios-gray dark:bg-white/10 font-sans text-xl font-bold text-secundarios-dark/70 dark:text-secundarios-light/70">
+                      {c.iniciales}
+                    </span>
+                  )}
+                  <figure className="min-w-0 flex-1">
+                    <blockquote className="font-serif text-lg text-secundarios-dark dark:text-secundarios-light leading-relaxed mb-4">«{c.cita[lang]}»</blockquote>
+                    <figcaption className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2 font-sans text-sm">
+                      <span>
+                        <span className="block font-bold text-secundarios-dark dark:text-secundarios-light">{c.nombre}</span>
+                        <span className="block text-secundarios-dark/70 dark:text-secundarios-light/70">{c.cargo[lang]}</span>
+                      </span>
+                      <a
+                        href={c.fuente}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${content.fuenteAria} ${c.nombre} (${content.pestanaNueva})`}
+                        className="inline-flex items-center gap-1 text-secundarios-dark/70 dark:text-secundarios-light/70 no-underline hover:text-principal-texto"
+                      >
+                        {content.fuenteLabel} <ArrowRight size={14} aria-hidden="true" />
+                      </a>
+                    </figcaption>
+                  </figure>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
