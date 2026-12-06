@@ -101,7 +101,7 @@ export const translations = {
         dateShort: "Basado en cohortes. Sin requisitos técnicos | **En línea** | **Del 11 de enero al 14 de febrero**.",
         meta: "En línea · del 11 de enero al 14 de febrero · sin requisitos técnicos",
         verbo: "Formarse",
-        nombre: "Curso de Estrategia ante la IA General",
+        nombre: "Curso de Estrategia ante la IAG",
         paraQuien: "Para perfiles de política, seguridad, operaciones o ingeniería que quieren reorientarse, y para quien empieza en el campo.",
         details: [
           { label: "Fechas", value: "Del 11 de enero al 14 de febrero de 2027" },

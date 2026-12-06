@@ -18,7 +18,7 @@ import ceronImg from '@assets/curso/alumni/ceron.webp';
 import morontaImg from '@assets/curso/alumni/moronta.webp';
 
 export const cursoEstrategiaAgiNavLabels = {
-  es: 'Curso Estrategia AGI',
+  es: 'Curso Estrategia IAG',
   en: 'AGI Strategy Course',
 } as const;
 
@@ -181,7 +181,7 @@ export const cursoCitasLideres: {
     iniciales: 'DS',
     cargo: { es: 'Responsable de IA y criptomonedas de la Casa Blanca', en: 'White House AI and Crypto Czar' },
     cita: {
-      es: 'Estoy totalmente a favor de acelerar el progreso tecnológico, pero hay algo inquietante en que OpenAI declare abiertamente que su misión es crear la IA General… La IA General es una posible especie sucesora… En la medida en que de verdad pueda lograrse, es motivo de preocupación.',
+      es: 'Estoy totalmente a favor de acelerar el progreso tecnológico, pero hay algo inquietante en que OpenAI declare abiertamente que su misión es crear la IAG… La IAG es una posible especie sucesora… En la medida en que de verdad pueda lograrse, es motivo de preocupación.',
       en: "I'm all in favor of accelerating technological progress, but there is something unsettling about the way OpenAI explicitly declares its mission to be the creation of AGI… AGI is a potential successor species… To the extent it might actually succeed, it's a reason for concern.",
     },
     fuente: 'https://x.com/HumanHarlan/status/1864858286065111298',
@@ -192,9 +192,11 @@ export const cursoCitasLideres: {
 
 export const cursoEstrategiaAgiContent = {
   es: {
-    eyebrow: 'Curso de Estrategia ante la IA General',
+    eyebrow: 'Curso de Estrategia ante la IAG',
     // El título promete lo que te llevas; el nombre del curso va encima, como antetítulo
-    pageTitle: 'Entiende qué está en juego con la IA General y sal con un plan para actuar',
+    pageTitle: 'Entiende qué está en juego con la IAG y sal con un plan para actuar',
+    // Definición bajo el título: en español, «AGI» no se entiende y «IAG» hay que explicarla (también se usa para «IA generativa»)
+    definicion: '**IAG** (inteligencia artificial general): no tiene una definición cerrada, pero se llama así a una IA capaz de igualar o superar a las personas en la mayoría de las tareas intelectuales. Aún no existe, y empresas como OpenAI y Google DeepMind trabajan para crearla.',
     // Frase de entrada con enlace: el texto de «link» es el que se enlaza a «href»
     heroText: {
       before: 'Cinco semanas para entender cómo avanza la IA, qué puede salir bien y qué puede salir mal, y qué se puede hacer para orientarla hacia un futuro mejor. Lo organiza **iaS** con el currículo de ',
@@ -205,7 +207,7 @@ export const cursoEstrategiaAgiContent = {
     // La única cita fija es la reunión semanal de 2 h; las lecturas se hacen cuando cada cual quiera (no poner «5 h a la semana»: suena a 5 h fijas)
     chips: ['Gratis', 'En línea', 'En español', '5 semanas', 'Una reunión de 2 h a la semana', 'Lecturas a tu ritmo', 'Sin requisitos técnicos'],
     // Tarjeta de la portada, junto al título
-    heroCard: 'Un curso gratuito de cinco semanas, en línea y en español, para entender la estrategia ante la IA General y salir con un plan propio para contribuir.',
+    heroCard: 'Un curso gratuito de cinco semanas, en línea y en español, para entender la estrategia ante la IAG y salir con un plan propio para contribuir.',
     heroCardMeta: 'Del 11 de enero al 14 de febrero de 2027',
     heroCtaPlazo: 'Inscríbete hasta el 13 de diciembre',
     opcionIngles: { antes: '¿Prefieres hacerlo en inglés?', enlace: 'Inscríbete en el curso de BlueDot Impact' },
@@ -243,7 +245,7 @@ export const cursoEstrategiaAgiContent = {
     temarioTitle: 'Temario',
     semanaLabel: 'Semana',
     unidades: [
-      { titulo: 'La carrera hacia la IA General', texto: 'Qué está en juego, qué futuro queremos y por qué cuesta tanto que los distintos actores se coordinen.' },
+      { titulo: 'La carrera hacia la IAG', texto: 'Qué está en juego, qué futuro queremos y por qué cuesta tanto que los distintos actores se coordinen.' },
       { titulo: 'Qué impulsa el progreso de la IA', texto: 'De qué depende el avance, qué pueden hacer ya los sistemas más capaces y cómo podría acelerarse.' },
       { titulo: 'Vías hacia el daño', texto: 'Pérdida de control, autoritarismo y uso indebido en biología.' },
       { titulo: 'Estrategias para la transición', texto: 'El reto técnico, cómo gobernar la transición, a qué ritmo avanzar y las principales objeciones.' },
@@ -257,12 +259,13 @@ export const cursoEstrategiaAgiContent = {
     fuenteAria: 'Fuente de la cita de',
     pestanaNueva: 'se abre en una pestaña nueva',
     bandaEyebrow: 'Curso gratuito en línea · 5 semanas',
-    bandaTitle: 'Entiende qué está en juego con la IA General y sal con un plan para actuar',
+    bandaTitle: 'Entiende qué está en juego con la IAG y sal con un plan para actuar',
     note: '**BlueDot Impact** es el principal acelerador de talento para una IA segura, y desde **iaS** somos referente en seguridad de la inteligencia artificial en español, formando y acompañando a profesionales en la orientación de sus carreras y apoyando proyectos dedicados a construir una IA más segura.',
   },
   en: {
     eyebrow: 'AGI Strategy Course',
     pageTitle: 'Understand what is at stake with AGI and leave with a plan to act',
+    definicion: '**AGI** (artificial general intelligence): there is no settled definition, but the term refers to AI that can match or surpass people at most intellectual tasks. It does not exist yet, and companies such as OpenAI and Google DeepMind are working to build it.',
     heroText: {
       before: 'Five weeks to understand how AI is advancing, what could go well and what could go wrong, and what can be done to steer it toward a better future. Run by **iaS** using the ',
       link: 'BlueDot Impact',
