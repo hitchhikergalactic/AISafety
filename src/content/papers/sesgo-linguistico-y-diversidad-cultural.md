@@ -3,6 +3,7 @@ title: "Sesgo lingüístico y diversidad cultural en la evaluación de modelos d
 summary: "Esta editorial reflexiona sobre cómo los sesgos de los modelos de lenguaje pueden afectar especialmente a quienes utilizamos la IA en español. A partir de los resultados de SESGO y del concepto de Sesgo Lingüístico Digital, se plantea cómo la representación desigual de las variedades del español y la falta de contexto cultural pueden llevar a estos sistemas a reproducir e incluso reforzar desigualdades ya existentes. Ante esta situación, se destaca la necesidad de desarrollar una IA que no solo hable español, sino que también sea capaz de representar la diversidad de quienes lo hablan."
 originalAuthors: ["Robles Melissa", "Catalina Bernal", "Denniss Raigoso", "Mateo Dulce Rubio"]
 writtenBy: "Lucía Kubusch Ramírez"
+writtenByUrl: "https://www.linkedin.com/in/lucia-kubusch/"
 authorBio: "Jurista especializada en Derecho Tecnológico y graduada en Relaciones Internacionales y Derecho Internacional y Europeo, centra su interés en cómo la inteligencia artificial está transformando nuestras instituciones, derechos y sociedades. Su trabajo explora cuestiones de gobernanza, regulación y seguridad de la IA, así como los retos sociales y culturales asociados a su desarrollo. Actualmente participa en distintas iniciativas en este ámbito, desde una perspectiva que combina sus dimensiones jurídicas, sociales y éticas."
 translatedBy: "Osmani Redondo"
 translatedByUrl: "https://www.linkedin.com/in/osmani/"

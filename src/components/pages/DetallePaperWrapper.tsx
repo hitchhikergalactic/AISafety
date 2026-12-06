@@ -16,6 +16,7 @@ interface PaperData {
   authorBio?: string; // Campo opcional para la mini bio
   translatedBy?: string;
   translatedByUrl?: string;
+  writtenByUrl?: string;
   originalPaperUrl: string;
   traslationPaperUrl: string;
   keywords: string[];
@@ -48,6 +49,7 @@ const DetallePaperWrapper: React.FC<DetallePaperWrapperProps> = ({ lang, paper, 
     authorBio,
     translatedBy,
     translatedByUrl,
+    writtenByUrl,
     originalPaperUrl,
     traslationPaperUrl,
     translationNote,
@@ -112,7 +114,10 @@ const DetallePaperWrapper: React.FC<DetallePaperWrapperProps> = ({ lang, paper, 
                 <div className="border-t-3 border-principal dark:border-zinc-800 pt-4 mt-6 text-sm !font-sans font-sans text-neutral-600 dark:text-neutral-400 space-y-3">
                   <div>
                     <p className="!font-sans m-0 leading-snug">
-                      <strong>{t.biblioteca.writtenBy}:</strong> {writtenBy}
+                      <strong>{t.biblioteca.writtenBy}:</strong>{' '}
+                      {writtenByUrl ? (
+                        <a href={writtenByUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-principal">{writtenBy}</a>
+                      ) : writtenBy}
                     </p>
                     {/* Mini bio compacta y pegada al autor */}
                     {authorBio && (
