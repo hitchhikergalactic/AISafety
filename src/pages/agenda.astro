@@ -1,9 +1,0 @@
----
-// src/pages/agenda.astro
-import Layout from '../layouts/Layout.astro';
-import Agenda, { agendaContent } from '../components/pages/Agenda.tsx';
----
-
-<Layout lang="es" title={agendaContent.seoTitle} description={agendaContent.description}>
-  <Agenda client:load />
-</Layout>
