@@ -139,7 +139,7 @@ export const miembrosEquipo: MiembroEquipo[] = [
   },
   {
     nombre: 'Silvia Santano',
-    cargo: { es: 'Investigación', en: 'Research' },
+    cargo: { es: 'Responsable de Programas', en: 'Program Manager' },
     linkedin: 'https://www.linkedin.com/in/silviasantano/',
     foto: silviaImg,
     grupo: 'coordinacion',
