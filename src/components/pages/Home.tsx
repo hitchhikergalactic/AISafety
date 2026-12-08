@@ -13,6 +13,7 @@ import Navbar from '@components/Navbar';
 import { Section } from '@components/UI';
 import { FranjaHubs } from '@components/RedHubs';
 import BentoGrid from '@components/BentoGrid';
+import UltimoBoletin from '@components/UltimoBoletin';
 import Footer from '@components/Footer';
 import ImpactFigures from '@components/ImpactFigures';
 import JoinModal from '@components/JoinModal';
@@ -129,6 +130,8 @@ export default function Home({ lang }: HomeProps) {
                 className="relative flex-1 flex items-center justify-center pt-[clamp(5.5rem,3.5rem+5vw,6.5rem)] md:pt-[clamp(5.5rem,3.5rem+5vw,6.5rem)] pb-[clamp(1.5rem,0.5rem+1.5vw,2.5rem)] md:pb-[clamp(1.5rem,0.5rem+1.5vw,2.5rem)] bajo:pt-[clamp(5.5rem,2rem+8vh,7rem)] bajo:pb-[clamp(1rem,2vh,1.5rem)] overflow-hidden"
             >
                 <div className="text-center z-10 animate-fade-in-up w-full">
+                    {/* Última entrega de Semana iaS, con fecha: que se vea que iaS publica cada semana */}
+                    <UltimoBoletin lang={lang} />
                     {/* Como BAISH: etiqueta (qué es iaS), promesa (qué consigue) y una frase con datos (cómo y cuánto) */}
                     <p className="!font-sans !text-sm md:!text-base font-bold uppercase tracking-[0.12em] text-principal-texto !mb-3 md:!mb-5 bajo:!mb-2 bajo:!text-sm">{t.hero.eyebrow}</p>
                     <h1 className="max-w-[18ch] mx-auto mb-3 md:mb-6 !leading-[1.1] !text-[clamp(1.9rem,1rem+4.2vw,4.25rem)] bajo:!text-[min(calc(1rem+4.2vw),4.25rem,6.6vh)] bajo:mb-3 text-secundarios-dark dark:text-secundarios-light text-balance">
