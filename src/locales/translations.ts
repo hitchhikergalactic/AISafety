@@ -17,10 +17,11 @@ export const translations = {
       ctaSecondary: "¡Quiero formar parte!",
       ctaEvents: "Ver próximos eventos",
       sponsoredBy: "Con el patrocinio de",
-      // Portada: etiqueta, promesa y frase de datos ({eventos} y {personas} salen de las cifras de impacto)
+      // Portada: etiqueta, promesa y frase de datos ({eventos} y {personas} salen de las cifras de impacto).
+      // El título dice el objetivo (como «iaS nace para que lo sepan a tiempo»), no la tarea; frenar va en la bajada como medio
       eyebrow: "Hub de seguridad de la IA",
-      promesa: "Conocimiento riguroso sobre los riesgos más graves de la IA",
-      bajadaPortada: "Informamos, formamos y llevamos ese conocimiento a quienes deciden en España y en el mundo hispanohablante: {eventos} eventos y {personas} personas de más de 20 países desde marzo de 2026.",
+      promesa: "Que el mundo hispanohablante conozca a tiempo los riesgos más graves de la IA",
+      bajadaPortada: "Damos a quienes deciden el conocimiento y la formación para actuar, y pedimos que se frene la IA más avanzada hasta que se pueda demostrar que es segura: {eventos} eventos y {personas} personas de más de 20 países desde marzo de 2026.",
     }, 
     // Portada: puertas de entrada según quién visita
     empezar: {
@@ -207,8 +208,8 @@ export const translations = {
       ctaEvents: "See upcoming events",
       sponsoredBy: "Sponsored by",
       eyebrow: "Spanish-language AI safety hub",
-      promesa: "Spanish-language knowledge on the most serious risks of AI",
-      bajadaPortada: "We inform, train and bring that knowledge to decision-makers in Spain and across the Spanish-speaking world: {eventos} events and {personas} people from more than 20 countries since March 2026.",
+      promesa: "For the Spanish-speaking world to understand the most serious risks of AI in time",
+      bajadaPortada: "We give decision-makers the knowledge and training to act, and call for the most advanced AI to be paused until it can be shown to be safe: {eventos} events and {personas} people from more than 20 countries since March 2026.",
     },
     empezar: {
       title: "Where do you want to start?",
