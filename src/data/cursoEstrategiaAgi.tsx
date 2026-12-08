@@ -199,7 +199,7 @@ export const cursoEstrategiaAgiContent = {
     definicion: '**IAG** (inteligencia artificial general): no tiene una definición cerrada, pero se llama así a una IA capaz de igualar o superar a las personas en la mayoría de las tareas intelectuales. Aún no existe, y empresas como OpenAI y Google DeepMind trabajan para crearla.',
     // Frase de entrada con enlace: el texto de «link» es el que se enlaza a «href»
     heroText: {
-      before: 'Cinco semanas para entender cómo avanza la IA, qué puede salir bien y qué puede salir mal, y qué se puede hacer para orientarla hacia un futuro mejor. Lo organiza **iaS** con el currículo de ',
+      before: 'Puede que la IAG llegue muy pronto y, si es así, muchos planes a largo plazo no darán fruto en los próximos 18 meses; en este curso entenderás qué está en juego, qué puede salir mal y qué se puede hacer ya, y saldrás con un plan propio para empezar a actuar. Lo organiza **iaS** con el currículo de ',
       link: 'BlueDot Impact',
       href: 'https://bluedot.org/courses/agi-strategy',
       after: '.',
@@ -267,7 +267,7 @@ export const cursoEstrategiaAgiContent = {
     pageTitle: '35 days to take action',
     definicion: '**AGI** (artificial general intelligence): there is no settled definition, but the term refers to AI that can match or surpass people at most intellectual tasks. It does not exist yet, and companies such as OpenAI and Google DeepMind are working to build it.',
     heroText: {
-      before: 'Five weeks to understand how AI is advancing, what could go well and what could go wrong, and what can be done to steer it toward a better future. Run by **iaS** using the ',
+      before: 'AGI may arrive very soon and, if it does, many long-term plans will not pay off within the next 18 months; in this course you will understand what is at stake, what could go wrong and what can be done now, and leave with your own plan to start acting. Run by **iaS** using the ',
       link: 'BlueDot Impact',
       href: 'https://bluedot.org/courses/agi-strategy',
       after: ' curriculum.',
