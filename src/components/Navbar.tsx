@@ -10,9 +10,11 @@ import logoWhite from '../assets/logo-ias-blanco.svg';
 
 interface NavbarProps {
   lang: 'es' | 'en';
+  // En la portada el boletín ya sale en la barra de Semana iaS de la cabecera: sin «Léenos» para no repetirlo
+  sinBoletin?: boolean;
 }
 
-const Navbar: React.FC<NavbarProps> = ({ lang }) => {
+const Navbar: React.FC<NavbarProps> = ({ lang, sinBoletin = false }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [openSubmenu, setOpenSubmenu] = useState<string | null>(null);
@@ -248,7 +250,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang }) => {
         <div className="col-start-3 flex items-center justify-self-end gap-2 md:gap-5">
 
           {/* Boletín: único botón de la cabecera, para que nada compita con el camino a los eventos */}
-          <a
+          {!sinBoletin && <a
             href={substackUrl}
             target="_blank"
             rel="noopener noreferrer"
@@ -256,7 +258,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang }) => {
           >
             <Newspaper size={16} aria-hidden="true" />
             {lang === 'es' ? 'Léenos' : 'Read us'}
-          </a>
+          </a>}
 
           <button 
             onClick={toggleTheme}

@@ -112,7 +112,7 @@ export default function Home({ lang, generado = 0 }: HomeProps) {
 
     return (
         <>
-            <Navbar lang={lang} />
+            <Navbar lang={lang} sinBoletin />
             
             <JoinModal
                 isOpen={showModal}

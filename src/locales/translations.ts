@@ -18,10 +18,10 @@ export const translations = {
       ctaEvents: "Ver próximos eventos",
       sponsoredBy: "Con el patrocinio de",
       // Portada: etiqueta, promesa y frase de datos ({eventos} y {personas} salen de las cifras de impacto).
-      // El título dice el objetivo (como «iaS nace para que lo sepan a tiempo»), no la tarea; frenar va en la bajada como medio
+      // Título corto y con urgencia (plazos cortos, como el STOF de BlueDot); la bajada dice qué hace iaS. Sin cifras: ya están en «Cifras que impactan»
       eyebrow: "Hub de seguridad de la IA",
-      promesa: "Que el mundo hispanohablante conozca a tiempo los riesgos más graves de la IA",
-      bajadaPortada: "Damos a quienes deciden el conocimiento y la formación para actuar, y pedimos que se frene la IA más avanzada hasta que se pueda demostrar que es segura: {eventos} eventos y {personas} personas de más de 20 países desde marzo de 2026.",
+      promesa: "Puede que quede muy poco tiempo para actuar ante la IA",
+      bajadaPortada: "Informamos en español sobre los riesgos más graves de la IA, formamos a quienes quieren contribuir y pedimos que se frene la IA más avanzada hasta que se pueda demostrar que es segura.",
     }, 
     // Portada: puertas de entrada según quién visita
     empezar: {
@@ -208,8 +208,8 @@ export const translations = {
       ctaEvents: "See upcoming events",
       sponsoredBy: "Sponsored by",
       eyebrow: "Spanish-language AI safety hub",
-      promesa: "For the Spanish-speaking world to understand the most serious risks of AI in time",
-      bajadaPortada: "We give decision-makers the knowledge and training to act, and call for the most advanced AI to be paused until it can be shown to be safe: {eventos} events and {personas} people from more than 20 countries since March 2026.",
+      promesa: "There may be very little time left to act on AI",
+      bajadaPortada: "We inform in Spanish about the most serious risks of AI, train those who want to contribute and call for the most advanced AI to be paused until it can be shown to be safe.",
     },
     empezar: {
       title: "Where do you want to start?",
