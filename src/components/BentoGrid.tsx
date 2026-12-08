@@ -3,7 +3,7 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import rodrigoImage from '../assets/rodrigo.jpg';
 import discord from '../assets/discord.webp';
 import lecturaImage from '../assets/boletin-semana-ias.webp';
-import { substackUrl } from '../data/delegaciones';
+import { boletin, fechaBoletin } from './UltimoBoletin';
 import cursoAgi from '../assets/curso_agi.jpg';
 import { empezarYaCurso } from '@data/cursoEstrategiaAgi';
 
@@ -28,12 +28,14 @@ const BentoGrid: React.FC<BentoGridProps> = ({ t, lang }) => {
   };
 
   // Etiqueta = verbo (qué haces), título = nombre del producto, texto = para quién (como BAISH y SAIGE)
-  const tarjetas = [
+  const tarjetas: any[] = [
     { href: `${langPrefix}/curso-estrategia-agi`, externo: false, img: cursoAgi, alt: u.innovation.title, item: u.innovation, cta: u.moreInfo, extra: lang === 'es' ? empezarYaCurso : undefined },
     { href: `${langPrefix}/seminario-bluedot-impact`, externo: false, img: rodrigoImage, alt: u.bluedot.title, item: u.bluedot, cta: u.moreInfo },
-    { href: substackUrl, externo: true, img: lecturaImage, alt: u.readingGroup.imageAlt, item: u.readingGroup, cta: u.readingGroup.cta },
+    // Boletín: en vez del texto genérico, la última entrega con su fecha (se actualiza sola cada día) y el enlace a ella
+    { href: boletin.url, externo: true, img: lecturaImage, alt: u.readingGroup.imageAlt, item: u.readingGroup, cta: u.readingGroup.cta,
+      texto: lang === 'es' ? `${u.readingGroup.ultima} ${fechaBoletin(lang, true)}: «${boletin.titulo}»` : `${u.readingGroup.ultima} ${fechaBoletin(lang, true)}: “${boletin.titulo}”` },
     { href: 'https://discord.com/invite/gm6v9Cwa58', externo: true, img: discord, alt: u.research.title, item: u.research, cta: u.research.cta },
-  ].map((c) => ({ ...c, tag: c.item.verbo, titulo: c.item.nombre, texto: c.item.paraQuien, meta: c.item.meta }));
+  ].map((c) => ({ ...c, tag: c.item.verbo, titulo: c.item.nombre, texto: c.texto ?? c.item.paraQuien, meta: c.item.meta }));
 
   return (
     <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 list-none !p-0 !m-0">
