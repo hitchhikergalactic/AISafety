@@ -51,9 +51,11 @@ const EncabezadoSeccion: React.FC<{ titulo: string; enlace?: { href: string; tex
 
 interface HomeProps {
     lang: Language;
+    // Momento de la compilación, que pasa index.astro: con él, el HTML compilado ya no enseña eventos pasados
+    generado?: number;
 }
 
-export default function Home({ lang }: HomeProps) {
+export default function Home({ lang, generado = 0 }: HomeProps) {
     const [showModal, setShowModal] = useState(false);
     const [modalType, setModalType] = useState<'event' | 'subscribe'>('event');
     const t = translations[lang];
@@ -68,8 +70,9 @@ export default function Home({ lang }: HomeProps) {
     };
 
     // Botón principal de la portada: directo a la inscripción del próximo evento en Luma (un clic, sin bajar a la lista).
-    // `ahora` empieza en 0 (igual en servidor y navegador, para que la hidratación coincida) y se fija al cargar.
-    const [ahora, setAhora] = useState(0);
+    // `ahora` empieza en el momento de la compilación (igual en servidor y navegador, para que la hidratación coincida)
+    // y se fija al cargar. Si empezara en 0, el HTML compilado enseñaría eventos ya pasados.
+    const [ahora, setAhora] = useState(generado);
     useEffect(() => { setAhora(Date.now()); }, []);
     const proximo = vigentes(eventos, ahora)[0];
     const fechaProximo = proximo
@@ -196,7 +199,7 @@ export default function Home({ lang }: HomeProps) {
                     titulo={lang === 'es' ? 'Próximos eventos' : 'Upcoming events'}
                     enlace={{ href: lang === 'es' ? '/eventos' : '/en/eventos', texto: lang === 'es' ? 'Ver todos' : 'See all' }}
                 />
-                <ProximosEventos lang={lang} campana="portada" limite={3} />
+                <ProximosEventos lang={lang} campana="portada" limite={3} generado={generado} />
             </Section>
 
             {/* ¿POR QUÉ EN ESPAÑOL?: lo que distingue a iaS, justo después de los eventos */}

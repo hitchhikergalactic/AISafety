@@ -116,7 +116,9 @@ const ProximosEventos: React.FC<{
   // Tarjetas con la portada de Luma arriba, en grande (para calendarios ajenos, como el de AI Safety Barcelona,
   // cuyas portadas son carteles con texto que no se leerían en miniatura). Sin portada, la tarjeta va sin imagen.
   portadas?: boolean;
-}> = ({ lang, campana, limite, filtros = false, datosEstructurados = false, lista = eventos, calendario = CALENDARIO_LUMA, portadas = false }) => {
+  // Momento de la compilación (lo pasa la página .astro): sin él, el HTML compilado enseña eventos ya pasados hasta que carga el navegador
+  generado?: number;
+}> = ({ lang, campana, limite, filtros = false, datosEstructurados = false, lista = eventos, calendario = CALENDARIO_LUMA, portadas = false, generado = 0 }) => {
   const tx = textos[lang];
   const locale = lang === 'es' ? 'es-ES' : 'en-GB';
 
@@ -124,7 +126,7 @@ const ProximosEventos: React.FC<{
   const [zonaVisitante, setZonaVisitante] = useState<string | null>(null);
   // `ahora` empieza en 0 en el servidor y en el navegador (así la hidratación coincide) y se fija al cargar:
   // el script diario ya quita los eventos pasados, y lo que haya terminado desde entonces desaparece aquí.
-  const [ahora, setAhora] = useState(0);
+  const [ahora, setAhora] = useState(generado);
   const [filtro, setFiltro] = useState<Filtro>('todos');
   useEffect(() => {
     try { setZonaVisitante(Intl.DateTimeFormat().resolvedOptions().timeZone); } catch {}
