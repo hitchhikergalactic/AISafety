@@ -193,8 +193,8 @@ export const cursoCitasLideres: {
 export const cursoEstrategiaAgiContent = {
   es: {
     eyebrow: 'Curso de Estrategia ante la IAG',
-    // El título promete lo que te llevas; el nombre del curso va encima, como antetítulo
-    pageTitle: 'Entiende qué está en juego con la IAG y sal con un plan para actuar',
+    // Antetítulo + título se leen como «Estrategia ante la IAG: 35 días para pasar a la acción» (urgencia de plazos cortos, como el STOF de BlueDot). 11-01 a 14-02-2027 = 35 días, lunes a domingo
+    pageTitle: '35 días para pasar a la acción',
     // Definición bajo el título: en español, «AGI» no se entiende y «IAG» hay que explicarla (también se usa para «IA generativa»)
     definicion: '**IAG** (inteligencia artificial general): no tiene una definición cerrada, pero se llama así a una IA capaz de igualar o superar a las personas en la mayoría de las tareas intelectuales. Aún no existe, y empresas como OpenAI y Google DeepMind trabajan para crearla.',
     // Frase de entrada con enlace: el texto de «link» es el que se enlaza a «href»
@@ -258,13 +258,13 @@ export const cursoEstrategiaAgiContent = {
     fuenteLabel: 'Fuente',
     fuenteAria: 'Fuente de la cita de',
     pestanaNueva: 'se abre en una pestaña nueva',
-    bandaEyebrow: 'Curso gratuito en línea · 5 semanas',
-    bandaTitle: 'Entiende qué está en juego con la IAG y sal con un plan para actuar',
+    bandaEyebrow: 'Curso gratuito en línea · Estrategia ante la IAG',
+    bandaTitle: '35 días para pasar a la acción',
     note: '**BlueDot Impact** es el principal acelerador de talento para una IA segura, y desde **iaS** somos referente en seguridad de la inteligencia artificial en español, formando y acompañando a profesionales en la orientación de sus carreras y apoyando proyectos dedicados a construir una IA más segura.',
   },
   en: {
     eyebrow: 'AGI Strategy Course',
-    pageTitle: 'Understand what is at stake with AGI and leave with a plan to act',
+    pageTitle: '35 days to take action',
     definicion: '**AGI** (artificial general intelligence): there is no settled definition, but the term refers to AI that can match or surpass people at most intellectual tasks. It does not exist yet, and companies such as OpenAI and Google DeepMind are working to build it.',
     heroText: {
       before: 'Five weeks to understand how AI is advancing, what could go well and what could go wrong, and what can be done to steer it toward a better future. Run by **iaS** using the ',
@@ -323,8 +323,8 @@ export const cursoEstrategiaAgiContent = {
     fuenteLabel: 'Source',
     fuenteAria: 'Source of the quote by',
     pestanaNueva: 'opens in a new tab',
-    bandaEyebrow: 'Free online course · 5 weeks',
-    bandaTitle: 'Understand what is at stake with AGI and leave with a plan to act',
+    bandaEyebrow: 'Free online course · AGI Strategy',
+    bandaTitle: '35 days to take action',
     note: '**BlueDot Impact** is the leading talent accelerator for safe AI, and from **iaS** we are a reference point in AI safety in Spanish—training and supporting professionals in shaping their careers and backing projects dedicated to building safer AI.',
   },
 } as const;
