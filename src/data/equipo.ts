@@ -42,7 +42,7 @@ export const equipoContent: EquipoContent = {
     asesoriaTitle: "Asesoría",
     joinTitle: "¿Quieres construir el futuro de la seguridad de la IA en español?",
     joinSubtitle: "**iaS** lleva funcionando solo unos meses, y ya sostiene los únicos seminarios de BlueDot Impact en habla hispana, la puerta de entrada a un campo que en español está casi entero por construir; unirte ahora es levantar esa infraestructura desde la base, no encajar en una ya terminada.",
-    boton: "Ver los puestos abiertos"
+    boton: "Ver las vacantes"
   },
   en: {
     heroTitle: "Team",

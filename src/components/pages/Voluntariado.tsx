@@ -13,10 +13,10 @@ interface VoluntariadoProps {
   lang: Language;
 }
 
-// Ruta interna en el idioma de la página: /red → /en/network; /equipo#x → /en/equipo#x; /voluntariado#x → #x.
+// Ruta interna en el idioma de la página: /red → /en/network; /equipo#x → /en/equipo#x; /vacantes#x → #x.
 const localizar = (href: string, lang: Language): string => {
   if (!href.startsWith('/')) return href;
-  if (href.startsWith('/voluntariado#')) return href.slice('/voluntariado'.length);
+  if (href.startsWith('/vacantes#')) return href.slice('/vacantes'.length);
   if (lang === 'es') return href;
   const [ruta, ancla] = href.split('#');
   const traducida = rutasEsEn[ruta] ?? (ruta === '/' ? '/en/' : `/en${ruta}`);

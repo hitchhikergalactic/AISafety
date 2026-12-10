@@ -84,6 +84,16 @@
       "permanent": true
     },
     {
+      "source": "/voluntariado",
+      "destination": "/vacantes",
+      "permanent": true
+    },
+    {
+      "source": "/en/voluntariado",
+      "destination": "/en/open-positions",
+      "permanent": true
+    },
+    {
       "source": "/que_hacemos",
       "destination": "/que-hacemos",
       "permanent": true

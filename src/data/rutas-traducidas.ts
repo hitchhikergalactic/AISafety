@@ -3,6 +3,7 @@
 export const rutasEsEn: Record<string, string> = {
   '/teoria-del-cambio': '/en/theory-of-change',
   '/red': '/en/network',
+  '/vacantes': '/en/open-positions',
 };
 
 // Páginas que solo existen en español: el selector ES/EN lleva a la portada en inglés.
