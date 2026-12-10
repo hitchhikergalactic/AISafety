@@ -150,10 +150,10 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         titulo: 'Redactor/a de redes sociales',
         dedicacion: 'Entre 2 y 4 horas a la semana',
         responde: `Depende de [Eduardo (Comunicación)](${L.eduardo})`,
-        descripcion: `Convertir lo que hace iaS ([seminarios](${L.seminarios}), el [Curso de Estrategia ante la IAG](${L.curso}), artículos y traducciones) en publicaciones que acerquen la seguridad de la IA al público hispanohablante en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), X y [YouTube](${L.youtube}).`,
+        descripcion: `Convertir lo que hace iaS ([seminarios](${L.seminarios}), el [Curso de Estrategia ante la IAG](${L.curso}), artículos y traducciones) en publicaciones que acerquen la seguridad de la IA al público hispanohablante en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) y [Substack](${L.substack}).`,
         tareas: [
           `Proponer cada semana un tema a partir de los [seminarios](${L.seminarios}), del [boletín Semana iaS en Substack](${L.substack}) y de la actualidad de la seguridad de la IA.`,
-          `Redactar y publicar una publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}) y X, adaptando el texto a cada red.`,
+          `Redactar y publicar una publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) y [Substack](${L.substack}), adaptando el texto a cada red.`,
           'Escribir el guion de un vídeo corto cada dos semanas y pasárselo a Mauricio para la edición.',
           'Crear y mantener un banco de textos reutilizables: anuncios de seminarios, convocatorias, presentaciones de ponentes y llamadas a apuntarse al boletín.',
           'Responder a los comentarios y mensajes de las cuentas en un máximo de 48 horas.',
@@ -187,7 +187,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         descripcion: `Dar a iaS una identidad visual reconocible y aplicarla en todo lo que se publica, desde las redes y las miniaturas de [YouTube](${L.youtube}) hasta la web [aisafety.es](${L.web}) y los materiales del [Curso de Estrategia ante la IAG](${L.curso}).`,
         tareas: [
           'Definir y documentar la identidad visual de iaS: logotipo, colores, tipografías y plantillas.',
-          `Diseñar las piezas de la publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}) y X a partir de los [textos de redes](${L.redes}).`,
+          `Diseñar las piezas de la publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) y [Substack](${L.substack}) a partir de los [textos de redes](${L.redes}).`,
           `Diseñar las miniaturas de los vídeos de los [seminarios](${L.seminarios}) en [YouTube](${L.youtube}).`,
           `Diseñar las páginas de [aisafety.es](${L.web}) en Figma u otra herramienta, para que las construya el equipo de web.`,
           'Crear y mantener en Notion y en Google Drive un banco de recursos gráficos para todo el equipo: logotipos, plantillas y fondos para presentaciones.',
@@ -298,10 +298,10 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         titulo: 'Social media copywriter',
         dedicacion: '2 to 4 hours a week',
         responde: `Reports to [Eduardo (Communications)](${L.eduardo})`,
-        descripcion: `Turn what iaS does ([seminars](${L.seminarios}), the [AGI Strategy course](${L.curso}), articles and translations) into posts that bring AI safety closer to Spanish-speaking audiences on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), X and [YouTube](${L.youtube}).`,
+        descripcion: `Turn what iaS does ([seminars](${L.seminarios}), the [AGI Strategy course](${L.curso}), articles and translations) into posts that bring AI safety closer to Spanish-speaking audiences on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) and [Substack](${L.substack}).`,
         tareas: [
           `Suggest a topic every week based on the [seminars](${L.seminarios}), the [Semana iaS newsletter on Substack](${L.substack}) and current AI safety news.`,
-          `Write and publish a weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}) and X, adapting the text to each network.`,
+          `Write and publish a weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) and [Substack](${L.substack}), adapting the text to each network.`,
           'Write the script for a short video every two weeks and hand it to Mauricio for editing.',
           'Build and keep up a bank of reusable texts: seminar announcements, calls for applications, speaker introductions and newsletter sign-up prompts.',
           "Reply to comments and messages on the accounts within 48 hours.",
@@ -334,7 +334,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         descripcion: `Give iaS a recognisable visual identity and apply it to everything it publishes, from social media and [YouTube](${L.youtube}) thumbnails to the [aisafety.es](${L.web}) website and the [AGI Strategy course](${L.curso}) materials.`,
         tareas: [
           "Define and document iaS's visual identity: logo, colours, typefaces and templates.",
-          `Design the visuals for the weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}) and X from the [social media copy](${L.redes}).`,
+          `Design the visuals for the weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) and [Substack](${L.substack}) from the [social media copy](${L.redes}).`,
           `Design the thumbnails for the [seminar](${L.seminarios}) videos on [YouTube](${L.youtube}).`,
           `Design the pages of [aisafety.es](${L.web}) in Figma or another tool, for the web team to build.`,
           'Build and keep up a bank of graphic resources in Notion and Google Drive for the whole team: logos, templates and presentation backgrounds.',
