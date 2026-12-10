@@ -190,7 +190,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           `Diseñar las piezas de la publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}) y X a partir de los [textos de redes](${L.redes}).`,
           `Diseñar las miniaturas de los vídeos de los [seminarios](${L.seminarios}) en [YouTube](${L.youtube}).`,
           `Diseñar las páginas de [aisafety.es](${L.web}) en Figma u otra herramienta, para que las construya el equipo de web.`,
-          'Crear y mantener en Google Drive un banco de recursos gráficos para todo el equipo: logotipos, plantillas de Canva y fondos para presentaciones.',
+          'Crear y mantener en Notion y en Google Drive un banco de recursos gráficos para todo el equipo: logotipos, plantillas y fondos para presentaciones.',
           `Preparar los materiales de cursos y eventos: diapositivas, certificados, portadas de [Luma](${L.lumaIas}) y carteles.`,
           `Incorporar las indicaciones de [Eduardo](${L.eduardo}) sobre estilo y prioridades.`,
         ],
@@ -200,7 +200,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           {
             etiqueta: 'Experiencia',
             texto:
-              'diseño gráfico e identidad visual, con portafolio. Manejo de Figma, Adobe o Canva. Se valora haber diseñado páginas web o piezas para redes.',
+              'diseño gráfico e identidad visual, con portafolio. Manejo de Figma y Adobe Photoshop. Se valora haber diseñado páginas web o piezas para redes.',
           },
           {
             etiqueta: 'Habilidades',
@@ -337,7 +337,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           `Design the visuals for the weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}) and X from the [social media copy](${L.redes}).`,
           `Design the thumbnails for the [seminar](${L.seminarios}) videos on [YouTube](${L.youtube}).`,
           `Design the pages of [aisafety.es](${L.web}) in Figma or another tool, for the web team to build.`,
-          'Build and keep up a bank of graphic resources in Google Drive for the whole team: logos, Canva templates and presentation backgrounds.',
+          'Build and keep up a bank of graphic resources in Notion and Google Drive for the whole team: logos, templates and presentation backgrounds.',
           `Prepare materials for courses and events: slides, certificates, [Luma](${L.lumaIas}) covers and posters.`,
           `Take on board [Eduardo](${L.eduardo})'s guidance on style and priorities.`,
         ],
@@ -347,7 +347,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           {
             etiqueta: 'Experience',
             texto:
-              'graphic design and visual identity, with a portfolio. Working knowledge of Figma, Adobe or Canva. Having designed web pages or social media visuals is a plus.',
+              'graphic design and visual identity, with a portfolio. Working knowledge of Figma and Adobe Photoshop. Having designed web pages or social media visuals is a plus.',
           },
           {
             etiqueta: 'Skills',
