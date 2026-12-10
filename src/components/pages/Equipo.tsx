@@ -180,13 +180,13 @@ const Equipo: React.FC<EquipoProps> = ({ lang }) => {
             <p className="text-small text-secundarios-dark dark:text-secundarios-light mb-4 leading-relaxed">
               {parseText(content.joinSubtitle)}
             </p>
-            {/* Puestos abiertos: los mismos de /voluntariado, cada uno enlazado a su ficha */}
+            {/* Puestos abiertos: los mismos de /vacantes, cada uno enlazado a su ficha */}
             <ul className="space-y-2 font-serif text-small text-secundarios-dark dark:text-secundarios-light leading-relaxed">
               {voluntariadoContent[lang].puestos.map((p) => (
                 <li key={p.id}>
                   •{' '}
                   <a
-                    href={`${lang === 'en' ? '/en' : ''}/voluntariado#${p.id}`}
+                    href={`${lang === 'en' ? '/en/open-positions' : '/vacantes'}#${p.id}`}
                     className="font-sans font-bold underline decoration-principal/60 underline-offset-2 hover:text-principal-texto"
                   >
                     {p.titulo}
@@ -197,7 +197,7 @@ const Equipo: React.FC<EquipoProps> = ({ lang }) => {
             </ul>
             <div className="mt-6 flex justify-center">
               <a
-                href={lang === 'en' ? '/en/voluntariado' : '/voluntariado'}
+                href={lang === 'en' ? '/en/open-positions' : '/vacantes'}
                 className="inline-block bg-principal text-white font-sans font-bold text-xl py-3 px-6 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-1 inline-flex shadow-sm cursor-pointer"
               >
                 {content.boton}

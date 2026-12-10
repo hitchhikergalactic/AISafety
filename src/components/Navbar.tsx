@@ -114,6 +114,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, sinBoletin = false }) => {
         { separator: true, title: lang === 'es' ? 'Organización' : 'Organization' },
         { label: lang === 'es' ? "Qué hacemos" : "What we do", path: "/que-hacemos" },
         { label: lang === 'es' ? "Equipo" : "Team", path: "/equipo" },
+        { label: lang === 'es' ? "Vacantes" : "Open positions", path: lang === 'es' ? "/vacantes" : "/open-positions" },
         { label: lang === 'es' ? "Misión" : "Mission", path: "/mision" },
         { label: lang === 'es' ? "Visión" : "Vision", path: "/vision" },
         { label: lang === 'es' ? "Teoría del Cambio" : "Theory of Change", path: lang === 'es' ? "/teoria-del-cambio" : "/theory-of-change" },

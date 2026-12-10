@@ -547,6 +547,7 @@ const buildFooterColumns = (contactEmail: string): FooterColumns => ({
       links: [
         { label: 'Qué hacemos', href: '/que-hacemos' },
         { label: 'Equipo', href: '/equipo' },
+        { label: 'Vacantes', href: '/vacantes' },
       ],
     },
     {
@@ -581,6 +582,7 @@ const buildFooterColumns = (contactEmail: string): FooterColumns => ({
       links: [
         { label: 'What we do', href: '/que-hacemos' },
         { label: 'Team', href: '/equipo' },
+        { label: 'Open positions', href: '/open-positions' },
       ],
     },
     {

@@ -1,4 +1,4 @@
-// Página /voluntariado: puestos de voluntariado abiertos en iaS, con la estructura de la página de vacantes de SAIN
+// Página /vacantes (/en/open-positions): puestos de voluntariado abiertos en iaS, con la estructura de la página de vacantes de SAIN
 // (un único formulario, qué se pregunta, qué pasa después y una ficha por puesto).
 // Los textos admiten enlaces con la sintaxis [texto](url). Las rutas internas se escriben en español (/equipo#…, /red…):
 // en la versión inglesa se traducen solas. Cada puesto tiene su ancla (#redes, #diseno, #redias), que es la URL
@@ -33,8 +33,8 @@ const L = {
   eduardo: '/equipo#eduardo-mignot',
   franca: '/equipo#franca-velasco',
   arantxa: '/equipo#arantxa-amezua',
-  redes: '/voluntariado#redes',
-  diseno: '/voluntariado#diseno',
+  redes: '/vacantes#redes',
+  diseno: '/vacantes#diseno',
 };
 
 export interface Puesto {
@@ -81,15 +81,15 @@ export interface VoluntariadoContent {
 
 export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
   es: {
-    metaTitle: 'Voluntariado | Seguridad de la IA España',
+    metaTitle: 'Vacantes | Seguridad de la IA España',
     metaDescription:
-      'Puestos de voluntariado abiertos en iaS: redacción de redes sociales, diseño gráfico y REDiaS. Un único formulario y respuesta en un máximo de 7 días hábiles.',
+      'Vacantes de voluntariado en iaS: redacción de redes sociales, diseño gráfico y REDiaS. Un único formulario y respuesta en un máximo de 7 días hábiles.',
     imageAlt: 'Personas de iaS en un encuentro en Madrid',
     titulo: 'iaS busca voluntariado',
     bajada:
-      'Ahora mismo hay {n} puestos abiertos. Revisamos las solicitudes según llegan, así que puedes apuntarte cuando quieras.',
+      'Ahora mismo hay {n} vacantes. Revisamos las solicitudes según llegan, así que puedes apuntarte cuando quieras.',
     botonFormulario: 'Formulario de voluntariado',
-    puestosAbiertos: 'Puestos abiertos',
+    puestosAbiertos: 'Vacantes',
     funcionaTitulo: 'iaS funciona con voluntariado',
     funcionaTexto: [
       'Todos los puestos de esta página son voluntarios, por ahora. Los ocupan personas a las que les importa que la IA avanzada sea segura y que pueden dedicarle entre 2 y 4 horas a la semana, además de sus estudios o su trabajo.',
@@ -227,7 +227,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
     ],
   },
   en: {
-    metaTitle: 'Volunteer | AI safety Spain',
+    metaTitle: 'Open positions | AI safety Spain',
     metaDescription:
       'Open volunteer roles at iaS: social media copywriting, graphic design and REDiaS. One form for every role and a reply within 7 working days.',
     imageAlt: 'iaS members at a gathering in Madrid',
