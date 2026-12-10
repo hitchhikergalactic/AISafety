@@ -157,7 +157,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           'Escribir el guion de un vídeo corto cada dos semanas y pasárselo a Mauricio para la edición.',
           'Crear y mantener un banco de textos reutilizables: anuncios de seminarios, convocatorias, presentaciones de ponentes y llamadas a apuntarse al boletín.',
           'Responder a los comentarios y mensajes de las cuentas en un máximo de 48 horas.',
-          `Coordinarte con la [diseñadora](${L.diseno}) para que cada texto tenga su pieza visual.`,
+          `Coordinarte con la persona de [diseño gráfico](${L.diseno}) para que cada texto tenga su pieza visual.`,
           `Medir cada mes el alcance y los seguidores nuevos de cada red y proponer cambios a [Eduardo](${L.eduardo}).`,
         ],
         perfil: [
@@ -174,13 +174,14 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
               'explicar temas complejos sin simplificarlos de más, constancia para publicar cada semana sin que nadie lo recuerde e interés real por los riesgos de la IA avanzada.',
           },
         ],
-        conQuien: `[Eduardo (Comunicación)](${L.eduardo}), Mauricio (edición de vídeo), [Franca (boletín Semana iaS)](${L.franca}) y la [diseñadora gráfica](${L.diseno}).`,
+        conQuien: `[Eduardo (Comunicación)](${L.eduardo}), Mauricio (edición de vídeo), [Franca (boletín Semana iaS)](${L.franca}) y la persona de [diseño gráfico](${L.diseno}).`,
         comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige «Redactor/a de redes sociales».`,
       },
       {
         id: 'diseno-grafico',
+        // La opción del formulario sigue siendo «Diseñadora gráfica» hasta que se renombre en Airtable
         opcionFormulario: 'Diseñadora gráfica',
-        titulo: 'Diseñadora gráfica',
+        titulo: 'Diseñador/a gráfico/a',
         dedicacion: 'Entre 2 y 4 horas a la semana',
         responde: `Depende de [Eduardo (Comunicación)](${L.eduardo})`,
         descripcion: `Dar a iaS una identidad visual reconocible y aplicarla en todo lo que se publica, desde las redes y las miniaturas de [YouTube](${L.youtube}) hasta la web [aisafety.es](${L.web}) y los materiales del [Curso de Estrategia ante la IAG](${L.curso}).`,
@@ -208,7 +209,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           },
         ],
         conQuien: `[Eduardo (Comunicación)](${L.eduardo}), la [persona de redes sociales](${L.redes}), Mauricio (vídeo) y el equipo de web.`,
-        comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige «Diseñadora gráfica». Pon el enlace a tu portafolio en «LinkedIn o CV».`,
+        comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige la opción de diseño gráfico. Pon el enlace a tu portafolio en «LinkedIn o CV».`,
       },
       {
         id: 'comunidades',
@@ -355,7 +356,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           },
         ],
         conQuien: `[Eduardo (Communications)](${L.eduardo}), the [social media copywriter](${L.redes}), Mauricio (video) and the web team.`,
-        comoApuntarte: `on the [form](${L.formulario}), under «¿A qué puesto te apuntas?», choose «Diseñadora gráfica». Put the link to your portfolio under «LinkedIn o CV».`,
+        comoApuntarte: `on the [form](${L.formulario}), under «¿A qué puesto te apuntas?», choose the graphic design option. Put the link to your portfolio under «LinkedIn o CV».`,
       },
       {
         id: 'comunidades',
