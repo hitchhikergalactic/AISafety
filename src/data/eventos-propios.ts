@@ -12,7 +12,7 @@ export const eventosPropios: Evento[] = [
   // Preguntas y respuestas del curso AGI Strategy: lo presentan Osmani y Dani, pero está en el calendario de BlueDot Impact
   {
     id: 'evt-ioU95fxGqRjA9gd',
-    nombre: 'AGI Strategy Course · Preguntas y respuestas',
+    nombre: 'Curso de Estrategia ante la IAG · Preguntas y respuestas',
     nombreEn: 'AGI Strategy Course · Q&A',
     url: 'https://luma.com/etu8pslk',
     inicio: '2026-12-02T18:00:00+01:00',
