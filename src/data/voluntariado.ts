@@ -7,8 +7,6 @@
 export const formularioVoluntariado = 'https://airtable.com/appjg7pwM6YVmobZ6/pagwSR5eXQrXJoz4e/form';
 export const correoVoluntariado = 'operaciones@aisafety.es';
 
-// El campo «¿A qué puesto te apuntas?» se llama «Puesto» en la tabla Volunteer application; el valor tiene que coincidir
-// letra por letra con la opción del formulario.
 // Página de cada puesto
 export const rutaPuesto = (id: string, lang: 'es' | 'en') =>
   lang === 'es' ? `/vacantes/${id}` : `/en/open-positions/${id}`;
@@ -23,8 +21,10 @@ export const anclasAntiguas: Record<string, string> = {
   comunidades: 'comunidades',
 };
 
+// El campo «¿A qué puesto te apuntas?» del formulario es «Puesto al que se apunta» (fldgN9eoDHnuQ9xjM) en Volunteer application;
+// el valor tiene que coincidir letra por letra con la opción del formulario.
 export const formularioConPuesto = (opcion: string) =>
-  `${formularioVoluntariado}?prefill_Puesto=${encodeURIComponent(opcion)}`;
+  `${formularioVoluntariado}?${encodeURIComponent('prefill_Puesto al que se apunta')}=${encodeURIComponent(opcion)}`;
 
 const L = {
   instagram: 'https://www.instagram.com/seguridad_de_la_ia',
