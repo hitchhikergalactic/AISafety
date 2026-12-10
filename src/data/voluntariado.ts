@@ -26,6 +26,7 @@ export const anclasAntiguas: Record<string, string> = {
 export const formularioConPuesto = (opcion: string) =>
   `${formularioVoluntariado}?prefill_Puesto=${encodeURIComponent(opcion)}`;
 
+// Los grupos aliados en español son los de src/data/red-hubs.ts (grupo 'espanol'): si se añade uno allí, añadirlo también aquí.
 const L = {
   instagram: 'https://www.instagram.com/seguridad_de_la_ia',
   youtube: 'https://www.youtube.com/@seguridad-de-la-ia',
@@ -37,6 +38,8 @@ const L = {
   lumaIas: 'https://luma.com/iaS-SeguridadelaIA',
   mexico: 'https://www.aismx.org/',
   colombia: 'https://aisafetycolombia.org/',
+  peru: 'https://aisafety.pe/',
+  chile: 'https://chais.cl/',
   baish: 'https://www.baish.com.ar/es',
   formulario: formularioVoluntariado,
   correo: `mailto:${correoVoluntariado}`,
@@ -150,11 +153,11 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         titulo: 'Redactor/a de redes sociales',
         dedicacion: 'Entre 2 y 4 horas a la semana',
         responde: `Depende de [Eduardo (Comunicación)](${L.eduardo})`,
-        descripcion: `Convertir lo que hace iaS ([seminarios](${L.seminarios}), el [Curso de Estrategia ante la IAG](${L.curso}), artículos y traducciones) en publicaciones que acerquen la seguridad de la IA al público hispanohablante en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), X y [YouTube](${L.youtube}).`,
+        descripcion: `Convertir lo que hace iaS ([seminarios](${L.seminarios}), el [Curso de Estrategia ante la IAG](${L.curso}), artículos y traducciones) en publicaciones que acerquen la seguridad de la IA al público hispanohablante en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) y [Substack](${L.substack}).`,
         tareas: [
           `Proponer cada semana un tema a partir de los [seminarios](${L.seminarios}), del [boletín Semana iaS en Substack](${L.substack}) y de la actualidad de la seguridad de la IA.`,
-          `Redactar y publicar una publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}) y X, adaptando el texto a cada red.`,
-          'Escribir el guion de un vídeo corto cada dos semanas y pasárselo a Mauricio para la edición.',
+          `Redactar y publicar una publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) y [Substack](${L.substack}), adaptando el texto a cada red.`,
+          `Escribir el guion de un vídeo corto cada dos semanas y pasárselo a [Eduardo](${L.eduardo}) para la edición.`,
           'Crear y mantener un banco de textos reutilizables: anuncios de seminarios, convocatorias, presentaciones de ponentes y llamadas a apuntarse al boletín.',
           'Responder a los comentarios y mensajes de las cuentas en un máximo de 48 horas.',
           `Coordinarte con la persona de [diseño gráfico](${L.diseno}) para que cada texto tenga su pieza visual.`,
@@ -187,10 +190,10 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         descripcion: `Dar a iaS una identidad visual reconocible y aplicarla en todo lo que se publica, desde las redes y las miniaturas de [YouTube](${L.youtube}) hasta la web [aisafety.es](${L.web}) y los materiales del [Curso de Estrategia ante la IAG](${L.curso}).`,
         tareas: [
           'Definir y documentar la identidad visual de iaS: logotipo, colores, tipografías y plantillas.',
-          `Diseñar las piezas de la publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}) y X a partir de los [textos de redes](${L.redes}).`,
+          `Diseñar las piezas de la publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) y [Substack](${L.substack}) a partir de los [textos de redes](${L.redes}).`,
           `Diseñar las miniaturas de los vídeos de los [seminarios](${L.seminarios}) en [YouTube](${L.youtube}).`,
           `Diseñar las páginas de [aisafety.es](${L.web}) en Figma u otra herramienta, para que las construya el equipo de web.`,
-          'Crear y mantener en Google Drive un banco de recursos gráficos para todo el equipo: logotipos, plantillas de Canva y fondos para presentaciones.',
+          'Crear y mantener en Notion y en Google Drive un banco de recursos gráficos para todo el equipo: logotipos, plantillas y fondos para presentaciones.',
           `Preparar los materiales de cursos y eventos: diapositivas, certificados, portadas de [Luma](${L.lumaIas}) y carteles.`,
           `Incorporar las indicaciones de [Eduardo](${L.eduardo}) sobre estilo y prioridades.`,
         ],
@@ -200,7 +203,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           {
             etiqueta: 'Experiencia',
             texto:
-              'diseño gráfico e identidad visual, con portafolio. Manejo de Figma, Adobe o Canva. Se valora haber diseñado páginas web o piezas para redes.',
+              'diseño gráfico e identidad visual, con portafolio. Manejo de Figma y Adobe Photoshop. Se valora haber diseñado páginas web o piezas para redes.',
           },
           {
             etiqueta: 'Habilidades',
@@ -223,7 +226,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           'Moderar los canales: aplicar las normas de convivencia, eliminar los mensajes no deseados y mantener ordenados los temas.',
           `Anunciar en todos los canales los [seminarios](${L.seminarios}), el [Curso de Estrategia ante la IAG](${L.curso}) y el [boletín Semana iaS](${L.substack}).`,
           `Publicar en [Discord](${L.discord}) un recurso a la semana: un curso, un artículo, una traducción o una convocatoria.`,
-          `Mantener al día el [calendario de REDiaS](${L.calendarioRedias}) con los eventos de iaS y de los grupos de [México](${L.mexico}), [Colombia](${L.colombia}) y [Buenos Aires](${L.baish}), y pedir los suyos a quien no los comparta.`,
+          `Mantener al día el [calendario de REDiaS](${L.calendarioRedias}) con los eventos de iaS y de los grupos de [México](${L.mexico}), [Colombia](${L.colombia}), [Perú](${L.peru}), [Chile](${L.chile}) y [Buenos Aires](${L.baish}), y pedir los suyos a quien no los comparta.`,
           'Coordinarte con los responsables de cada grupo y derivar a cada persona al grupo de su país.',
           'Proponer actividades para la red, como grupos de lectura o hackatones pequeñas.',
         ],
@@ -298,11 +301,11 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         titulo: 'Social media copywriter',
         dedicacion: '2 to 4 hours a week',
         responde: `Reports to [Eduardo (Communications)](${L.eduardo})`,
-        descripcion: `Turn what iaS does ([seminars](${L.seminarios}), the [AGI Strategy course](${L.curso}), articles and translations) into posts that bring AI safety closer to Spanish-speaking audiences on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), X and [YouTube](${L.youtube}).`,
+        descripcion: `Turn what iaS does ([seminars](${L.seminarios}), the [AGI Strategy course](${L.curso}), articles and translations) into posts that bring AI safety closer to Spanish-speaking audiences on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) and [Substack](${L.substack}).`,
         tareas: [
           `Suggest a topic every week based on the [seminars](${L.seminarios}), the [Semana iaS newsletter on Substack](${L.substack}) and current AI safety news.`,
-          `Write and publish a weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}) and X, adapting the text to each network.`,
-          'Write the script for a short video every two weeks and hand it to Mauricio for editing.',
+          `Write and publish a weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) and [Substack](${L.substack}), adapting the text to each network.`,
+          `Write the script for a short video every two weeks and hand it to [Eduardo](${L.eduardo}) for editing.`,
           'Build and keep up a bank of reusable texts: seminar announcements, calls for applications, speaker introductions and newsletter sign-up prompts.',
           "Reply to comments and messages on the accounts within 48 hours.",
           `Coordinate with the [graphic designer](${L.diseno}) so that every text has its visual.`,
@@ -334,10 +337,10 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         descripcion: `Give iaS a recognisable visual identity and apply it to everything it publishes, from social media and [YouTube](${L.youtube}) thumbnails to the [aisafety.es](${L.web}) website and the [AGI Strategy course](${L.curso}) materials.`,
         tareas: [
           "Define and document iaS's visual identity: logo, colours, typefaces and templates.",
-          `Design the visuals for the weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}) and X from the [social media copy](${L.redes}).`,
+          `Design the visuals for the weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) and [Substack](${L.substack}) from the [social media copy](${L.redes}).`,
           `Design the thumbnails for the [seminar](${L.seminarios}) videos on [YouTube](${L.youtube}).`,
           `Design the pages of [aisafety.es](${L.web}) in Figma or another tool, for the web team to build.`,
-          'Build and keep up a bank of graphic resources in Google Drive for the whole team: logos, Canva templates and presentation backgrounds.',
+          'Build and keep up a bank of graphic resources in Notion and Google Drive for the whole team: logos, templates and presentation backgrounds.',
           `Prepare materials for courses and events: slides, certificates, [Luma](${L.lumaIas}) covers and posters.`,
           `Take on board [Eduardo](${L.eduardo})'s guidance on style and priorities.`,
         ],
@@ -347,7 +350,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           {
             etiqueta: 'Experience',
             texto:
-              'graphic design and visual identity, with a portfolio. Working knowledge of Figma, Adobe or Canva. Having designed web pages or social media visuals is a plus.',
+              'graphic design and visual identity, with a portfolio. Working knowledge of Figma and Adobe Photoshop. Having designed web pages or social media visuals is a plus.',
           },
           {
             etiqueta: 'Skills',
@@ -370,7 +373,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           'Moderate the channels: apply the code of conduct, remove unwanted messages and keep topics tidy.',
           `Announce the [seminars](${L.seminarios}), the [AGI Strategy course](${L.curso}) and the [Semana iaS newsletter](${L.substack}) on every channel.`,
           `Post one resource a week on [Discord](${L.discord}): a course, an article, a translation or a call for applications.`,
-          `Keep the [REDiaS calendar](${L.calendarioRedias}) up to date with events from iaS and from the groups in [Mexico](${L.mexico}), [Colombia](${L.colombia}) and [Buenos Aires](${L.baish}), and ask for theirs from anyone who doesn't share them.`,
+          `Keep the [REDiaS calendar](${L.calendarioRedias}) up to date with events from iaS and from the groups in [Mexico](${L.mexico}), [Colombia](${L.colombia}), [Peru](${L.peru}), [Chile](${L.chile}) and [Buenos Aires](${L.baish}), and ask for theirs from anyone who doesn't share them.`,
           'Coordinate with the organisers of each group and point each person to the group in their country.',
           'Suggest activities for the network, such as reading groups or small hackathons.',
         ],
