@@ -2,7 +2,9 @@ name: Actualizar boletín en la portada
 
 on:
   schedule:
-    - cron: '0 7 * * *'
+    # Semana iaS sale los jueves antes de mediodía (Madrid): se mira cada hora el jueves de 9:17 a 21:17 UTC.
+    # GitHub retrasa a veces estas ejecuciones; si hace falta, se puede lanzar a mano desde Actions.
+    - cron: '17 9-21 * * 4'
   workflow_dispatch:
 
 permissions:
