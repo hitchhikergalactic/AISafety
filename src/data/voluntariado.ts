@@ -1,7 +1,7 @@
 // Página /vacantes (/en/open-positions): puestos de voluntariado abiertos en iaS, con la estructura de la página de vacantes de SAIN
 // (un único formulario, qué se pregunta, qué pasa después y una ficha por puesto).
 // Los textos admiten enlaces con la sintaxis [texto](url). Las rutas internas se escriben en español (/equipo#…, /red…):
-// en la versión inglesa se traducen solas. Cada puesto tiene su ancla (#redes-sociales, #diseno-grafico, #comunidades), que es la URL
+// en la versión inglesa se traducen solas. Cada puesto tiene su página, /vacantes/<id> (EN /en/open-positions/<id>), que es la URL
 // que se envía a 80.000 Horas y a EA Opportunities.
 
 export const formularioVoluntariado = 'https://airtable.com/appjg7pwM6YVmobZ6/pagwSR5eXQrXJoz4e/form';
@@ -9,6 +9,20 @@ export const correoVoluntariado = 'operaciones@aisafety.es';
 
 // El campo «¿A qué puesto te apuntas?» se llama «Puesto» en la tabla Volunteer application; el valor tiene que coincidir
 // letra por letra con la opción del formulario.
+// Página de cada puesto
+export const rutaPuesto = (id: string, lang: 'es' | 'en') =>
+  lang === 'es' ? `/vacantes/${id}` : `/en/open-positions/${id}`;
+
+// Anclas que tuvo la página antes de que cada puesto tuviera la suya; /vacantes#<ancla> redirige a la página del puesto.
+export const anclasAntiguas: Record<string, string> = {
+  redes: 'redes-sociales',
+  diseno: 'diseno-grafico',
+  redias: 'comunidades',
+  'redes-sociales': 'redes-sociales',
+  'diseno-grafico': 'diseno-grafico',
+  comunidades: 'comunidades',
+};
+
 export const formularioConPuesto = (opcion: string) =>
   `${formularioVoluntariado}?prefill_Puesto=${encodeURIComponent(opcion)}`;
 
@@ -33,8 +47,8 @@ const L = {
   eduardo: '/equipo#eduardo-mignot',
   franca: '/equipo#franca-velasco',
   arantxa: '/equipo#arantxa-amezua',
-  redes: '/vacantes#redes-sociales',
-  diseno: '/vacantes#diseno-grafico',
+  redes: '/vacantes/redes-sociales',
+  diseno: '/vacantes/diseno-grafico',
 };
 
 export interface Puesto {
@@ -73,7 +87,9 @@ export interface VoluntariadoContent {
   conQuienTitulo: string;
   comoApuntarteTitulo: string;
   botonPuesto: string;
-  enlacePuesto: string;
+  verPuesto: string;
+  todasLasVacantes: string;
+  otrasVacantes: string;
   bandaTitulo: string;
   bandaTexto: string;
   puestos: Puesto[];
@@ -122,7 +138,9 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
     conQuienTitulo: 'Con quién trabajarías',
     comoApuntarteTitulo: 'Cómo apuntarte',
     botonPuesto: 'Apúntate a este puesto',
-    enlacePuesto: 'Enlace a este puesto',
+    verPuesto: 'Ver el puesto',
+    todasLasVacantes: 'Todas las vacantes',
+    otrasVacantes: 'Otras vacantes',
     bandaTitulo: '¿Ningún puesto encaja contigo?',
     bandaTexto: 'Apúntate igualmente: en el formulario, elige «Ninguno en concreto» y cuéntanos qué te gustaría aportar.',
     puestos: [
@@ -267,7 +285,9 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
     conQuienTitulo: 'Who you would work with',
     comoApuntarteTitulo: 'How to apply',
     botonPuesto: 'Apply for this role',
-    enlacePuesto: 'Link to this role',
+    verPuesto: 'See the role',
+    todasLasVacantes: 'All open positions',
+    otrasVacantes: 'Other open positions',
     bandaTitulo: 'No role that fits you?',
     bandaTexto: 'Apply anyway: on the form, choose «Ninguno en concreto» (none in particular) and tell us what you would like to contribute.',
     puestos: [

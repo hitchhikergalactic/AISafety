@@ -1,8 +1,8 @@
-import React from 'react';
-import { ArrowRight, ArrowUpRight, Link2 } from 'lucide-react';
+import React, { useEffect } from 'react';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import Navbar from '@components/Navbar';
 import Footer from '@components/Footer';
-import { voluntariadoContent, formularioVoluntariado, formularioConPuesto } from '@data/voluntariado';
+import { voluntariadoContent, formularioVoluntariado, formularioConPuesto, rutaPuesto, anclasAntiguas } from '@data/voluntariado';
 import { rutasEsEn } from '@data/rutas-traducidas';
 import { emphasizeBrand } from '@utils/emphasizeBrand';
 import fotoPortada from '../../assets/madrid/apart-epistemics-grupo.webp';
@@ -13,21 +13,24 @@ interface VoluntariadoProps {
   lang: Language;
 }
 
-// Ruta interna en el idioma de la página: /red → /en/network; /equipo#x → /en/equipo#x; /vacantes#x → #x.
-const localizar = (href: string, lang: Language): string => {
-  if (!href.startsWith('/')) return href;
-  if (href.startsWith('/vacantes#')) return href.slice('/vacantes'.length);
-  if (lang === 'es') return href;
+// Ruta interna en el idioma de la página: /red → /en/network; /equipo#x → /en/equipo#x;
+// /vacantes/comunidades → /en/open-positions/comunidades.
+export const localizar = (href: string, lang: Language): string => {
+  if (!href.startsWith('/') || lang === 'es') return href;
   const [ruta, ancla] = href.split('#');
-  const traducida = rutasEsEn[ruta] ?? (ruta === '/' ? '/en/' : `/en${ruta}`);
+  const base = Object.keys(rutasEsEn).find((r) => ruta === r || ruta.startsWith(`${r}/`));
+  const traducida = base ? rutasEsEn[base] + ruta.slice(base.length) : ruta === '/' ? '/en/' : `/en${ruta}`;
   return ancla ? `${traducida}#${ancla}` : traducida;
 };
+
+// Texto sin la sintaxis de enlace, para los resúmenes que ya son un enlace entero.
+export const sinEnlaces = (texto: string) => texto.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
 
 const claseEnlace =
   'underline decoration-principal/60 underline-offset-2 hover:text-principal-texto hover:decoration-principal transition-colors';
 
 // Pinta un texto con enlaces [texto](url). Los externos se abren en otra pestaña.
-const ConEnlaces: React.FC<{ texto: string; lang: Language }> = ({ texto, lang }) => (
+export const ConEnlaces: React.FC<{ texto: string; lang: Language }> = ({ texto, lang }) => (
   <>
     {texto.split(/(\[[^\]]+\]\([^)]+\))/g).map((parte, i) => {
       const m = parte.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
@@ -48,11 +51,11 @@ const ConEnlaces: React.FC<{ texto: string; lang: Language }> = ({ texto, lang }
   </>
 );
 
-const tituloSeccion = '!text-3xl md:!text-5xl !leading-tight text-balance text-secundarios-dark dark:text-secundarios-light';
-const subtitulo = '!font-sans !text-xs !font-bold uppercase !tracking-widest !mb-4 text-secundarios-dark/70 dark:text-secundarios-light/70';
-const textoBase = 'font-serif text-lg leading-relaxed text-secundarios-dark dark:text-secundarios-light';
+export const tituloSeccion = '!text-3xl md:!text-5xl !leading-tight text-balance text-secundarios-dark dark:text-secundarios-light';
+export const subtitulo = '!font-sans !text-xs !font-bold uppercase !tracking-widest !mb-4 text-secundarios-dark/70 dark:text-secundarios-light/70';
+export const textoBase = 'font-serif text-lg leading-relaxed text-secundarios-dark dark:text-secundarios-light';
 
-const BotonFormulario: React.FC<{ texto: string; href?: string }> = ({ texto, href = formularioVoluntariado }) => (
+export const BotonFormulario: React.FC<{ texto: string; href?: string }> = ({ texto, href = formularioVoluntariado }) => (
   <a
     href={href}
     target="_blank"
@@ -63,8 +66,28 @@ const BotonFormulario: React.FC<{ texto: string; href?: string }> = ({ texto, hr
   </a>
 );
 
+// Franja oscura del final: para quien no encaja en ningún puesto
+export const BandaNingunPuesto: React.FC<{ lang: Language }> = ({ lang }) => {
+  const c = voluntariadoContent[lang];
+  return (
+    <section className="bg-secundarios-dark dark:border-y dark:border-secundarios-gray/20 text-white py-20 md:py-24">
+      <div className="max-w-4xl mx-auto px-6 md:px-12 lg:px-8 text-center">
+        <h2 className="!text-3xl md:!text-5xl !leading-tight text-balance !text-white mb-6">{c.bandaTitulo}</h2>
+        <p className="font-serif text-lg text-white/90 mb-8">{c.bandaTexto}</p>
+        <BotonFormulario texto={c.botonFormulario} href={formularioConPuesto('Ninguno en concreto')} />
+      </div>
+    </section>
+  );
+};
+
 const Voluntariado: React.FC<VoluntariadoProps> = ({ lang }) => {
   const c = voluntariadoContent[lang];
+
+  // Enlaces antiguos con ancla (/vacantes#comunidades): llevan a la página del puesto.
+  useEffect(() => {
+    const destino = anclasAntiguas[window.location.hash.slice(1)];
+    if (destino) window.location.replace(rutaPuesto(destino, lang));
+  }, [lang]);
 
   return (
     <>
@@ -100,7 +123,7 @@ const Voluntariado: React.FC<VoluntariadoProps> = ({ lang }) => {
               <ul className="space-y-3">
                 {c.puestos.map((p) => (
                   <li key={p.id}>
-                    <a href={`#${p.id}`} className="group flex items-start justify-between gap-3 no-underline text-white">
+                    <a href={rutaPuesto(p.id, lang)} className="group flex items-start justify-between gap-3 no-underline text-white">
                       <span>
                         <span className="block font-sans font-bold leading-snug group-hover:text-principal">{p.titulo}</span>
                         <span className="block font-sans text-sm text-white/70">{p.dedicacion}</span>
@@ -157,82 +180,37 @@ const Voluntariado: React.FC<VoluntariadoProps> = ({ lang }) => {
           </p>
         </section>
 
-        {/* Una ficha por puesto, cada una con su ancla */}
-        <div className="bg-secundarios-gray dark:bg-white/5 py-6 md:py-10">
-          {c.puestos.map((p) => (
-            <article
-              key={p.id}
-              id={p.id}
-              className="scroll-mt-navbar max-w-5xl mx-auto px-6 md:px-12 lg:px-8 py-14 md:py-20 border-b last:border-b-0 border-secundarios-dark/15 dark:border-white/15"
-            >
-              <div className="flex items-start justify-between gap-4">
-                <h2 className="!text-3xl md:!text-4xl !leading-tight text-balance text-secundarios-dark dark:text-secundarios-light !mb-3">
-                  {p.titulo}
-                </h2>
-                <a
-                  href={`#${p.id}`}
-                  aria-label={`${c.enlacePuesto}: ${p.titulo}`}
-                  title={c.enlacePuesto}
-                  className="mt-2 shrink-0 p-1 text-secundarios-dark/60 dark:text-secundarios-light/60 hover:text-principal-texto"
-                >
-                  <Link2 size={22} aria-hidden="true" />
-                </a>
-              </div>
-              <p className="font-sans font-semibold text-secundarios-dark/80 dark:text-secundarios-light/80 mb-6">
-                {p.dedicacion} · <ConEnlaces texto={p.responde} lang={lang} />
-              </p>
-              <p className={`${textoBase} mb-10`}>
-                <ConEnlaces texto={p.descripcion} lang={lang} />
-              </p>
-
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-12 gap-y-10">
-                <div>
-                  <h3 className={subtitulo}>{c.tareasTitulo}</h3>
-                  <ul className="list-disc pl-5 space-y-2 font-serif text-secundarios-dark dark:text-secundarios-light marker:text-principal">
-                    {p.tareas.map((t) => (
-                      <li key={t}>
-                        <ConEnlaces texto={t} lang={lang} />
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div>
-                  <h3 className={subtitulo}>{c.perfilTitulo}</h3>
-                  <dl className="space-y-2 font-serif text-secundarios-dark dark:text-secundarios-light mb-10">
-                    {p.perfil.map((f) => (
-                      <div key={f.etiqueta}>
-                        <dt className="inline font-sans font-bold">{f.etiqueta}:</dt> <dd className="inline">{f.texto}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                  <h3 className={subtitulo}>{c.conQuienTitulo}</h3>
-                  <p className="font-serif text-secundarios-dark dark:text-secundarios-light">
-                    <ConEnlaces texto={p.conQuien} lang={lang} />
-                  </p>
-                </div>
-              </div>
-
-              <div className="mt-10 pt-6 border-t border-secundarios-dark/15 dark:border-white/15 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-                <p className="font-serif text-secundarios-dark dark:text-secundarios-light md:max-w-xl">
-                  <strong className="font-sans font-bold">{c.comoApuntarteTitulo}:</strong>{' '}
-                  <ConEnlaces texto={p.comoApuntarte} lang={lang} />
-                </p>
-                <div className="shrink-0">
-                  <BotonFormulario texto={c.botonPuesto} href={formularioConPuesto(p.opcionFormulario)} />
-                </div>
-              </div>
-            </article>
-          ))}
-        </div>
-
-        {/* Franja oscura: ningún puesto encaja */}
-        <section className="bg-secundarios-dark dark:border-y dark:border-secundarios-gray/20 text-white py-20 md:py-24">
-          <div className="max-w-4xl mx-auto px-6 md:px-12 lg:px-8 text-center">
-            <h2 className="!text-3xl md:!text-5xl !leading-tight text-balance !text-white mb-6">{c.bandaTitulo}</h2>
-            <p className="font-serif text-lg text-white/90 mb-8">{c.bandaTexto}</p>
-            <BotonFormulario texto={c.botonFormulario} href={formularioConPuesto('Ninguno en concreto')} />
+        {/* Un resumen por puesto; cada uno lleva a su página, /vacantes/<id> */}
+        <section className="bg-secundarios-gray dark:bg-white/5 py-20 md:py-28">
+          <div className="max-w-5xl mx-auto px-6 md:px-12 lg:px-8">
+            <h2 className={`${tituloSeccion} mb-12`}>{c.puestosAbiertos}</h2>
+            <ul className="space-y-6">
+              {c.puestos.map((p) => (
+                <li key={p.id}>
+                  <a
+                    href={rutaPuesto(p.id, lang)}
+                    className="group block no-underline rounded-anthro border border-secundarios-dark/10 dark:border-white/10 bg-secundarios-light dark:bg-secundarios-dark p-6 md:p-8 shadow-anthro-subtle transition hover:-translate-y-0.5 hover:shadow-anthro-elevated"
+                  >
+                    <span className="block font-sans font-bold text-2xl md:text-3xl leading-tight text-secundarios-dark dark:text-secundarios-light group-hover:text-principal-texto">
+                      {p.titulo}
+                    </span>
+                    <span className="mt-2 block font-sans font-semibold text-secundarios-dark/80 dark:text-secundarios-light/80">
+                      {`${p.dedicacion}\u00a0·\u00a0${sinEnlaces(p.responde)}`}
+                    </span>
+                    <span className="mt-4 block font-serif text-lg leading-relaxed text-secundarios-dark dark:text-secundarios-light">
+                      {sinEnlaces(p.descripcion)}
+                    </span>
+                    <span className="mt-5 inline-flex items-center gap-1 font-sans font-semibold text-principal-texto">
+                      {c.verPuesto} <ArrowRight size={16} aria-hidden="true" />
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
+
+        <BandaNingunPuesto lang={lang} />
       </main>
 
       <Footer lang={lang} />

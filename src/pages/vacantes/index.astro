@@ -1,0 +1,16 @@
+---
+// src/pages/vacantes/index.astro
+import Layout from '../../layouts/Layout.astro';
+import Voluntariado from '../../components/pages/Voluntariado.tsx';
+import { voluntariadoContent } from '../../data/voluntariado';
+const c = voluntariadoContent.es;
+---
+
+<Layout
+  lang="es"
+  title={c.metaTitle}
+  description={c.metaDescription}
+  alternates={{ es: 'https://aisafety.es/vacantes', en: 'https://aisafety.es/en/open-positions' }}
+>
+  <Voluntariado lang="es" client:load />
+</Layout>
