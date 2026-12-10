@@ -16,7 +16,7 @@ const descripcion = p.descripcion.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
 <Layout
   lang="es"
   title={`${p.titulo} | Vacantes de iaS`}
-  description={`${p.dedicacion}, voluntario y en remoto. ${descripcion}`}
+  description={`${p.dedicacion}, voluntario. ${descripcion}`}
   alternates={{ es: `https://aisafety.es/vacantes/${p.id}`, en: `https://aisafety.es/en/open-positions/${p.id}` }}
 >
   <PuestoVacante lang="es" id={p.id} client:load />
