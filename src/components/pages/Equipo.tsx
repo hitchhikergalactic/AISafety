@@ -25,8 +25,12 @@ const iniciales = (nombre: string) =>
 const tituloGrupo = '!font-sans !text-xs !font-bold uppercase !tracking-widest !mb-6 text-secundarios-dark/70 dark:text-secundarios-light/70';
 
 // Ficha de una persona del equipo; el nombre es h3 bajo el título de su grupo.
+// Cada ficha lleva un ancla con el nombre (/equipo#eduardo-mignot) para poder enlazarla desde otras páginas.
+const anclaPersona = (nombre: string) =>
+  nombre.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
 const FichaPersona: React.FC<{ persona: MiembroEquipo; lang: Language }> = ({ persona, lang }) => (
-  <li className="flex flex-col">
+  <li id={anclaPersona(persona.nombre)} className="flex flex-col scroll-mt-navbar">
     <div className="aspect-square w-full rounded-anthro overflow-hidden shadow-anthro-subtle bg-secundarios-gray dark:bg-white/10">
       {persona.foto ? (
         <img

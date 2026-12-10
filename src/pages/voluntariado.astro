@@ -1,0 +1,11 @@
+---
+// src/pages/voluntariado.astro
+import Layout from '../layouts/Layout.astro';
+import Voluntariado from '../components/pages/Voluntariado.tsx';
+import { voluntariadoContent } from '../data/voluntariado';
+const c = voluntariadoContent.es;
+---
+
+<Layout lang="es" title={c.metaTitle} description={c.metaDescription}>
+  <Voluntariado lang="es" client:load />
+</Layout>
