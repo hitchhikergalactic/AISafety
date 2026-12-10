@@ -230,7 +230,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           {
             etiqueta: 'Experiencia',
             texto:
-              'haber moderado o dinamizado un grupo en línea (Discord, WhatsApp, Slack o similares). Se valora conocer el ecosistema de seguridad de la IA o de altruismo eficaz en Latinoamérica.',
+              'haber moderado o dinamizado un grupo en línea (Discord, WhatsApp, Slack o similares). Se valora conocer el ecosistema de seguridad de la IA o del altruismo eficaz.',
           },
           {
             etiqueta: 'Habilidades',
@@ -377,7 +377,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           {
             etiqueta: 'Experience',
             texto:
-              'having moderated or run an online group (Discord, WhatsApp, Slack or similar). Knowing the AI safety or effective altruism ecosystem in Latin America is a plus.',
+              'having moderated or run an online group (Discord, WhatsApp, Slack or similar). Knowing the AI safety or effective altruism ecosystem is a plus.',
           },
           {
             etiqueta: 'Skills',
