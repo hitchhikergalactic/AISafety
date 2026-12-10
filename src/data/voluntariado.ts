@@ -1,7 +1,7 @@
 // Página /vacantes (/en/open-positions): puestos de voluntariado abiertos en iaS, con la estructura de la página de vacantes de SAIN
 // (un único formulario, qué se pregunta, qué pasa después y una ficha por puesto).
 // Los textos admiten enlaces con la sintaxis [texto](url). Las rutas internas se escriben en español (/equipo#…, /red…):
-// en la versión inglesa se traducen solas. Cada puesto tiene su ancla (#redes, #diseno, #redias), que es la URL
+// en la versión inglesa se traducen solas. Cada puesto tiene su página, /vacantes/<id> (EN /en/open-positions/<id>), que es la URL
 // que se envía a 80.000 Horas y a EA Opportunities.
 
 export const formularioVoluntariado = 'https://airtable.com/appjg7pwM6YVmobZ6/pagwSR5eXQrXJoz4e/form';
@@ -9,6 +9,20 @@ export const correoVoluntariado = 'operaciones@aisafety.es';
 
 // El campo «¿A qué puesto te apuntas?» se llama «Puesto» en la tabla Volunteer application; el valor tiene que coincidir
 // letra por letra con la opción del formulario.
+// Página de cada puesto
+export const rutaPuesto = (id: string, lang: 'es' | 'en') =>
+  lang === 'es' ? `/vacantes/${id}` : `/en/open-positions/${id}`;
+
+// Anclas que tuvo la página antes de que cada puesto tuviera la suya; /vacantes#<ancla> redirige a la página del puesto.
+export const anclasAntiguas: Record<string, string> = {
+  redes: 'redes-sociales',
+  diseno: 'diseno-grafico',
+  redias: 'comunidades',
+  'redes-sociales': 'redes-sociales',
+  'diseno-grafico': 'diseno-grafico',
+  comunidades: 'comunidades',
+};
+
 export const formularioConPuesto = (opcion: string) =>
   `${formularioVoluntariado}?prefill_Puesto=${encodeURIComponent(opcion)}`;
 
@@ -33,8 +47,8 @@ const L = {
   eduardo: '/equipo#eduardo-mignot',
   franca: '/equipo#franca-velasco',
   arantxa: '/equipo#arantxa-amezua',
-  redes: '/vacantes#redes',
-  diseno: '/vacantes#diseno',
+  redes: '/vacantes/redes-sociales',
+  diseno: '/vacantes/diseno-grafico',
 };
 
 export interface Puesto {
@@ -73,7 +87,9 @@ export interface VoluntariadoContent {
   conQuienTitulo: string;
   comoApuntarteTitulo: string;
   botonPuesto: string;
-  enlacePuesto: string;
+  verPuesto: string;
+  todasLasVacantes: string;
+  otrasVacantes: string;
   bandaTitulo: string;
   bandaTexto: string;
   puestos: Puesto[];
@@ -122,12 +138,14 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
     conQuienTitulo: 'Con quién trabajarías',
     comoApuntarteTitulo: 'Cómo apuntarte',
     botonPuesto: 'Apúntate a este puesto',
-    enlacePuesto: 'Enlace a este puesto',
+    verPuesto: 'Ver el puesto',
+    todasLasVacantes: 'Todas las vacantes',
+    otrasVacantes: 'Otras vacantes',
     bandaTitulo: '¿Ningún puesto encaja contigo?',
     bandaTexto: 'Apúntate igualmente: en el formulario, elige «Ninguno en concreto» y cuéntanos qué te gustaría aportar.',
     puestos: [
       {
-        id: 'redes',
+        id: 'redes-sociales',
         opcionFormulario: 'Redactor/a de redes sociales',
         titulo: 'Redactor/a de redes sociales',
         dedicacion: 'Entre 2 y 4 horas a la semana',
@@ -160,7 +178,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige «Redactor/a de redes sociales».`,
       },
       {
-        id: 'diseno',
+        id: 'diseno-grafico',
         opcionFormulario: 'Diseñadora gráfica',
         titulo: 'Diseñadora gráfica',
         dedicacion: 'Entre 2 y 4 horas a la semana',
@@ -193,9 +211,9 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige «Diseñadora gráfica». Pon el enlace a tu portafolio en «LinkedIn o CV».`,
       },
       {
-        id: 'redias',
+        id: 'comunidades',
         opcionFormulario: 'Responsable de comunidades (REDiaS)',
-        titulo: 'Responsable de la red (REDiaS)',
+        titulo: 'Responsable de comunidades (REDiaS)',
         dedicacion: 'Entre 2 y 4 horas a la semana',
         responde: `Depende de [Arantxa (Operaciones)](${L.arantxa})`,
         descripcion: `Mantener vivos y ordenados los grupos de iaS en [Discord](${L.discord}), WhatsApp y Signal, y coordinar [REDiaS](${L.red}), la red de grupos de seguridad de la IA en español.`,
@@ -222,7 +240,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           },
         ],
         conQuien: `[Arantxa (Operaciones)](${L.arantxa}), [Eduardo (Comunicación)](${L.eduardo}) y los responsables de los grupos de [REDiaS](${L.red}) internacionales.`,
-        comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige la opción de REDiaS.`,
+        comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige «Responsable de comunidades (REDiaS)».`,
       },
     ],
   },
@@ -267,12 +285,14 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
     conQuienTitulo: 'Who you would work with',
     comoApuntarteTitulo: 'How to apply',
     botonPuesto: 'Apply for this role',
-    enlacePuesto: 'Link to this role',
+    verPuesto: 'See the role',
+    todasLasVacantes: 'All open positions',
+    otrasVacantes: 'Other open positions',
     bandaTitulo: 'No role that fits you?',
     bandaTexto: 'Apply anyway: on the form, choose «Ninguno en concreto» (none in particular) and tell us what you would like to contribute.',
     puestos: [
       {
-        id: 'redes',
+        id: 'redes-sociales',
         opcionFormulario: 'Redactor/a de redes sociales',
         titulo: 'Social media copywriter',
         dedicacion: '2 to 4 hours a week',
@@ -305,7 +325,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         comoApuntarte: `on the [form](${L.formulario}), under «¿A qué puesto te apuntas?», choose «Redactor/a de redes sociales».`,
       },
       {
-        id: 'diseno',
+        id: 'diseno-grafico',
         opcionFormulario: 'Diseñadora gráfica',
         titulo: 'Graphic designer',
         dedicacion: '2 to 4 hours a week',
@@ -338,9 +358,9 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         comoApuntarte: `on the [form](${L.formulario}), under «¿A qué puesto te apuntas?», choose «Diseñadora gráfica». Put the link to your portfolio under «LinkedIn o CV».`,
       },
       {
-        id: 'redias',
+        id: 'comunidades',
         opcionFormulario: 'Responsable de comunidades (REDiaS)',
-        titulo: 'Network lead (REDiaS)',
+        titulo: 'Community lead (REDiaS)',
         dedicacion: '2 to 4 hours a week',
         responde: `Reports to [Arantxa (Operations)](${L.arantxa})`,
         descripcion: `Keep iaS's groups on [Discord](${L.discord}), WhatsApp and Signal lively and well organised, and coordinate [REDiaS](${L.red}), the network of AI safety groups in Spanish.`,
@@ -367,7 +387,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           },
         ],
         conQuien: `[Arantxa (Operations)](${L.arantxa}), [Eduardo (Communications)](${L.eduardo}) and the organisers of the international [REDiaS](${L.red}) groups.`,
-        comoApuntarte: `on the [form](${L.formulario}), under «¿A qué puesto te apuntas?», choose the REDiaS option.`,
+        comoApuntarte: `on the [form](${L.formulario}), under «¿A qué puesto te apuntas?», choose «Responsable de comunidades (REDiaS)».`,
       },
     ],
   },

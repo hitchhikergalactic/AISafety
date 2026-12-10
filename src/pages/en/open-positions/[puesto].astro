@@ -1,0 +1,23 @@
+---
+// src/pages/en/open-positions/[puesto].astro: one page per role (/en/open-positions/redes-sociales…)
+import Layout from '../../../layouts/Layout.astro';
+import PuestoVacante from '../../../components/pages/PuestoVacante.tsx';
+import { voluntariadoContent } from '../../../data/voluntariado';
+
+export function getStaticPaths() {
+  return voluntariadoContent.en.puestos.map((p) => ({ params: { puesto: p.id } }));
+}
+
+const { puesto } = Astro.params;
+const p = voluntariadoContent.en.puestos.find((x) => x.id === puesto)!;
+const descripcion = p.descripcion.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+---
+
+<Layout
+  lang="en"
+  title={`${p.titulo} | iaS open positions`}
+  description={`${p.dedicacion}, volunteer and remote. ${descripcion}`}
+  alternates={{ es: `https://aisafety.es/vacantes/${p.id}`, en: `https://aisafety.es/en/open-positions/${p.id}` }}
+>
+  <PuestoVacante lang="en" id={p.id} client:load />
+</Layout>

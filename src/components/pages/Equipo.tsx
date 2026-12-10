@@ -5,7 +5,7 @@ import JoinModal from '@components/JoinModal';
 import { translations } from '@locales/translations';
 import { equipoContent, miembrosEquipo, type MiembroEquipo } from '@data/equipo';
 import { parseText } from '@utils/parseText';
-import { voluntariadoContent } from '@data/voluntariado';
+import { voluntariadoContent, rutaPuesto } from '@data/voluntariado';
 import { FaLinkedin, FaGlobe } from "react-icons/fa";
 
 type Language = 'es' | 'en';
@@ -186,7 +186,7 @@ const Equipo: React.FC<EquipoProps> = ({ lang }) => {
                 <li key={p.id}>
                   •{' '}
                   <a
-                    href={`${lang === 'en' ? '/en/open-positions' : '/vacantes'}#${p.id}`}
+                    href={rutaPuesto(p.id, lang)}
                     className="font-sans font-bold underline decoration-principal/60 underline-offset-2 hover:text-principal-texto"
                   >
                     {p.titulo}
