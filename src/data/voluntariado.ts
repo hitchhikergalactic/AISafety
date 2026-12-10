@@ -154,7 +154,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         tareas: [
           `Proponer cada semana un tema a partir de los [seminarios](${L.seminarios}), del [boletín Semana iaS en Substack](${L.substack}) y de la actualidad de la seguridad de la IA.`,
           `Redactar y publicar una publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) y [Substack](${L.substack}), adaptando el texto a cada red.`,
-          'Escribir el guion de un vídeo corto cada dos semanas y pasárselo a Mauricio para la edición.',
+          `Escribir el guion de un vídeo corto cada dos semanas y pasárselo a [Eduardo](${L.eduardo}) para la edición.`,
           'Crear y mantener un banco de textos reutilizables: anuncios de seminarios, convocatorias, presentaciones de ponentes y llamadas a apuntarse al boletín.',
           'Responder a los comentarios y mensajes de las cuentas en un máximo de 48 horas.',
           `Coordinarte con la persona de [diseño gráfico](${L.diseno}) para que cada texto tenga su pieza visual.`,
@@ -302,7 +302,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         tareas: [
           `Suggest a topic every week based on the [seminars](${L.seminarios}), the [Semana iaS newsletter on Substack](${L.substack}) and current AI safety news.`,
           `Write and publish a weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) and [Substack](${L.substack}), adapting the text to each network.`,
-          'Write the script for a short video every two weeks and hand it to Mauricio for editing.',
+          `Write the script for a short video every two weeks and hand it to [Eduardo](${L.eduardo}) for editing.`,
           'Build and keep up a bank of reusable texts: seminar announcements, calls for applications, speaker introductions and newsletter sign-up prompts.',
           "Reply to comments and messages on the accounts within 48 hours.",
           `Coordinate with the [graphic designer](${L.diseno}) so that every text has its visual.`,
