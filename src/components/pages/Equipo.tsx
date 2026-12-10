@@ -5,6 +5,7 @@ import JoinModal from '@components/JoinModal';
 import { translations } from '@locales/translations';
 import { equipoContent, miembrosEquipo, type MiembroEquipo } from '@data/equipo';
 import { parseText } from '@utils/parseText';
+import { voluntariadoContent } from '@data/voluntariado';
 import { FaLinkedin, FaGlobe } from "react-icons/fa";
 
 type Language = 'es' | 'en';
@@ -179,14 +180,24 @@ const Equipo: React.FC<EquipoProps> = ({ lang }) => {
             <p className="text-small text-secundarios-dark dark:text-secundarios-light mb-4 leading-relaxed">
               {parseText(content.joinSubtitle)}
             </p>
-            <p className="text-small text-secundarios-dark dark:text-secundarios-light leading-relaxed font-light">
-              {parseText(content.joinContribute)}
-            </p>
+            {/* Puestos abiertos: los mismos de /voluntariado, cada uno enlazado a su ficha */}
+            <ul className="space-y-2 font-serif text-small text-secundarios-dark dark:text-secundarios-light leading-relaxed">
+              {voluntariadoContent[lang].puestos.map((p) => (
+                <li key={p.id}>
+                  •{' '}
+                  <a
+                    href={`${lang === 'en' ? '/en' : ''}/voluntariado#${p.id}`}
+                    className="font-sans font-bold underline decoration-principal/60 underline-offset-2 hover:text-principal-texto"
+                  >
+                    {p.titulo}
+                  </a>
+                  {`\u00a0·\u00a0${p.dedicacion.toLowerCase()}`}
+                </li>
+              ))}
+            </ul>
             <div className="mt-6 flex justify-center">
               <a
-                href={content.linkBoton}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={lang === 'en' ? '/en/voluntariado' : '/voluntariado'}
                 className="inline-block bg-principal text-white font-sans font-bold text-xl py-3 px-6 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-1 inline-flex shadow-sm cursor-pointer"
               >
                 {content.boton}
