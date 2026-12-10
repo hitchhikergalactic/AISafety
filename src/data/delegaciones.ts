@@ -371,7 +371,7 @@ export const delegacionMadridContent = {
     ],
     programsTitle: 'Programas',
     programsIntro:
-      'Formación y recursos de seguridad de la IA en español, con la primera cohorte del AGI Strategy Course en línea.',
+      'Formación y recursos de seguridad de la IA en español, con la primera cohorte en línea del Curso de Estrategia ante la IAG.',
     programCtaLabel: 'Más información',
     libraryTitle: 'Biblioteca abierta',
     teamTitle: 'El equipo de la sede',
