@@ -1,18 +1,5 @@
 [
   {
-    "id": "evt-2evbJuBVHA9WCm2",
-    "nombre": "AI Safety Lightning Talks: Projects from Barcelona — December 2026",
-    "url": "https://luma.com/ggxnfy5f",
-    "inicio": "2026-12-10T17:30:00.000Z",
-    "fin": "2026-12-10T19:30:00.000Z",
-    "zona": "Europe/Madrid",
-    "modalidad": "presencial",
-    "ciudad": "Barcelona",
-    "lugar": "Campus de la Ciutadella - UPF",
-    "direccion": "Campus de la Ciutadella - UPF, Carrer de Ramon Trias Fargas, 25, 27, Sant Martí, 08005 Barcelona, España",
-    "imagen": "https://images.lumacdn.com/uploads/0d/f0fc6581-ba91-4e28-a23b-728555b6779c.jpg"
-  },
-  {
     "id": "evt-rc9JCyXBm4GzJ8g",
     "nombre": "Agent Attribution Research Sprint — Barcelona",
     "url": "https://luma.com/m002hlek",
