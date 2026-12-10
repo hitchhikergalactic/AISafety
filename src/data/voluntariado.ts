@@ -26,7 +26,6 @@ export const anclasAntiguas: Record<string, string> = {
 export const formularioConPuesto = (opcion: string) =>
   `${formularioVoluntariado}?prefill_Puesto=${encodeURIComponent(opcion)}`;
 
-// Los grupos aliados en español son los de src/data/red-hubs.ts (grupo 'espanol'): si se añade uno allí, añadirlo también aquí.
 const L = {
   instagram: 'https://www.instagram.com/seguridad_de_la_ia',
   youtube: 'https://www.youtube.com/@seguridad-de-la-ia',
@@ -36,11 +35,6 @@ const L = {
   bluedot: 'https://bluedot.org/',
   calendarioRedias: 'https://luma.com/rediaS',
   lumaIas: 'https://luma.com/iaS-SeguridadelaIA',
-  mexico: 'https://www.aismx.org/',
-  colombia: 'https://aisafetycolombia.org/',
-  peru: 'https://aisafety.pe/',
-  chile: 'https://chais.cl/',
-  baish: 'https://www.baish.com.ar/es',
   formulario: formularioVoluntariado,
   correo: `mailto:${correoVoluntariado}`,
   seminarios: '/seminario-bluedot-impact',
@@ -226,7 +220,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           'Moderar los canales: aplicar las normas de convivencia, eliminar los mensajes no deseados y mantener ordenados los temas.',
           `Anunciar en todos los canales los [seminarios](${L.seminarios}), el [Curso de Estrategia ante la IAG](${L.curso}) y el [boletín Semana iaS](${L.substack}).`,
           `Publicar en [Discord](${L.discord}) un recurso a la semana: un curso, un artículo, una traducción o una convocatoria.`,
-          `Mantener al día el [calendario de REDiaS](${L.calendarioRedias}) con los eventos de iaS y de los grupos de [México](${L.mexico}), [Colombia](${L.colombia}), [Perú](${L.peru}), [Chile](${L.chile}) y [Buenos Aires](${L.baish}), y pedir los suyos a quien no los comparta.`,
+          `Mantener al día el [calendario de REDiaS](${L.calendarioRedias}) con los eventos de iaS y de las organizaciones amigas, y pedir los suyos a quien no los comparta.`,
           'Coordinarte con los responsables de cada grupo y derivar a cada persona al grupo de su país.',
           'Proponer actividades para la red, como grupos de lectura o hackatones pequeñas.',
         ],
@@ -373,7 +367,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
           'Moderate the channels: apply the code of conduct, remove unwanted messages and keep topics tidy.',
           `Announce the [seminars](${L.seminarios}), the [AGI Strategy course](${L.curso}) and the [Semana iaS newsletter](${L.substack}) on every channel.`,
           `Post one resource a week on [Discord](${L.discord}): a course, an article, a translation or a call for applications.`,
-          `Keep the [REDiaS calendar](${L.calendarioRedias}) up to date with events from iaS and from the groups in [Mexico](${L.mexico}), [Colombia](${L.colombia}), [Peru](${L.peru}), [Chile](${L.chile}) and [Buenos Aires](${L.baish}), and ask for theirs from anyone who doesn't share them.`,
+          `Keep the [REDiaS calendar](${L.calendarioRedias}) up to date with events from iaS and from friendly organisations, and ask for theirs from anyone who doesn't share them.`,
           'Coordinate with the organisers of each group and point each person to the group in their country.',
           'Suggest activities for the network, such as reading groups or small hackathons.',
         ],
