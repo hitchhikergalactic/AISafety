@@ -93,7 +93,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
     funcionaTitulo: 'iaS funciona con voluntariado',
     funcionaTexto: [
       'Todos los puestos de esta página son voluntarios, por ahora. Los ocupan personas a las que les importa que la IA avanzada sea segura y que pueden dedicarle entre 2 y 4 horas a la semana, además de sus estudios o su trabajo.',
-      `iaS es el primer espacio de seguridad de la IA en español: organizamos [seminarios en línea](${L.seminarios}) el primer y el tercer miércoles de cada mes, lanzamos en enero de 2027 la primera cohorte en castellano del [curso AGI Strategy](${L.curso}) de [BlueDot Impact](${L.bluedot}) y coordinamos [REDiaS](${L.red}), la red de grupos de seguridad de la IA del mundo hispanohablante.`,
+      `iaS es el primer espacio de seguridad de la IA en español: organizamos [seminarios en línea](${L.seminarios}) el primer y el tercer miércoles de cada mes, lanzamos en enero de 2027 la primera cohorte en castellano del [Curso de Estrategia ante la IAG](${L.curso}), con el currículo de [BlueDot Impact](${L.bluedot}), y coordinamos [REDiaS](${L.red}), la red de grupos de seguridad de la IA del mundo hispanohablante.`,
     ],
     formularioTitulo: 'Un único formulario para todos los puestos',
     formularioTexto: `Rellenar el [formulario](${L.formulario}) lleva entre 10 y 15 minutos. En la pregunta «¿A qué puesto te apuntas?» elige el tuyo; si ninguno encaja contigo, elige «Ninguno en concreto» y cuéntanos qué te gustaría aportar.`,
@@ -132,7 +132,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         titulo: 'Redactor/a de redes sociales',
         dedicacion: 'Entre 2 y 4 horas a la semana',
         responde: `Depende de [Eduardo (Comunicación)](${L.eduardo})`,
-        descripcion: `Convertir lo que hace iaS ([seminarios](${L.seminarios}), el [curso AGI Strategy](${L.curso}), artículos y traducciones) en publicaciones que acerquen la seguridad de la IA al público hispanohablante en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), X y [YouTube](${L.youtube}).`,
+        descripcion: `Convertir lo que hace iaS ([seminarios](${L.seminarios}), el [Curso de Estrategia ante la IAG](${L.curso}), artículos y traducciones) en publicaciones que acerquen la seguridad de la IA al público hispanohablante en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), X y [YouTube](${L.youtube}).`,
         tareas: [
           `Proponer cada semana un tema a partir de los [seminarios](${L.seminarios}), del [boletín Semana iaS en Substack](${L.substack}) y de la actualidad de la seguridad de la IA.`,
           `Redactar y publicar una publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}) y X, adaptando el texto a cada red.`,
@@ -165,7 +165,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         titulo: 'Diseñadora gráfica',
         dedicacion: 'Entre 2 y 4 horas a la semana',
         responde: `Depende de [Eduardo (Comunicación)](${L.eduardo})`,
-        descripcion: `Dar a iaS una identidad visual reconocible y aplicarla en todo lo que se publica, desde las redes y las miniaturas de [YouTube](${L.youtube}) hasta la web [aisafety.es](${L.web}) y los materiales del [curso AGI Strategy](${L.curso}).`,
+        descripcion: `Dar a iaS una identidad visual reconocible y aplicarla en todo lo que se publica, desde las redes y las miniaturas de [YouTube](${L.youtube}) hasta la web [aisafety.es](${L.web}) y los materiales del [Curso de Estrategia ante la IAG](${L.curso}).`,
         tareas: [
           'Definir y documentar la identidad visual de iaS: logotipo, colores, tipografías y plantillas.',
           `Diseñar las piezas de la publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}) y X a partir de los [textos de redes](${L.redes}).`,
@@ -202,7 +202,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
         tareas: [
           `Dar la bienvenida a cada persona nueva en [Discord](${L.discord}), WhatsApp y Signal en menos de 24 horas y pedirle que se presente.`,
           'Moderar los canales: aplicar las normas de convivencia, eliminar los mensajes no deseados y mantener ordenados los temas.',
-          `Anunciar en todos los canales los [seminarios](${L.seminarios}), el [curso AGI Strategy](${L.curso}) y el [boletín Semana iaS](${L.substack}).`,
+          `Anunciar en todos los canales los [seminarios](${L.seminarios}), el [Curso de Estrategia ante la IAG](${L.curso}) y el [boletín Semana iaS](${L.substack}).`,
           `Publicar en [Discord](${L.discord}) un recurso a la semana: un curso, un artículo, una traducción o una convocatoria.`,
           `Mantener al día el [calendario de REDiaS](${L.calendarioRedias}) con los eventos de iaS y de los grupos de [México](${L.mexico}), [Colombia](${L.colombia}) y [Buenos Aires](${L.baish}), y pedir los suyos a quien no los comparta.`,
           'Coordinarte con los responsables de cada grupo y derivar a cada persona al grupo de su país.',
