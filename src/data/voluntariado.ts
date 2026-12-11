@@ -7,8 +7,6 @@
 export const formularioVoluntariado = 'https://airtable.com/appjg7pwM6YVmobZ6/pagwSR5eXQrXJoz4e/form';
 export const correoVoluntariado = 'operaciones@aisafety.es';
 
-// El campo «¿A qué puesto te apuntas?» se llama «Puesto» en la tabla Volunteer application; el valor tiene que coincidir
-// letra por letra con la opción del formulario.
 // Página de cada puesto
 export const rutaPuesto = (id: string, lang: 'es' | 'en') =>
   lang === 'es' ? `/vacantes/${id}` : `/en/open-positions/${id}`;
@@ -23,8 +21,10 @@ export const anclasAntiguas: Record<string, string> = {
   comunidades: 'comunidades',
 };
 
+// El campo «¿A qué puesto te apuntas?» del formulario es «Puesto al que se apunta» (fldgN9eoDHnuQ9xjM) en Volunteer application;
+// el valor tiene que coincidir letra por letra con la opción del formulario.
 export const formularioConPuesto = (opcion: string) =>
-  `${formularioVoluntariado}?prefill_Puesto=${encodeURIComponent(opcion)}`;
+  `${formularioVoluntariado}?${encodeURIComponent('prefill_Puesto al que se apunta')}=${encodeURIComponent(opcion)}`;
 
 const L = {
   instagram: 'https://www.instagram.com/seguridad_de_la_ia',
@@ -96,7 +96,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
   es: {
     metaTitle: 'Vacantes | Seguridad de la IA España',
     metaDescription:
-      'Vacantes de voluntariado en iaS: redacción de redes sociales, diseño gráfico y REDiaS. Un único formulario y respuesta en un máximo de 7 días hábiles.',
+      'Vacantes de voluntariado en iaS: edición de vídeo corto, diseño gráfico y REDiaS. Un único formulario y respuesta en un máximo de 7 días hábiles.',
     imageAlt: 'Personas de iaS en un encuentro en Madrid',
     titulo: 'iaS busca voluntariado',
     bajada:
@@ -143,48 +143,47 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
     puestos: [
       {
         id: 'redes-sociales',
-        opcionFormulario: 'Redactor/a de redes sociales',
-        titulo: 'Redactor/a de redes sociales',
-        dedicacion: 'Entre 2 y 4 horas a la semana',
+        opcionFormulario: 'Editor/a de vídeo corto',
+        titulo: 'Editor/a de vídeo corto',
+        dedicacion: 'De 2 a 4 horas a la semana, en remoto',
         responde: `Depende de [Eduardo (Comunicación)](${L.eduardo})`,
-        descripcion: `Convertir lo que hace iaS ([seminarios](${L.seminarios}), el [Curso de Estrategia ante la IAG](${L.curso}), artículos y traducciones) en publicaciones que acerquen la seguridad de la IA al público hispanohablante en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) y [Substack](${L.substack}).`,
+        descripcion: `Editar y publicar vídeos cortos que documenten lo que hace iaS y cuenten en español los riesgos más graves de la IA, en [Instagram Reels](${L.instagram}), [YouTube Shorts](${L.youtube}), [LinkedIn](${L.linkedin}) y [Substack](${L.substack}).`,
         tareas: [
-          `Proponer cada semana un tema a partir de los [seminarios](${L.seminarios}), del [boletín Semana iaS en Substack](${L.substack}) y de la actualidad de la seguridad de la IA.`,
-          `Redactar y publicar una publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) y [Substack](${L.substack}), adaptando el texto a cada red.`,
-          `Escribir el guion de un vídeo corto cada dos semanas y pasárselo a [Eduardo](${L.eduardo}) para la edición.`,
-          'Crear y mantener un banco de textos reutilizables: anuncios de seminarios, convocatorias, presentaciones de ponentes y llamadas a apuntarse al boletín.',
-          'Responder a los comentarios y mensajes de las cuentas en un máximo de 48 horas.',
-          `Coordinarte con la persona de [diseño gráfico](${L.diseno}) para que cada texto tenga su pieza visual.`,
-          `Medir cada mes el alcance y los seguidores nuevos de cada red y proponer cambios a [Eduardo](${L.eduardo}).`,
+          `Recortar los [seminarios](${L.seminarios}) grabados del [canal de YouTube de iaS](${L.youtube}) en varios clips cortos con las ideas más potentes.`,
+          `Editar el material de los eventos que te envíe el equipo en vídeos cortos verticales ([Instagram Reels](${L.instagram}), [YouTube Shorts](${L.youtube})) con buen gancho, ritmo, subtítulos en español y sonido adaptados al estilo de cada red.`,
+          `Adaptar y reutilizar cada vídeo para [Instagram](${L.instagram}), [YouTube](${L.youtube}), [LinkedIn](${L.linkedin}) y [Substack](${L.substack}).`,
+          `Mantener en Google Drive una biblioteca ordenada y etiquetada con el material en bruto y los vídeos finales para el equipo de [Comunicación](${L.eduardo}).`,
+          `Incorporar las indicaciones de [Comunicación](${L.eduardo}) sobre estilo visual, narrativa y selección.`,
+          `Asistir a las reuniones del equipo de [Comunicación](${L.eduardo}).`,
         ],
         perfil: [
-          { etiqueta: 'Campo', texto: 'abierto. Ayuda venir de comunicación, periodismo, marketing o divulgación científica.' },
-          { etiqueta: 'Nivel', texto: 'no importa; pesan más los textos que has publicado que los títulos.' },
+          { etiqueta: 'Campo', texto: 'abierto. Ayuda venir de edición de vídeo, producción audiovisual, medios o artes visuales.' },
+          { etiqueta: 'Nivel', texto: 'no importa; pesan más el portafolio y la técnica que los títulos.' },
           {
             etiqueta: 'Experiencia',
             texto:
-              'haber llevado las redes de un proyecto, una organización o una cuenta propia con publicaciones regulares. Excelente redacción en español. Se valora haber escrito sobre tecnología o IA. Un enlace a publicaciones tuyas cuenta mucho.',
+              'experiencia previa editando vídeo, idealmente formato corto. Manejo de Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro, CapCut o equivalentes. Español nativo o casi nativo: todo el contenido es en español. Se valora mucho un portafolio o reel.',
           },
           {
             etiqueta: 'Habilidades',
             texto:
-              'explicar temas complejos sin simplificarlos de más, constancia para publicar cada semana sin que nadie lo recuerde e interés real por los riesgos de la IA avanzada.',
+              'buen ojo para el ritmo y el montaje; intuición para lo que engancha en redes; saber elegir los mejores momentos de grabaciones largas; y cumplir los plazos de posproducción.',
           },
         ],
-        conQuien: `[Eduardo (Comunicación)](${L.eduardo}), Mauricio (edición de vídeo), [Franca (boletín Semana iaS)](${L.franca}) y la persona de [diseño gráfico](${L.diseno}).`,
-        comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige «Redactor/a de redes sociales».`,
+        conQuien: `[Comunicación (Eduardo)](${L.eduardo}), edición de vídeos largos de [YouTube](${L.youtube}) (Mauricio), [diseño gráfico](${L.diseno}) y equipo de [seminarios](${L.seminarios}).`,
+        comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige «Editor/a de vídeo corto».`,
       },
       {
         id: 'diseno-grafico',
         // La opción del formulario sigue siendo «Diseñadora gráfica» hasta que se renombre en Airtable
         opcionFormulario: 'Diseñadora gráfica',
         titulo: 'Diseñador/a gráfico/a',
-        dedicacion: 'Entre 2 y 4 horas a la semana',
+        dedicacion: 'De 2 a 4 horas a la semana, en remoto',
         responde: `Depende de [Eduardo (Comunicación)](${L.eduardo})`,
         descripcion: `Dar a iaS una identidad visual reconocible y aplicarla en todo lo que se publica, desde las redes y las miniaturas de [YouTube](${L.youtube}) hasta la web [aisafety.es](${L.web}) y los materiales del [Curso de Estrategia ante la IAG](${L.curso}).`,
         tareas: [
           'Definir y documentar la identidad visual de iaS: logotipo, colores, tipografías y plantillas.',
-          `Diseñar las piezas de la publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) y [Substack](${L.substack}) a partir de los [textos de redes](${L.redes}).`,
+          `Diseñar las piezas de la publicación semanal en [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) y [Substack](${L.substack}).`,
           `Diseñar las miniaturas de los vídeos de los [seminarios](${L.seminarios}) en [YouTube](${L.youtube}).`,
           `Diseñar las páginas de [aisafety.es](${L.web}) en Figma u otra herramienta, para que las construya el equipo de web.`,
           'Crear y mantener en Notion y en Google Drive un banco de recursos gráficos para todo el equipo: logotipos, plantillas y fondos para presentaciones.',
@@ -205,14 +204,14 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
               'criterio visual, saber hacer plantillas que otras personas del equipo puedan usar, cumplir plazos y explicar decisiones de diseño a quien no es diseñador.',
           },
         ],
-        conQuien: `[Eduardo (Comunicación)](${L.eduardo}), la [persona de redes sociales](${L.redes}), Mauricio (vídeo) y el equipo de web.`,
+        conQuien: `[Eduardo (Comunicación)](${L.eduardo}), la persona de [edición de vídeo corto](${L.redes}), Mauricio (vídeo largo) y el equipo de web.`,
         comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige la opción de diseño gráfico. Pon el enlace a tu portafolio en «LinkedIn o CV».`,
       },
       {
         id: 'comunidades',
         opcionFormulario: 'Responsable de comunidades (REDiaS)',
         titulo: 'Responsable de comunidades (REDiaS)',
-        dedicacion: 'Entre 2 y 4 horas a la semana',
+        dedicacion: 'De 2 a 4 horas a la semana, en remoto',
         responde: `Depende de [Arantxa (Operaciones)](${L.arantxa})`,
         descripcion: `Mantener vivos y ordenados los grupos de iaS en [Discord](${L.discord}), WhatsApp y Signal, y coordinar [REDiaS](${L.red}), la red de grupos de seguridad de la IA en español.`,
         tareas: [
@@ -245,7 +244,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
   en: {
     metaTitle: 'Open positions | AI safety Spain',
     metaDescription:
-      'Open volunteer roles at iaS: social media copywriting, graphic design and REDiaS. One form for every role and a reply within 7 working days.',
+      'Open volunteer roles at iaS: short-form video editing, graphic design and REDiaS. One form for every role and a reply within 7 working days.',
     imageAlt: 'iaS members at a gathering in Madrid',
     titulo: 'iaS is looking for volunteers',
     bajada: 'There are {n} open roles right now. We review applications as they arrive, so you can apply whenever you like.',
@@ -291,47 +290,46 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
     puestos: [
       {
         id: 'redes-sociales',
-        opcionFormulario: 'Redactor/a de redes sociales',
-        titulo: 'Social media copywriter',
-        dedicacion: '2 to 4 hours a week',
+        opcionFormulario: 'Editor/a de vídeo corto',
+        titulo: 'Short-form video editor',
+        dedicacion: '2 to 4 hours a week, remote',
         responde: `Reports to [Eduardo (Communications)](${L.eduardo})`,
-        descripcion: `Turn what iaS does ([seminars](${L.seminarios}), the [AGI Strategy course](${L.curso}), articles and translations) into posts that bring AI safety closer to Spanish-speaking audiences on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) and [Substack](${L.substack}).`,
+        descripcion: `Edit and publish short videos that document what iaS does and explain the most serious risks of AI in Spanish, on [Instagram Reels](${L.instagram}), [YouTube Shorts](${L.youtube}), [LinkedIn](${L.linkedin}) and [Substack](${L.substack}).`,
         tareas: [
-          `Suggest a topic every week based on the [seminars](${L.seminarios}), the [Semana iaS newsletter on Substack](${L.substack}) and current AI safety news.`,
-          `Write and publish a weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) and [Substack](${L.substack}), adapting the text to each network.`,
-          `Write the script for a short video every two weeks and hand it to [Eduardo](${L.eduardo}) for editing.`,
-          'Build and keep up a bank of reusable texts: seminar announcements, calls for applications, speaker introductions and newsletter sign-up prompts.',
-          "Reply to comments and messages on the accounts within 48 hours.",
-          `Coordinate with the [graphic designer](${L.diseno}) so that every text has its visual.`,
-          `Measure each network's reach and new followers every month and suggest changes to [Eduardo](${L.eduardo}).`,
+          `Cut the recorded [seminars](${L.seminarios}) on the [iaS YouTube channel](${L.youtube}) into several short clips with the strongest ideas.`,
+          `Edit event footage sent by the team into short vertical videos ([Instagram Reels](${L.instagram}), [YouTube Shorts](${L.youtube})) with a strong hook, pace, Spanish subtitles and sound adapted to each network's style.`,
+          `Adapt and repurpose each video for [Instagram](${L.instagram}), [YouTube](${L.youtube}), [LinkedIn](${L.linkedin}) and [Substack](${L.substack}).`,
+          `Keep an organised, tagged library in Google Drive with the raw footage and final videos for the [Communications](${L.eduardo}) team.`,
+          `Take on board [Communications](${L.eduardo})' guidance on visual style, storytelling and selection.`,
+          `Attend the [Communications](${L.eduardo}) team meetings.`,
         ],
         perfil: [
-          { etiqueta: 'Field', texto: 'open. A background in communications, journalism, marketing or science communication helps.' },
-          { etiqueta: 'Level', texto: "doesn't matter; the texts you have published count for more than degrees." },
+          { etiqueta: 'Field', texto: 'open. A background in video editing, audiovisual production, media or visual arts helps.' },
+          { etiqueta: 'Level', texto: "doesn't matter; your portfolio and technique count for more than degrees." },
           {
             etiqueta: 'Experience',
             texto:
-              'having run the social media of a project, an organisation or your own account with regular posts. Excellent writing in Spanish. Writing about technology or AI is a plus. A link to your posts counts for a lot.',
+              'previous video editing experience, ideally short-form. Working knowledge of Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro, CapCut or similar. Native or near-native Spanish: all content is in Spanish. A portfolio or reel counts for a lot.',
           },
           {
             etiqueta: 'Skills',
             texto:
-              'explaining complex topics without oversimplifying them, the consistency to post every week without being reminded, and a genuine interest in the risks of advanced AI.',
+              'a good eye for pace and editing; a feel for what hooks people on social media; picking the best moments from long recordings; and meeting post-production deadlines.',
           },
         ],
-        conQuien: `[Eduardo (Communications)](${L.eduardo}), Mauricio (video editing), [Franca (Semana iaS newsletter)](${L.franca}) and the [graphic designer](${L.diseno}).`,
-        comoApuntarte: `on the [form](${L.formulario}), under «¿A qué puesto te apuntas?», choose «Redactor/a de redes sociales».`,
+        conQuien: `[Communications (Eduardo)](${L.eduardo}), long-form [YouTube](${L.youtube}) video editing (Mauricio), [graphic design](${L.diseno}) and the [seminars](${L.seminarios}) team.`,
+        comoApuntarte: `on the [form](${L.formulario}), under «¿A qué puesto te apuntas?», choose «Editor/a de vídeo corto».`,
       },
       {
         id: 'diseno-grafico',
         opcionFormulario: 'Diseñadora gráfica',
         titulo: 'Graphic designer',
-        dedicacion: '2 to 4 hours a week',
+        dedicacion: '2 to 4 hours a week, remote',
         responde: `Reports to [Eduardo (Communications)](${L.eduardo})`,
         descripcion: `Give iaS a recognisable visual identity and apply it to everything it publishes, from social media and [YouTube](${L.youtube}) thumbnails to the [aisafety.es](${L.web}) website and the [AGI Strategy course](${L.curso}) materials.`,
         tareas: [
           "Define and document iaS's visual identity: logo, colours, typefaces and templates.",
-          `Design the visuals for the weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) and [Substack](${L.substack}) from the [social media copy](${L.redes}).`,
+          `Design the visuals for the weekly post on [Instagram](${L.instagram}), [LinkedIn](${L.linkedin}), [YouTube](${L.youtube}) and [Substack](${L.substack}).`,
           `Design the thumbnails for the [seminar](${L.seminarios}) videos on [YouTube](${L.youtube}).`,
           `Design the pages of [aisafety.es](${L.web}) in Figma or another tool, for the web team to build.`,
           'Build and keep up a bank of graphic resources in Notion and Google Drive for the whole team: logos, templates and presentation backgrounds.',
@@ -352,14 +350,14 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
               'a good eye, making templates that other team members can use, meeting deadlines and explaining design decisions to non-designers.',
           },
         ],
-        conQuien: `[Eduardo (Communications)](${L.eduardo}), the [social media copywriter](${L.redes}), Mauricio (video) and the web team.`,
+        conQuien: `[Eduardo (Communications)](${L.eduardo}), the [short-form video editor](${L.redes}), Mauricio (long-form video) and the web team.`,
         comoApuntarte: `on the [form](${L.formulario}), under «¿A qué puesto te apuntas?», choose the graphic design option. Put the link to your portfolio under «LinkedIn o CV».`,
       },
       {
         id: 'comunidades',
         opcionFormulario: 'Responsable de comunidades (REDiaS)',
         titulo: 'Community lead (REDiaS)',
-        dedicacion: '2 to 4 hours a week',
+        dedicacion: '2 to 4 hours a week, remote',
         responde: `Reports to [Arantxa (Operations)](${L.arantxa})`,
         descripcion: `Keep iaS's groups on [Discord](${L.discord}), WhatsApp and Signal lively and well organised, and coordinate [REDiaS](${L.red}), the network of AI safety groups in Spanish.`,
         tareas: [
