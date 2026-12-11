@@ -19,6 +19,7 @@ import ImpactFigures from '@components/ImpactFigures';
 import JoinModal from '@components/JoinModal';
 import FranjaPonentes from '@components/FranjaPonentes';
 import MapaHispanohablante from '@components/MapaHispanohablante';
+import { voluntariadoContent, rutaPuesto } from '@data/voluntariado';
 import ProximosEventos, { eventos, vigentes, nombreDe, conUtm } from '@components/ProximosEventos';
 
 // --- Import assets (logo del patrocinador; los de la red están en src/data/red.ts) ---
@@ -59,6 +60,9 @@ export default function Home({ lang, generado = 0 }: HomeProps) {
     const [showModal, setShowModal] = useState(false);
     const [modalType, setModalType] = useState<'event' | 'subscribe'>('event');
     const t = translations[lang];
+    // Vacantes para «Te necesitamos»: si todos los puestos piden la misma dedicación, se dice una vez bajo el título
+    const vacantes = voluntariadoContent[lang];
+    const dedicacionComun = vacantes.puestos.every((p) => p.dedicacion === vacantes.puestos[0]?.dedicacion) ? vacantes.puestos[0]?.dedicacion : null;
 
     // Función auxiliar segura para la imagen local
     const getImageSrc = (img: any) => {
@@ -277,6 +281,35 @@ export default function Home({ lang, generado = 0 }: HomeProps) {
                     </>
                 )}
             </Section>
+
+            {/* TE NECESITAMOS: las vacantes, lejos del hero para no competir con el botón de eventos (Luma primero).
+                Sale de src/data/voluntariado.ts, así que se actualiza sola y desaparece si no hay puestos */}
+            {vacantes.puestos.length > 0 && (
+                <Section id="te-necesitamos" className="!pb-0">
+                    <EncabezadoSeccion
+                        titulo={lang === 'es' ? 'Te necesitamos' : 'We need you'}
+                        enlace={{ href: lang === 'es' ? '/vacantes' : '/en/open-positions', texto: vacantes.todasLasVacantes }}
+                    >
+                        {dedicacionComun && <p>{dedicacionComun}.</p>}
+                    </EncabezadoSeccion>
+                    <ul className="grid grid-cols-1 md:grid-cols-3 gap-4 list-none !p-0 !m-0">
+                        {vacantes.puestos.map((p) => (
+                            <li key={p.id} className="!m-0 flex">
+                                <a href={rutaPuesto(p.id, lang)} className={`group flex flex-col justify-between gap-6 w-full h-full p-5 md:p-6 text-left no-underline text-secundarios-dark dark:text-secundarios-light hover:border-principal hover:shadow-anthro-card transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-principal ${tarjeta}`}>
+                                    <span className="flex flex-col gap-2">
+                                        <span className="font-sans text-lg md:text-xl font-bold leading-snug text-balance">{p.titulo}</span>
+                                        {!dedicacionComun && <span className="text-base opacity-80">{p.dedicacion}</span>}
+                                    </span>
+                                    <span className="font-sans font-bold text-principal-texto">
+                                        <span className="underline underline-offset-4 group-hover:no-underline">{vacantes.verPuesto}</span>
+                                        <ArrowRight size={18} aria-hidden="true" className="inline ml-1 align-[-3px]" />
+                                    </span>
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
+                </Section>
+            )}
 
             {/* 2. COLABORADORES */}
             <Section id="conectar" className="!pb-0">
