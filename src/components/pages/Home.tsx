@@ -202,28 +202,37 @@ export default function Home({ lang, generado = 0 }: HomeProps) {
                 Sale de src/data/voluntariado.ts, así que se actualiza sola y desaparece si no hay puestos */}
             {vacantes.puestos.length > 0 && (
                 <Section id="te-necesitamos" className="!pt-10 md:!pt-16 !pb-0">
-                    <EncabezadoSeccion
-                        titulo={lang === 'es' ? 'Te necesitamos' : 'We need you'}
-                        enlace={{ href: lang === 'es' ? '/vacantes' : '/en/open-positions', texto: vacantes.todasLasVacantes }}
-                    >
-                        {dedicacionComun && <p>{dedicacionComun}.</p>}
-                    </EncabezadoSeccion>
-                    <ul className="grid grid-cols-1 md:grid-cols-3 gap-4 list-none !p-0 !m-0">
-                        {vacantes.puestos.map((p) => (
-                            <li key={p.id} className="!m-0 flex">
-                                <a href={rutaPuesto(p.id, lang)} className={`group flex flex-col justify-between gap-6 w-full h-full p-5 md:p-6 text-left no-underline text-secundarios-dark dark:text-secundarios-light hover:border-principal hover:shadow-anthro-card transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-principal ${tarjeta}`}>
-                                    <span className="flex flex-col gap-2">
-                                        <span className="font-sans text-lg md:text-xl font-bold leading-snug text-balance">{p.titulo}</span>
-                                        {!dedicacionComun && <span className="text-base opacity-80">{p.dedicacion}</span>}
-                                    </span>
-                                    <span className="font-sans font-bold text-principal-texto">
-                                        <span className="underline underline-offset-4 group-hover:no-underline">{vacantes.verPuesto}</span>
-                                        <ArrowRight size={18} aria-hidden="true" className="inline ml-1 align-[-3px]" />
-                                    </span>
-                                </a>
-                            </li>
-                        ))}
-                    </ul>
+                    {/* Bloque en el naranja de iaS para que destaque. Contraste: el blanco sobre #ff4500 (3,4:1) solo se usa en texto
+                        grande o en negrita de 19 px o más; el enlace general va como botón blanco y las tarjetas, en blanco (oscuro: gris) */}
+                    <div className="rounded-anthro bg-principal text-white p-6 sm:p-8 lg:p-12 shadow-md">
+                        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-5 md:gap-8 mb-6 md:mb-8">
+                            <div>
+                                <h2 className={`${tituloSeccion} !text-white !text-[clamp(2rem,1.3rem+2.4vw,3.25rem)]`}>
+                                    {lang === 'es' ? 'Te necesitamos' : 'We need you'}
+                                </h2>
+                                {dedicacionComun && <p className="!mt-3 !mb-0 !font-sans font-bold !text-[1.1875rem] md:!text-xl text-white">{dedicacionComun}.</p>}
+                            </div>
+                            <a href={lang === 'es' ? '/vacantes' : '/en/open-positions'} className="self-start md:self-auto shrink-0 inline-flex items-center justify-center gap-1.5 px-6 py-3 rounded-2xl bg-white text-[#ad2f00] font-bold text-[1.1875rem] no-underline shadow-sm hover:bg-secundarios-light transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-principal">
+                                {vacantes.todasLasVacantes} <ArrowRight size={20} aria-hidden="true" />
+                            </a>
+                        </div>
+                        <ul className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4 list-none !p-0 !m-0">
+                            {vacantes.puestos.map((p) => (
+                                <li key={p.id} className="!m-0 flex">
+                                    <a href={rutaPuesto(p.id, lang)} className="group flex flex-col justify-between gap-4 md:gap-6 w-full h-full p-5 md:p-6 text-left no-underline rounded-anthro bg-white dark:bg-secundarios-dark text-secundarios-dark dark:text-secundarios-light hover:-translate-y-0.5 hover:shadow-lg transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-principal">
+                                        <span className="flex flex-col gap-2">
+                                            <span className="font-sans text-lg md:text-xl font-bold leading-snug text-balance">{p.titulo}</span>
+                                            {!dedicacionComun && <span className="text-base opacity-80">{p.dedicacion}</span>}
+                                        </span>
+                                        <span className="font-sans font-bold text-principal-texto">
+                                            <span className="underline underline-offset-4 group-hover:no-underline">{vacantes.verPuesto}</span>
+                                            <ArrowRight size={18} aria-hidden="true" className="inline ml-1 align-[-3px]" />
+                                        </span>
+                                    </a>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
                 </Section>
             )}
 
