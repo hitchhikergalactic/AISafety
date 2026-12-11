@@ -197,6 +197,36 @@ export default function Home({ lang, generado = 0 }: HomeProps) {
             </div>
             </div>
 
+            {/* TE NECESITAMOS: las vacantes, justo después de la franja de ponentes (pedido el 11-12-2026: más abajo no se veía).
+                El hero sigue llevando a Luma con un clic.
+                Sale de src/data/voluntariado.ts, así que se actualiza sola y desaparece si no hay puestos */}
+            {vacantes.puestos.length > 0 && (
+                <Section id="te-necesitamos" className="!pt-10 md:!pt-16 !pb-0">
+                    <EncabezadoSeccion
+                        titulo={lang === 'es' ? 'Te necesitamos' : 'We need you'}
+                        enlace={{ href: lang === 'es' ? '/vacantes' : '/en/open-positions', texto: vacantes.todasLasVacantes }}
+                    >
+                        {dedicacionComun && <p>{dedicacionComun}.</p>}
+                    </EncabezadoSeccion>
+                    <ul className="grid grid-cols-1 md:grid-cols-3 gap-4 list-none !p-0 !m-0">
+                        {vacantes.puestos.map((p) => (
+                            <li key={p.id} className="!m-0 flex">
+                                <a href={rutaPuesto(p.id, lang)} className={`group flex flex-col justify-between gap-6 w-full h-full p-5 md:p-6 text-left no-underline text-secundarios-dark dark:text-secundarios-light hover:border-principal hover:shadow-anthro-card transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-principal ${tarjeta}`}>
+                                    <span className="flex flex-col gap-2">
+                                        <span className="font-sans text-lg md:text-xl font-bold leading-snug text-balance">{p.titulo}</span>
+                                        {!dedicacionComun && <span className="text-base opacity-80">{p.dedicacion}</span>}
+                                    </span>
+                                    <span className="font-sans font-bold text-principal-texto">
+                                        <span className="underline underline-offset-4 group-hover:no-underline">{vacantes.verPuesto}</span>
+                                        <ArrowRight size={18} aria-hidden="true" className="inline ml-1 align-[-3px]" />
+                                    </span>
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
+                </Section>
+            )}
+
             {/* PRÓXIMOS EVENTOS: justo tras la primera pantalla, para llegar a la inscripción con un clic */}
             <Section id="proximos-eventos" className="!pt-10 md:!pt-16 !pb-0">
                 <EncabezadoSeccion
@@ -281,35 +311,6 @@ export default function Home({ lang, generado = 0 }: HomeProps) {
                     </>
                 )}
             </Section>
-
-            {/* TE NECESITAMOS: las vacantes, lejos del hero para no competir con el botón de eventos (Luma primero).
-                Sale de src/data/voluntariado.ts, así que se actualiza sola y desaparece si no hay puestos */}
-            {vacantes.puestos.length > 0 && (
-                <Section id="te-necesitamos" className="!pb-0">
-                    <EncabezadoSeccion
-                        titulo={lang === 'es' ? 'Te necesitamos' : 'We need you'}
-                        enlace={{ href: lang === 'es' ? '/vacantes' : '/en/open-positions', texto: vacantes.todasLasVacantes }}
-                    >
-                        {dedicacionComun && <p>{dedicacionComun}.</p>}
-                    </EncabezadoSeccion>
-                    <ul className="grid grid-cols-1 md:grid-cols-3 gap-4 list-none !p-0 !m-0">
-                        {vacantes.puestos.map((p) => (
-                            <li key={p.id} className="!m-0 flex">
-                                <a href={rutaPuesto(p.id, lang)} className={`group flex flex-col justify-between gap-6 w-full h-full p-5 md:p-6 text-left no-underline text-secundarios-dark dark:text-secundarios-light hover:border-principal hover:shadow-anthro-card transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-principal ${tarjeta}`}>
-                                    <span className="flex flex-col gap-2">
-                                        <span className="font-sans text-lg md:text-xl font-bold leading-snug text-balance">{p.titulo}</span>
-                                        {!dedicacionComun && <span className="text-base opacity-80">{p.dedicacion}</span>}
-                                    </span>
-                                    <span className="font-sans font-bold text-principal-texto">
-                                        <span className="underline underline-offset-4 group-hover:no-underline">{vacantes.verPuesto}</span>
-                                        <ArrowRight size={18} aria-hidden="true" className="inline ml-1 align-[-3px]" />
-                                    </span>
-                                </a>
-                            </li>
-                        ))}
-                    </ul>
-                </Section>
-            )}
 
             {/* 2. COLABORADORES */}
             <Section id="conectar" className="!pb-0">
