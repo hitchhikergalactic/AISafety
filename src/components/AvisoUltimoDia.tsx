@@ -46,13 +46,31 @@ const AvisoUltimoDia: React.FC<{ lang: 'es' | 'en' }> = ({ lang }) => {
     setVisible(avisoUltimoDiaActivo() && !cerrado);
   }, []);
 
-  // Hueco abajo del mismo alto que la barra, para que no tape el pie de página al llegar al final
+  // Hueco abajo del mismo alto que la barra, para que no tape el pie de página al llegar al final;
   useEffect(() => {
-    if (!visible || !barra.current) { document.body.style.paddingBottom = ''; return; }
-    const ajustar = () => { document.body.style.paddingBottom = `${barra.current?.offsetHeight ?? 0}px`; };
+    // scroll-padding-bottom: al avanzar con el tabulador, el navegador deja el elemento con foco por encima de la barra, no debajo (WCAG 2.4.11)
+    const limpiar = () => { document.body.style.paddingBottom = ''; document.documentElement.style.scrollPaddingBottom = ''; document.documentElement.style.removeProperty('--alto-aviso'); };
+    if (!visible || !barra.current) { limpiar(); return; }
+    const ajustar = () => {
+      const alto = `${barra.current?.offsetHeight ?? 0}px`;
+      document.body.style.paddingBottom = alto;
+      document.documentElement.style.scrollPaddingBottom = alto;
+      // Para lo que va fijo en pantalla (p. ej. el índice lateral de los documentos), que descuenta esta altura
+      document.documentElement.style.setProperty('--alto-aviso', alto);
+    };
+    // Respaldo para los casos en que el navegador no aplica scroll-padding (contenedores con su propio desplazamiento):
+    // si el elemento con foco queda bajo la barra, se sube la página lo justo
+    const alEnfocar = (ev: FocusEvent) => {
+      const el = ev.target as HTMLElement | null;
+      const tope = barra.current?.getBoundingClientRect().top;
+      if (!el || tope === undefined || barra.current?.contains(el)) return;
+      const r = el.getBoundingClientRect();
+      if (r.bottom > tope) window.scrollBy({ top: r.bottom - tope + 16, behavior: 'auto' });
+    };
     ajustar();
     window.addEventListener('resize', ajustar);
-    return () => { window.removeEventListener('resize', ajustar); document.body.style.paddingBottom = ''; };
+    document.addEventListener('focusin', alEnfocar);
+    return () => { window.removeEventListener('resize', ajustar); document.removeEventListener('focusin', alEnfocar); limpiar(); };
   }, [visible]);
 
   if (!visible) return null;
