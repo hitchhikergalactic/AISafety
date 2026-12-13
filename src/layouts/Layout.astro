@@ -8,6 +8,9 @@ interface Props {
   lang?: 'es' | 'en';
   ogTitle?: string;
   ogDescription?: string;
+  // Imagen de la vista previa en LinkedIn, X, WhatsApp… (1200 × 630, ruta dentro de /public). Sin ella, la general de iaS
+  ogImage?: string;
+  ogImageAlt?: string;
   // URLs absolutas. Solo hacen falta cuando la ruta cambia de nombre entre idiomas; si no, se deducen de la ruta actual.
   canonicalUrl?: string;
   alternates?: { es: string; en: string };
@@ -21,6 +24,8 @@ const {
   lang = "es",
   ogTitle,
   ogDescription,
+  ogImage = '/og/ias.jpg',
+  ogImageAlt = 'Personas en un evento de iaS en Madrid',
   canonicalUrl,
   alternates,
   soloEspanol = false
@@ -46,8 +51,19 @@ const hreflangEN = alternates ? new URL(alternates.en) : new URL(enPath, 'https:
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    {ogTitle && <meta property="og:title" content={ogTitle} />}
-    {ogDescription && <meta property="og:description" content={ogDescription} />}
+    <!-- Vista previa al compartir enlaces (LinkedIn, X, WhatsApp, Slack…): sin og:image, LinkedIn pinta un recuadro gris -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="iaS" />
+    <meta property="og:locale" content={lang === 'es' ? 'es_ES' : 'en_GB'} />
+    <meta property="og:url" content={canonicalURL.toString()} />
+    <meta property="og:title" content={ogTitle ?? title} />
+    <meta property="og:description" content={ogDescription ?? description} />
+    <meta property="og:image" content={new URL(ogImage, 'https://www.aisafety.es').toString()} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={new URL(ogImage, 'https://www.aisafety.es').toString()} />
     <meta name="google-site-verification" content="WkCE-fRxNDs_TgUk2CEVcDVK2AK4mfcDTa1A010svqA" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href={canonicalURL.toString()} />
