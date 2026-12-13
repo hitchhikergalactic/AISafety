@@ -220,7 +220,7 @@ const ProximosEventos: React.FC<{
       {visibles.length === 0 ? (
         <div className="rounded-anthro border border-secundarios-dark/15 dark:border-secundarios-light/15 p-6 md:p-8 text-center">
           <p className="!mb-4">{tx.vacio}</p>
-          <a href={conUtm(calendario, campana)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 py-3 px-6 rounded-xl bg-principal text-white font-sans font-bold no-underline hover:bg-principal/90 transition-all">
+          <a href={conUtm(calendario, campana)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 py-3 px-6 rounded-xl bg-principal text-white font-sans font-bold text-[1.1875rem] no-underline hover:bg-principal/90 transition-all">
             {tx.seguir} <ArrowUpRight size={18} aria-hidden="true" />
           </a>
         </div>
@@ -252,7 +252,7 @@ const ProximosEventos: React.FC<{
                           : <><span className="capitalize">{f.semana}</span> {f.desde}, {f.hora}{f.etiquetaZona && <> <span className="opacity-80">({f.etiquetaZona})</span></>}</>}
                       </span>
                     </span>
-                    <span className="mt-auto self-start inline-flex items-center gap-1 py-2 px-4 rounded-xl bg-principal text-white font-sans font-bold text-sm shadow-md group-hover:-translate-y-0.5 transition-transform">
+                    <span className="mt-auto self-start inline-flex items-center gap-1 py-2 px-4 rounded-xl bg-principal text-white font-sans font-bold text-[1.1875rem] shadow-md group-hover:-translate-y-0.5 transition-transform">
                       {tx.apuntate} <ArrowUpRight size={16} aria-hidden="true" />
                     </span>
                   </span>
@@ -309,7 +309,7 @@ const ProximosEventos: React.FC<{
                       </span>
                     </span>
                   </span>
-                  <span className="hidden sm:inline-flex shrink-0 items-center gap-1 py-2 px-4 rounded-xl bg-principal text-white font-sans font-bold text-sm shadow-md group-hover:-translate-y-0.5 transition-transform">
+                  <span className="hidden sm:inline-flex shrink-0 items-center gap-1 py-2 px-4 rounded-xl bg-principal text-white font-sans font-bold text-[1.1875rem] shadow-md group-hover:-translate-y-0.5 transition-transform">
                     {tx.apuntate} <ArrowUpRight size={16} aria-hidden="true" />
                   </span>
                   <ArrowUpRight size={20} aria-hidden="true" className="sm:hidden shrink-0 text-principal-texto" />

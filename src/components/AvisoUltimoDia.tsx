@@ -16,7 +16,7 @@ const textos = {
   es: {
     destacado: '⏰ ¡Último día!',
     texto: 'Las inscripciones al Curso de Estrategia ante la IAG cierran hoy, 13 de diciembre, a las 23:59 AoE (en hora peninsular, hasta las 12:59 del lunes 14). Gratis, en línea y en español.',
-    mini: 'Curso de Estrategia ante la IAG: cierra hoy a las 23:59 AoE.',
+    mini: 'Inscríbete hoy en el Curso de Estrategia ante la IAG.',
     corto: 'El Curso de Estrategia ante la IAG cierra inscripciones hoy a las 23:59 AoE (12:59 del lunes 14 en hora peninsular).',
     boton: 'Inscríbete',
     cerrar: 'Cerrar aviso',
@@ -24,7 +24,7 @@ const textos = {
   en: {
     destacado: '⏰ Last day!',
     texto: 'Applications for the AGI Strategy Course (in Spanish) close today, December 13, at 23:59 AoE (12:59 on Monday 14 in Madrid). Free and online.',
-    mini: 'AGI Strategy Course: closes today at 23:59 AoE.',
+    mini: 'Apply today to the AGI Strategy Course.',
     corto: 'AGI Strategy Course applications close today at 23:59 AoE (12:59 on Monday 14 in Madrid).',
     boton: 'Apply',
     cerrar: 'Close notice',
@@ -57,6 +57,9 @@ const AvisoUltimoDia: React.FC<{ lang: 'es' | 'en' }> = ({ lang }) => {
 
   if (!visible) return null;
 
+  const destino = enPaginaDelCurso ? FORMULARIO : `${lang === 'es' ? '' : '/en'}/curso-estrategia-agi`;
+  const externo = enPaginaDelCurso ? { target: '_blank', rel: 'noopener noreferrer' } : {};
+
   const cerrar = () => {
     sessionStorage.setItem('aviso_curso_cerrado', '1');
     setVisible(false);
@@ -65,13 +68,14 @@ const AvisoUltimoDia: React.FC<{ lang: 'es' | 'en' }> = ({ lang }) => {
   return (
     <div ref={barra} role="region" aria-label={t.destacado} className="fixed inset-x-0 bottom-0 z-[60] bg-principal text-white shadow-anthro-elevated">
       <div className="mx-auto flex max-w-[1400px] items-center gap-3 px-4 py-3 md:gap-6 md:px-12 lg:px-8 xl:px-12">
-        <div className="flex-1 font-sans text-[15px] font-semibold leading-snug text-white md:text-lg">
-          <strong className="mr-1 font-extrabold">{t.destacado}</strong> <span className="hidden xl:inline">{t.texto}</span><span className="hidden md:inline xl:hidden">{t.corto}</span><span className="md:hidden">{t.mini}</span>
-        </div>
+        {/* En el móvil todo el texto es el enlace (sin botón aparte), para que quepa en dos líneas */}
+        <a href={destino} {...externo} className="flex-1 font-sans text-[1.1875rem] font-bold leading-snug !text-white no-underline md:pointer-events-none">
+          <strong className="mr-1 font-extrabold">{t.destacado}</strong> <span className="hidden xl:inline">{t.texto}</span><span className="hidden md:inline xl:hidden">{t.corto}</span><span className="md:hidden">{t.mini} <ArrowUpRight size={18} className="inline -mt-1" aria-hidden="true" /></span>
+        </a>
         <a
-          href={enPaginaDelCurso ? FORMULARIO : `${lang === 'es' ? '' : '/en'}/curso-estrategia-agi`}
-          {...(enPaginaDelCurso ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-          className="inline-flex shrink-0 items-center gap-1 rounded-full bg-white px-4 py-2 font-sans text-[15px] font-bold text-principal no-underline transition hover:bg-white/90 md:px-5 md:py-2.5 md:text-lg"
+          href={destino}
+          {...externo}
+          className="hidden md:inline-flex shrink-0 items-center gap-1 rounded-full bg-white px-4 py-2 font-sans text-[1.1875rem] font-bold text-principal no-underline transition hover:bg-white/90 md:px-5 md:py-2.5"
         >
           {t.boton} <ArrowUpRight size={18} aria-hidden="true" />
         </a>

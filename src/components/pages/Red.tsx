@@ -15,7 +15,7 @@ import { parseText } from '@utils/parseText';
 
 type Language = 'es' | 'en';
 
-const botonPrincipal = 'inline-flex items-center gap-2 bg-principal text-white font-sans font-bold text-base md:text-lg py-3 px-5 md:px-6 rounded-xl no-underline transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-principal focus-visible:ring-offset-2';
+const botonPrincipal = 'inline-flex items-center gap-2 bg-principal text-white font-sans font-bold text-[1.1875rem] py-3 px-5 md:px-6 rounded-xl no-underline transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-principal focus-visible:ring-offset-2';
 const etiqueta = 'mb-3 font-sans text-xs font-bold uppercase tracking-widest text-label-gray';
 const tituloTarjeta = '!text-xl md:!text-2xl !leading-tight mb-3 text-balance';
 const botonSecundario = 'inline-flex items-center gap-2 py-3 px-5 md:px-6 rounded-xl border-2 border-principal text-principal-texto font-sans font-bold text-base md:text-lg no-underline hover:bg-principal/10 dark:hover:bg-principal/15 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-principal focus-visible:ring-offset-2';

@@ -40,7 +40,7 @@ const tituloSeccion = '!text-3xl md:!text-5xl !leading-tight text-balance text-s
 const BotonEscribir: React.FC<{ texto: string }> = ({ texto }) => (
   <a
     href={crearDelegacionMailto}
-    className="inline-flex items-center justify-center gap-2 rounded-full bg-principal px-6 py-3 font-sans text-lg font-bold text-white no-underline shadow-md transition hover:-translate-y-0.5 hover:bg-principal/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-principal"
+    className="inline-flex items-center justify-center gap-2 rounded-full bg-principal px-6 py-3 font-sans text-[1.1875rem] font-bold text-white no-underline shadow-md transition hover:-translate-y-0.5 hover:bg-principal/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-principal"
   >
     {texto} <ArrowUpRight size={20} aria-hidden="true" />
   </a>
@@ -92,7 +92,7 @@ const CrearDelegacion: React.FC<CrearDelegacionProps> = ({ lang }) => {
         <section className="bg-principal text-white">
           <ul className="max-w-7xl mx-auto px-6 md:px-12 lg:px-8 py-4 flex flex-wrap justify-center gap-x-8 gap-y-2">
             {content.chips.map((chip) => (
-              <li key={chip} className="font-sans font-semibold">{chip}</li>
+              <li key={chip} className="font-sans font-bold text-[1.1875rem] md:text-xl">{chip}</li>
             ))}
           </ul>
         </section>

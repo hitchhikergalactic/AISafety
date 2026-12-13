@@ -112,6 +112,11 @@
       "source": "/en/que_hacemos/",
       "destination": "/en/que-hacemos",
       "permanent": true
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/sitemap-index.xml",
+      "permanent": true
     }
   ]
 }

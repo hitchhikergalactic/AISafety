@@ -104,7 +104,7 @@ const ValenciaAnchorBar: React.FC<ValenciaAnchorBarProps> = ({ items, ariaLabel 
               aria-current={isActive ? 'location' : undefined}
               className={`shrink-0 whitespace-nowrap rounded-full border px-4 md:px-5 py-2 text-sm font-sans font-semibold transition-all duration-300 ${
                 isActive
-                  ? 'border-principal bg-principal text-white'
+                  ? 'border-principal bg-principal/10 text-principal-texto'
                   : 'border-secundarios-dark/20 dark:border-secundarios-light/30 text-secundarios-dark dark:text-secundarios-light hover:border-principal hover:text-principal'
               }`}
             >

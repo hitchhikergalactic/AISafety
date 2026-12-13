@@ -156,12 +156,12 @@ export default function Home({ lang, generado = 0 }: HomeProps) {
                             {...(proximo
                                 ? { href: conUtm(proximo.url, 'portada-hero'), target: '_blank', rel: 'noopener noreferrer' }
                                 : { href: '#proximos-eventos' })}
-                            className="flex-1 flex flex-col items-center justify-center text-center px-4 py-[clamp(0.6rem,0.4rem+0.5vw,0.85rem)] text-[1.1875rem] leading-tight rounded-2xl bg-principal text-white font-bold no-underline hover:bg-principal/90 transition-all shadow-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-principal focus-visible:ring-offset-2 focus-visible:ring-offset-secundarios-light dark:focus-visible:ring-offset-secundarios-dark"
+                            className="flex-1 flex flex-col items-center justify-center text-center px-4 py-[clamp(0.6rem,0.4rem+0.5vw,0.85rem)] text-[1.375rem] leading-tight rounded-2xl bg-principal text-white font-bold no-underline hover:bg-principal/90 transition-all shadow-md cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-principal focus-visible:ring-offset-2 focus-visible:ring-offset-secundarios-light dark:focus-visible:ring-offset-secundarios-dark"
                         >
                             {proximo ? (
                                 <>
                                     <span>{lang === 'es' ? 'Apúntate al próximo evento' : 'Register for the next event'}</span>
-                                    <span className="block mt-0.5 font-sans text-sm font-semibold opacity-90 line-clamp-1" suppressHydrationWarning>
+                                    <span className="block mt-0.5 font-sans text-[1.1875rem] font-bold line-clamp-1" suppressHydrationWarning>
                                         {fechaProximo}{lugarProximo ? ` – ${lugarProximo}` : ` – ${nombreDe(proximo, lang)}`}
                                     </span>
                                 </>

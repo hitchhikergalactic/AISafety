@@ -37,7 +37,7 @@ const BotonInscripcion: React.FC<{ texto: string }> = ({ texto }) => (
     href={FORMULARIO}
     target="_blank"
     rel="noopener noreferrer"
-    className="inline-flex items-center justify-center gap-2 rounded-full bg-principal px-6 py-3 font-sans text-lg font-bold text-white no-underline shadow-md transition hover:-translate-y-0.5 hover:bg-principal/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-principal"
+    className="inline-flex items-center justify-center gap-2 rounded-full bg-principal px-6 py-3 font-sans text-[1.1875rem] font-bold text-white no-underline shadow-md transition hover:-translate-y-0.5 hover:bg-principal/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-principal"
   >
     {texto} <ArrowUpRight size={20} aria-hidden="true" />
   </a>
@@ -128,12 +128,12 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
               <p className="font-sans font-semibold leading-snug mb-4">{content.heroCard}</p>
               <p className="font-sans text-sm text-white/80 mb-6">{content.heroCardMeta}</p>
               {ultimoDia && (
-                <p className="mb-4 rounded-anthro bg-principal px-4 py-3 font-sans text-sm leading-snug !text-white">
+                <div className="mb-4 rounded-anthro bg-principal px-4 py-3 font-sans text-[1.1875rem] font-bold leading-snug text-white">
                   <strong>{lang === 'es' ? '⏰ ¡Último día!' : '⏰ Last day!'}</strong>{' '}
                   {lang === 'es'
                     ? 'Las inscripciones cierran hoy, 13 de diciembre, a las 23:59 AoE (Anywhere on Earth, UTC−12), es decir, mientras siga siendo 13 de diciembre en algún lugar del mundo; en hora peninsular, tienes hasta las 12:59 del lunes 14.'
                     : 'Applications close today, December 13, at 23:59 AoE (Anywhere on Earth, UTC−12), that is, while it is still December 13 somewhere in the world; in Madrid, you have until 12:59 on Monday 14.'}
-                </p>
+                </div>
               )}
               <BotonInscripcion texto={ultimoDia ? (lang === 'es' ? 'Inscríbete hoy' : 'Apply today') : content.heroCtaPlazo} />
               <p className="mt-4 font-sans text-sm text-white/80">{content.ctaHint}</p>
@@ -150,7 +150,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
             {content.chips.map((chip, i) => {
               const Icono = ICONOS_CHIPS[i];
               return (
-                <li key={chip} className="flex items-center gap-2 font-sans font-semibold">
+                <li key={chip} className="flex items-center gap-2 font-sans font-bold text-[1.1875rem] md:text-xl">
                   {Icono && <Icono size={18} aria-hidden="true" />}
                   {chip}
                 </li>

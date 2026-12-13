@@ -256,7 +256,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, sinBoletin = false }) => {
             href={substackUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden lg:inline-flex items-center gap-1.5 px-4 py-1.5 rounded-anthro border-2 border-principal bg-principal text-white font-sans font-bold text-sm whitespace-nowrap no-underline shadow-sm hover:bg-principal/90 hover:shadow-md transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-principal focus-visible:ring-offset-2"
+            className="hidden lg:inline-flex items-center gap-1.5 px-4 py-1.5 rounded-anthro border-2 border-principal bg-principal text-white font-sans font-bold text-[1.1875rem] whitespace-nowrap no-underline shadow-sm hover:bg-principal/90 hover:shadow-md transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-principal focus-visible:ring-offset-2"
           >
             <Newspaper size={16} aria-hidden="true" />
             {lang === 'es' ? 'Léenos' : 'Read us'}
@@ -339,7 +339,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, sinBoletin = false }) => {
                         }}
                         className={`text-lg font-semibold transition-colors block touch-manipulation ${
                           sublink.highlight
-                            ? 'bg-principal text-white rounded-anthro px-4 py-3'
+                            ? 'bg-principal text-white rounded-anthro px-4 py-3 !text-[1.1875rem] font-bold'
                             : 'text-principal-texto dark:text-principalLight hover:text-principal/80 py-2'
                         }`}
                       >

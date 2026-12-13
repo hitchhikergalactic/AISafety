@@ -237,11 +237,11 @@ const DelegacionMadrid: React.FC<DelegacionMadridProps> = ({ lang }) => {
                 <Landmark size={26} aria-hidden="true" />
               </span>
               <span className="min-w-0">
-                <span className="block font-sans text-xs font-bold uppercase tracking-widest">{content.hqBadge}</span>
+                <span className="block font-sans text-[1.1875rem] font-bold">{content.hqBadge}</span>
                 <span className="block font-sans text-2xl font-bold leading-tight">
                   <span className="marca-ias">iaS</span> Madrid
                 </span>
-                <span className="block font-sans text-base font-semibold">{content.hqText}</span>
+                <span className="block font-sans text-[1.1875rem] font-bold leading-snug">{content.hqText}</span>
               </span>
             </div>
 
@@ -388,7 +388,7 @@ const DelegacionMadrid: React.FC<DelegacionMadridProps> = ({ lang }) => {
                     <span
                       className={`self-start mb-3 rounded-full px-3 py-1 font-sans text-xs font-bold uppercase tracking-widest ${
                         evento.upcoming
-                          ? 'bg-principal text-white'
+                          ? 'bg-principal/10 text-principal-texto'
                           : 'border border-secundarios-dark/20 dark:border-secundarios-light/30 text-secundarios-dark dark:text-secundarios-light'
                       }`}
                     >
