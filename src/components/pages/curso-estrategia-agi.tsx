@@ -32,9 +32,9 @@ interface CursoEstrategiaAgiProps {
 }
 
 // Botón de inscripción: el mismo en la portada y en la franja final
-const BotonInscripcion: React.FC<{ texto: string }> = ({ texto }) => (
+const BotonInscripcion: React.FC<{ texto: string; href?: string }> = ({ texto, href = FORMULARIO }) => (
   <a
-    href={FORMULARIO}
+    href={href}
     target="_blank"
     rel="noopener noreferrer"
     className="inline-flex items-center justify-center gap-2 rounded-full bg-principal px-6 py-3 font-sans text-[1.1875rem] font-bold text-white no-underline shadow-md transition hover:-translate-y-0.5 hover:bg-principal/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-principal"
@@ -43,14 +43,21 @@ const BotonInscripcion: React.FC<{ texto: string }> = ({ texto }) => (
   </a>
 );
 
-// En lugar del botón, desde el cierre (14-12-2026, 13:00 en hora peninsular). Solo datos ya publicados: plaza antes del 21 de diciembre
+// Lista de interés para la próxima cohorte (formulario de Airtable con aviso de privacidad y consentimiento)
+const LISTA_INTERES = 'https://airtable.com/appjg7pwM6YVmobZ6/pagUD6uIPdg4yDVvo/form';
+
+// En lugar del botón, desde el cierre (14-12-2026, 13:00 en hora peninsular). Solo datos ya publicados:
+// plaza antes del 21 de diciembre (página) y próxima cohorte después del 1 de marzo de 2027 (formulario de interés)
 // Sin fondo propio: toma el de la sección (oscuro en la portada y la franja, claro al final)
-const InscripcionCerrada: React.FC<{ texto: { titulo: string; detalle: string }; oscuro: boolean }> = ({ texto, oscuro }) => (
-  <div className={`inline-flex flex-col items-start gap-1 rounded-anthro border-2 px-5 py-3 text-left ${oscuro ? 'border-white/80 text-white' : 'border-secundarios-dark/60 text-secundarios-dark dark:border-white/80 dark:text-secundarios-light'}`}>
+type TextoCerrada = { titulo: string; detalle: string; proxima: string; boton: string };
+const InscripcionCerrada: React.FC<{ texto: TextoCerrada; oscuro: boolean }> = ({ texto, oscuro }) => (
+  <div className={`inline-flex max-w-md flex-col items-start gap-1 rounded-anthro border-2 px-5 py-4 text-left ${oscuro ? 'border-white/80 text-white' : 'border-secundarios-dark/60 text-secundarios-dark dark:border-white/80 dark:text-secundarios-light'}`}>
     <span className="inline-flex items-center gap-2 font-sans text-[1.1875rem] font-bold">
       <Lock size={20} aria-hidden="true" /> {texto.titulo}
     </span>
     <span className={`font-sans text-sm ${oscuro ? 'text-white/85' : 'text-secundarios-dark/80 dark:text-secundarios-light/80'}`}>{texto.detalle}</span>
+    <span className="mt-3 mb-3 font-sans font-semibold">{texto.proxima}</span>
+    <BotonInscripcion texto={texto.boton} href={LISTA_INTERES} />
   </div>
 );
 
@@ -99,8 +106,8 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
   // Desde el cierre, los tres botones de inscripción pasan a «Inscripciones cerradas», también con la pestaña abierta
   const cerrada = useInscripcionCerrada();
   const textoCerrada = lang === 'es'
-    ? { titulo: 'Inscripciones cerradas', detalle: 'Si te has inscrito, sabrás si tienes plaza antes del 21 de diciembre.' }
-    : { titulo: 'Applications closed', detalle: 'If you applied, you will know whether you have a place before December 21.' };
+    ? { titulo: 'Inscripciones cerradas', detalle: 'Si te has inscrito, sabrás si tienes plaza antes del 21 de diciembre.', proxima: 'La próxima cohorte empezará después del 1 de marzo de 2027.', boton: 'Avísame cuando abra' }
+    : { titulo: 'Applications closed', detalle: 'If you applied, you will know whether you have a place before December 21.', proxima: 'The next cohort will start after March 1, 2027.', boton: 'Notify me when it opens' };
   const inscripcion = (texto: string, oscuro = true) =>
     cerrada ? <InscripcionCerrada texto={textoCerrada} oscuro={oscuro} /> : <BotonInscripcion texto={texto} />;
   const testimonios = cursoTestimonios.filter((t) => t.cita[lang]);
