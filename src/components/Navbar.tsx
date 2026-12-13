@@ -5,6 +5,7 @@ import { delegacionesSublinks, substackUrl } from '../data/delegaciones';
 import { rutaEnOtroIdioma } from '../data/rutas-traducidas';
 import logo from '../assets/logo-ias-color.svg';
 import logoWhite from '../assets/logo-ias-blanco.svg';
+import AvisoUltimoDia from './AvisoUltimoDia';
 
 
 
@@ -371,6 +372,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, sinBoletin = false }) => {
         </div>
       </div>
     </nav>
+    <AvisoUltimoDia lang={lang} />
     </>
   );
 };
