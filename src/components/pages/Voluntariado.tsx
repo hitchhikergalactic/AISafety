@@ -60,7 +60,7 @@ export const BotonFormulario: React.FC<{ texto: string; href?: string }> = ({ te
     href={href}
     target="_blank"
     rel="noopener noreferrer"
-    className="inline-flex items-center justify-center gap-2 rounded-full bg-principal px-6 py-3 font-sans text-lg font-bold text-white no-underline shadow-md transition hover:-translate-y-0.5 hover:bg-principal/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-principal"
+    className="inline-flex items-center justify-center gap-2 rounded-full bg-principal px-6 py-3 font-sans text-[1.1875rem] font-bold text-white no-underline shadow-md transition hover:-translate-y-0.5 hover:bg-principal/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-principal"
   >
     {texto} <ArrowUpRight size={20} aria-hidden="true" />
   </a>

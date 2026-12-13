@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, X } from 'lucide-react';
 
 // Último día de inscripción al Curso de Estrategia ante la IAG (1.ª cohorte).
@@ -16,6 +16,7 @@ const textos = {
   es: {
     destacado: '⏰ ¡Último día!',
     texto: 'Las inscripciones al Curso de Estrategia ante la IAG cierran hoy, 13 de diciembre, a las 23:59 AoE (en hora peninsular, hasta las 12:59 del lunes 14). Gratis, en línea y en español.',
+    mini: 'Inscríbete hoy en el Curso de Estrategia ante la IAG.',
     corto: 'El Curso de Estrategia ante la IAG cierra inscripciones hoy a las 23:59 AoE (12:59 del lunes 14 en hora peninsular).',
     boton: 'Inscríbete',
     cerrar: 'Cerrar aviso',
@@ -23,24 +24,41 @@ const textos = {
   en: {
     destacado: '⏰ Last day!',
     texto: 'Applications for the AGI Strategy Course (in Spanish) close today, December 13, at 23:59 AoE (12:59 on Monday 14 in Madrid). Free and online.',
+    mini: 'Apply today to the AGI Strategy Course.',
     corto: 'AGI Strategy Course applications close today at 23:59 AoE (12:59 on Monday 14 in Madrid).',
     boton: 'Apply',
     cerrar: 'Close notice',
   },
 };
 
-// Barra fija abajo, en todas las páginas salvo la del curso (allí el aviso va junto al botón de inscripción)
+// Barra fija abajo en todas las páginas; en la del curso, el botón lleva directo al formulario.
+// Letra en Overpass seminegrita (un <div>, no <p>: los <p> llevan Alegreya forzada), que la fina sobre naranja no se lee
+const FORMULARIO = 'https://form.jotform.com/262144003863046';
 const AvisoUltimoDia: React.FC<{ lang: 'es' | 'en' }> = ({ lang }) => {
   const [visible, setVisible] = useState(false);
+  const [enPaginaDelCurso, setEnPaginaDelCurso] = useState(false);
   const t = textos[lang];
+  const barra = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const enPaginaDelCurso = window.location.pathname.replace(/\/$/, '').endsWith('/curso-estrategia-agi');
+    setEnPaginaDelCurso(window.location.pathname.replace(/\/$/, '').endsWith('/curso-estrategia-agi'));
     const cerrado = sessionStorage.getItem('aviso_curso_cerrado') === '1';
-    setVisible(avisoUltimoDiaActivo() && !enPaginaDelCurso && !cerrado);
+    setVisible(avisoUltimoDiaActivo() && !cerrado);
   }, []);
 
+  // Hueco abajo del mismo alto que la barra, para que no tape el pie de página al llegar al final
+  useEffect(() => {
+    if (!visible || !barra.current) { document.body.style.paddingBottom = ''; return; }
+    const ajustar = () => { document.body.style.paddingBottom = `${barra.current?.offsetHeight ?? 0}px`; };
+    ajustar();
+    window.addEventListener('resize', ajustar);
+    return () => { window.removeEventListener('resize', ajustar); document.body.style.paddingBottom = ''; };
+  }, [visible]);
+
   if (!visible) return null;
+
+  const destino = enPaginaDelCurso ? FORMULARIO : `${lang === 'es' ? '' : '/en'}/curso-estrategia-agi`;
+  const externo = enPaginaDelCurso ? { target: '_blank', rel: 'noopener noreferrer' } : {};
 
   const cerrar = () => {
     sessionStorage.setItem('aviso_curso_cerrado', '1');
@@ -48,19 +66,21 @@ const AvisoUltimoDia: React.FC<{ lang: 'es' | 'en' }> = ({ lang }) => {
   };
 
   return (
-    <div role="region" aria-label={t.destacado} className="fixed inset-x-0 bottom-0 z-[60] bg-principal text-white shadow-anthro-elevated">
+    <div ref={barra} role="region" aria-label={t.destacado} className="fixed inset-x-0 bottom-0 z-[60] bg-principal text-white shadow-anthro-elevated">
       <div className="mx-auto flex max-w-[1400px] items-center gap-3 px-4 py-3 md:gap-6 md:px-12 lg:px-8 xl:px-12">
-        <p className="m-0 flex-1 font-sans !text-sm leading-snug !text-white md:text-base">
-          <strong className="mr-1">{t.destacado}</strong> <span className="hidden md:inline">{t.texto}</span><span className="md:hidden">{t.corto}</span>
-        </p>
+        {/* En el móvil todo el texto es el enlace (sin botón aparte), para que quepa en dos líneas */}
+        <a href={destino} {...externo} className="flex-1 font-sans text-[1.1875rem] font-bold leading-snug !text-white no-underline md:pointer-events-none">
+          <strong className="mr-1 font-extrabold">{t.destacado}</strong> <span className="hidden xl:inline">{t.texto}</span><span className="hidden md:inline xl:hidden">{t.corto}</span><span className="md:hidden">{t.mini} <ArrowUpRight size={18} className="inline -mt-1" aria-hidden="true" /></span>
+        </a>
         <a
-          href={`${lang === 'es' ? '' : '/en'}/curso-estrategia-agi`}
-          className="inline-flex shrink-0 items-center gap-1 rounded-full bg-white px-4 py-2 font-sans text-sm font-bold text-principal no-underline transition hover:bg-white/90 md:text-base"
+          href={destino}
+          {...externo}
+          className="hidden md:inline-flex shrink-0 items-center gap-1 rounded-full bg-white px-4 py-2 font-sans text-[1.1875rem] font-bold text-principal no-underline transition hover:bg-white/90 md:px-5 md:py-2.5"
         >
           {t.boton} <ArrowUpRight size={18} aria-hidden="true" />
         </a>
         <button type="button" onClick={cerrar} aria-label={t.cerrar} className="shrink-0 rounded-full p-1 text-white/90 transition hover:bg-white/15 hover:text-white">
-          <X size={20} aria-hidden="true" />
+          <X size={22} aria-hidden="true" />
         </button>
       </div>
     </div>
