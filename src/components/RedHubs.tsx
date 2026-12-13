@@ -44,7 +44,7 @@ export const MapaEspanol: React.FC<{ lang: Language }> = ({ lang }) => {
                         <React.Fragment key={pais}><span className="whitespace-nowrap">{pais}{i < t.countries.length - 1 ? ' ·' : ''}</span>{' '}</React.Fragment>
                     ))}</p>
                 </details>
-                <small className="block max-w-xl mx-auto mt-4 text-[0.6875rem] leading-normal opacity-60 text-balance">{t.mapCredit}</small>
+                <small className="block max-w-xl mx-auto mt-4 text-[0.6875rem] leading-normal opacity-80 text-balance">{t.mapCredit}</small>
             </figcaption>
         </figure>
     );

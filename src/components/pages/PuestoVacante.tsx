@@ -97,7 +97,7 @@ const PuestoVacante: React.FC<PuestoVacanteProps> = ({ lang, id }) => {
                     <span className="block font-sans font-bold text-xl text-secundarios-dark dark:text-secundarios-light group-hover:text-principal-texto">
                       {o.titulo}
                     </span>
-                    <span className="block font-sans text-sm text-secundarios-dark/70 dark:text-secundarios-light/70 mt-1">{o.dedicacion}</span>
+                    <span className="block font-sans text-sm text-secundarios-dark/80 dark:text-secundarios-light/80 mt-1">{o.dedicacion}</span>
                     <span className="mt-3 inline-flex items-center gap-1 font-sans font-semibold text-principal-texto">
                       {c.verPuesto} <ArrowRight size={16} aria-hidden="true" />
                     </span>

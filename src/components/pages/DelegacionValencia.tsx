@@ -155,7 +155,7 @@ const DelegacionValencia: React.FC<DelegacionValenciaProps> = ({ lang }) => {
                 <article key={evento.id} className={`${card} p-6 mb-6 text-left`}>
                   <h5 className="mb-2 uppercase text-principal-texto">{evento.celebrado ? content.eventsPastLabel : content.eventsFeaturedLabel}</h5>
                   <h4 className="!mb-1">{evento[lang].title}</h4>
-                  <p className="!mb-3 font-sans text-sm font-semibold text-secundarios-dark/70 dark:text-secundarios-light/70">{evento[lang].meta}</p>
+                  <p className="!mb-3 font-sans text-sm font-semibold text-secundarios-dark/80 dark:text-secundarios-light/80">{evento[lang].meta}</p>
                   <p className="text-secundarios-dark/80 dark:text-secundarios-light/80">{evento.celebrado ? evento[lang].textPasado : evento[lang].text}</p>
                   {evento.ponentes?.length > 0 && (
                     <div className="mb-6">
@@ -173,7 +173,7 @@ const DelegacionValencia: React.FC<DelegacionValenciaProps> = ({ lang }) => {
                             />
                             <div className="min-w-0">
                               <p className="!mb-0 font-sans font-bold text-secundarios-dark dark:text-secundarios-light">{ponente.name}</p>
-                              <p className="!mb-1 font-sans text-sm font-semibold text-secundarios-dark/70 dark:text-secundarios-light/70">{ponente[lang].role}</p>
+                              <p className="!mb-1 font-sans text-sm font-semibold text-secundarios-dark/80 dark:text-secundarios-light/80">{ponente[lang].role}</p>
                               <details className="group">
                                 <summary className="cursor-pointer font-sans text-sm font-semibold text-principal-texto hover:underline">
                                   {content.eventsBioLabel}
@@ -187,7 +187,7 @@ const DelegacionValencia: React.FC<DelegacionValenciaProps> = ({ lang }) => {
                     </div>
                   )}
                   <a href={evento.href} target="_blank" rel="noopener noreferrer" className={evento.celebrado ? `${secondaryButton} gap-2` : "inline-flex items-center justify-center gap-2 rounded-xl bg-principal px-6 py-3 text-white font-bold hover:bg-principal/90 transition-all shadow-md w-full md:w-auto"}>
-
+                    {evento.celebrado ? content.eventsPastCta : content.eventsFeaturedCta}
                     <ArrowRight size={18} aria-hidden="true" />
                   </a>
                 </article>

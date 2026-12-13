@@ -232,7 +232,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, sinBoletin = false }) => {
                                 <ArrowRight size={14} aria-hidden="true" className="opacity-0 -translate-x-1 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all duration-200" />
                               </span>
                               {sublink.description && (
-                                <span className="block mt-0.5 text-xs font-normal leading-snug text-secundarios-dark/70 dark:text-secundarios-light/70">
+                                <span className="block mt-0.5 text-xs font-normal leading-snug text-secundarios-dark/80 dark:text-secundarios-light/80">
                                   {sublink.description}
                                 </span>
                               )}
@@ -345,7 +345,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, sinBoletin = false }) => {
                       >
                         {sublink.label}
                         {sublink.description && (
-                          <span className={`block text-sm font-normal mt-0.5 ${sublink.highlight ? 'text-white/85' : 'text-secundarios-dark/70 dark:text-secundarios-light/70'}`}>
+                          <span className={`block text-sm font-normal mt-0.5 ${sublink.highlight ? 'text-white/85' : 'text-secundarios-dark/80 dark:text-secundarios-light/80'}`}>
                             {sublink.description}
                           </span>
                         )}

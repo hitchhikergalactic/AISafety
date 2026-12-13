@@ -328,7 +328,7 @@ const ProximosEventos: React.FC<{
       )}
 
       {filtros && proximos.length > 0 && (
-        <p className="!mt-4 !mb-0 font-sans text-sm text-secundarios-dark/70 dark:text-secundarios-light/70">{tx.aviso}</p>
+        <p className="!mt-4 !mb-0 font-sans text-sm text-secundarios-dark/80 dark:text-secundarios-light/80">{tx.aviso}</p>
       )}
     </div>
   );
