@@ -50,10 +50,16 @@ body {
   scroll-margin-top: 0px;
 }
 
-/* Modo oscuro: tonos de texto con contraste suficiente sobre fondo oscuro */
+/* Modo oscuro: tonos de texto con contraste suficiente (WCAG AA, 4,5:1) también sobre las tarjetas,
+   que son más claras que el fondo (#474747): #ffa27f da 4,75:1 y #b4b9c2, 4,72:1 */
 .dark {
-  --color-principal-texto: #ff8a5c;
-  --color-label-gray: #9ca3af;
+  --color-principal-texto: #ffa27f;
+  --color-label-gray: #b4b9c2;
+}
+
+/* Los h4 van en el naranja de iaS, pero sobre una tarjeta oscura se queda en 2,7:1: en modo oscuro, el naranja de texto */
+.dark h4 {
+  color: var(--color-principal-texto) !important;
 }
 
 /* El nombre de la marca no se transforma nunca a mayúsculas ("iaS", no "IAS") */
