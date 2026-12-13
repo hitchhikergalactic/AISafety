@@ -12,6 +12,21 @@ export const avisoUltimoDiaActivo = () => {
   return ahora >= INICIO_AVISO && ahora < CIERRE_INSCRIPCION_CURSO;
 };
 
+// Inscripción cerrada: true desde el cierre. Con la pestaña abierta cambia sola a la hora exacta, sin recargar
+// (13:00 del lunes 14-12-2026 en hora peninsular). Empieza en false para que coincida con el HTML estático.
+export const useInscripcionCerrada = () => {
+  const [cerrada, setCerrada] = useState(false);
+  useEffect(() => {
+    const falta = CIERRE_INSCRIPCION_CURSO - Date.now();
+    if (falta <= 0) { setCerrada(true); return; }
+    // setTimeout no admite más de ~24,8 días; si falta más, basta con lo que se calcule al cargar
+    if (falta > 2_000_000_000) return;
+    const t = window.setTimeout(() => setCerrada(true), falta);
+    return () => window.clearTimeout(t);
+  }, []);
+  return cerrada;
+};
+
 const textos = {
   es: {
     destacado: '⏰ ¡Último día!',
@@ -45,6 +60,10 @@ const AvisoUltimoDia: React.FC<{ lang: 'es' | 'en' }> = ({ lang }) => {
     const cerrado = sessionStorage.getItem('aviso_curso_cerrado') === '1';
     setVisible(avisoUltimoDiaActivo() && !cerrado);
   }, []);
+
+  // Al llegar el cierre con la página abierta, la barra se va sola
+  const inscripcionCerrada = useInscripcionCerrada();
+  useEffect(() => { if (inscripcionCerrada) setVisible(false); }, [inscripcionCerrada]);
 
   // Hueco abajo del mismo alto que la barra, para que no tape el pie de página al llegar al final;
   useEffect(() => {

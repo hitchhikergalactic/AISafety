@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { avisoUltimoDiaActivo } from '@components/AvisoUltimoDia';
+import { avisoUltimoDiaActivo, useInscripcionCerrada } from '@components/AvisoUltimoDia';
 import Navbar from '@components/Navbar';
 import Footer from '@components/Footer';
 import JoinModal from '@components/JoinModal';
@@ -12,7 +12,7 @@ import {
   cursoCitasLideres,
 } from '@data/cursoEstrategiaAgi';
 import { parseText } from '@utils/parseText';
-import { ArrowRight, ArrowUpRight, BookOpen, Gift, Monitor, Languages, CalendarDays, Clock, Users } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Lock, BookOpen, Gift, Monitor, Languages, CalendarDays, Clock, Users } from 'lucide-react';
 import fotoPortada from '../../assets/madrid/primer-evento-publico.webp';
 import logoBlueDot from '../../assets/logos__bluedot_impact.svg';
 import logoBlueDotBlanco from '../../assets/logos__bluedot_impact_white.svg';
@@ -41,6 +41,17 @@ const BotonInscripcion: React.FC<{ texto: string }> = ({ texto }) => (
   >
     {texto} <ArrowUpRight size={20} aria-hidden="true" />
   </a>
+);
+
+// En lugar del botón, desde el cierre (14-12-2026, 13:00 en hora peninsular). Solo datos ya publicados: plaza antes del 21 de diciembre
+// Sin fondo propio: toma el de la sección (oscuro en la portada y la franja, claro al final)
+const InscripcionCerrada: React.FC<{ texto: { titulo: string; detalle: string }; oscuro: boolean }> = ({ texto, oscuro }) => (
+  <div className={`inline-flex flex-col items-start gap-1 rounded-anthro border-2 px-5 py-3 text-left ${oscuro ? 'border-white/80 text-white' : 'border-secundarios-dark/60 text-secundarios-dark dark:border-white/80 dark:text-secundarios-light'}`}>
+    <span className="inline-flex items-center gap-2 font-sans text-[1.1875rem] font-bold">
+      <Lock size={20} aria-hidden="true" /> {texto.titulo}
+    </span>
+    <span className={`font-sans text-sm ${oscuro ? 'text-white/85' : 'text-secundarios-dark/80 dark:text-secundarios-light/80'}`}>{texto.detalle}</span>
+  </div>
 );
 
 // Curso de BlueDot en inglés: la otra salida de la página, siempre bajo el botón de inscripción y en segundo plano.
@@ -85,6 +96,13 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
   // Aviso de último día: se decide en el navegador y desaparece solo al cerrar la inscripción
   const [ultimoDia, setUltimoDia] = useState(false);
   useEffect(() => setUltimoDia(avisoUltimoDiaActivo()), []);
+  // Desde el cierre, los tres botones de inscripción pasan a «Inscripciones cerradas», también con la pestaña abierta
+  const cerrada = useInscripcionCerrada();
+  const textoCerrada = lang === 'es'
+    ? { titulo: 'Inscripciones cerradas', detalle: 'Si te has inscrito, sabrás si tienes plaza antes del 21 de diciembre.' }
+    : { titulo: 'Applications closed', detalle: 'If you applied, you will know whether you have a place before December 21.' };
+  const inscripcion = (texto: string, oscuro = true) =>
+    cerrada ? <InscripcionCerrada texto={textoCerrada} oscuro={oscuro} /> : <BotonInscripcion texto={texto} />;
   const testimonios = cursoTestimonios.filter((t) => t.cita[lang]);
 
   return (
@@ -127,7 +145,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
             <div className="rounded-anthro border border-white/15 bg-secundarios-dark/85 backdrop-blur p-6 text-white shadow-anthro-elevated">
               <p className="font-sans font-semibold leading-snug mb-4">{content.heroCard}</p>
               <p className="font-sans text-sm text-white/80 mb-6">{content.heroCardMeta}</p>
-              {ultimoDia && (
+              {ultimoDia && !cerrada && (
                 <div className="mb-4 rounded-anthro bg-principal px-4 py-3 font-sans text-[1.1875rem] font-bold leading-snug text-white">
                   <strong>{lang === 'es' ? '⏰ ¡Último día!' : '⏰ Last day!'}</strong>{' '}
                   {lang === 'es'
@@ -135,8 +153,8 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
                     : 'Applications close today, December 13, at 23:59 AoE (Anywhere on Earth, UTC−12), that is, while it is still December 13 somewhere in the world; in Madrid, you have until 12:59 on Monday 14.'}
                 </div>
               )}
-              <BotonInscripcion texto={ultimoDia ? (lang === 'es' ? 'Inscríbete hoy' : 'Apply today') : content.heroCtaPlazo} />
-              <p className="mt-4 font-sans text-sm text-white/80">{content.ctaHint}</p>
+              {inscripcion(ultimoDia ? (lang === 'es' ? 'Inscríbete hoy' : 'Apply today') : content.heroCtaPlazo)}
+              {!cerrada && <p className="mt-4 font-sans text-sm text-white/80">{content.ctaHint}</p>}
               <div className="mt-4 border-t border-white/15 pt-4">
                 <OpcionIngles texto={content.opcionIngles} oscuro />
               </div>
@@ -268,7 +286,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
           <div className="max-w-5xl mx-auto px-6 md:px-12 lg:px-8 text-center">
             <p className="font-sans text-white/80 mb-4">{content.bandaEyebrow}</p>
             <h2 className="!text-3xl md:!text-5xl !leading-tight text-balance !text-white mb-8">{content.bandaTitle}</h2>
-            <BotonInscripcion texto={content.heroCtaPlazo} />
+            {inscripcion(content.heroCtaPlazo)}
             <div className="mt-6">
               <OpcionIngles texto={content.opcionIngles} oscuro />
             </div>
@@ -330,7 +348,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
           </p>
           {/* Cierre de la página: las dos salidas otra vez, para que nadie llegue al final sin una */}
           <div className="mt-10 flex flex-col items-start gap-4">
-            <BotonInscripcion texto={content.heroCtaPlazo} />
+            {inscripcion(content.heroCtaPlazo, false)}
             <OpcionIngles texto={content.opcionIngles} />
           </div>
         </section>
