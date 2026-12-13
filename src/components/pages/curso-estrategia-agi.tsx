@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import { avisoUltimoDiaActivo } from '@components/AvisoUltimoDia';
 import Navbar from '@components/Navbar';
 import Footer from '@components/Footer';
 import JoinModal from '@components/JoinModal';
@@ -81,6 +82,9 @@ const tituloSeccion = '!text-3xl md:!text-5xl !leading-tight text-balance text-s
 const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
   const content = cursoEstrategiaAgiContent[lang];
   const [showModal, setShowModal] = useState(false);
+  // Aviso de último día: se decide en el navegador y desaparece solo al cerrar la inscripción
+  const [ultimoDia, setUltimoDia] = useState(false);
+  useEffect(() => setUltimoDia(avisoUltimoDiaActivo()), []);
   const testimonios = cursoTestimonios.filter((t) => t.cita[lang]);
 
   return (
@@ -123,7 +127,15 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
             <div className="rounded-anthro border border-white/15 bg-secundarios-dark/85 backdrop-blur p-6 text-white shadow-anthro-elevated">
               <p className="font-sans font-semibold leading-snug mb-4">{content.heroCard}</p>
               <p className="font-sans text-sm text-white/80 mb-6">{content.heroCardMeta}</p>
-              <BotonInscripcion texto={content.heroCtaPlazo} />
+              {ultimoDia && (
+                <p className="mb-4 rounded-anthro bg-principal px-4 py-3 font-sans text-sm leading-snug !text-white">
+                  <strong>{lang === 'es' ? '⏰ ¡Último día!' : '⏰ Last day!'}</strong>{' '}
+                  {lang === 'es'
+                    ? 'Las inscripciones cierran hoy, 13 de diciembre, a las 23:59 AoE (Anywhere on Earth, UTC−12), es decir, mientras siga siendo 13 de diciembre en algún lugar del mundo; en hora peninsular, tienes hasta las 12:59 del lunes 14.'
+                    : 'Applications close today, December 13, at 23:59 AoE (Anywhere on Earth, UTC−12), that is, while it is still December 13 somewhere in the world; in Madrid, you have until 12:59 on Monday 14.'}
+                </p>
+              )}
+              <BotonInscripcion texto={ultimoDia ? (lang === 'es' ? 'Inscríbete hoy' : 'Apply today') : content.heroCtaPlazo} />
               <p className="mt-4 font-sans text-sm text-white/80">{content.ctaHint}</p>
               <div className="mt-4 border-t border-white/15 pt-4">
                 <OpcionIngles texto={content.opcionIngles} oscuro />
