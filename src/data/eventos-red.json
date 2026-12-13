@@ -1,19 +1,5 @@
 [
   {
-    "id": "evt-sIzJ3L2RsWqdlGh",
-    "nombre": "PauseAI En Español monthly online meeting",
-    "url": "https://luma.com/h0oxvvz9",
-    "inicio": "2026-12-13T19:00:00.000Z",
-    "fin": "2026-12-13T20:00:00.000Z",
-    "zona": "Europe/Madrid",
-    "modalidad": "en-linea",
-    "ciudad": null,
-    "lugar": null,
-    "direccion": null,
-    "imagen": "https://images.lumacdn.com/uploads/vm/8a36c28a-b9c1-43ff-9ae0-d67e2bd3e454.png",
-    "organizador": "PauseAI en Español"
-  },
-  {
     "id": "evt-EmCYTdLxEVRTehS",
     "nombre": "Watch Party: Rational Animations",
     "url": "https://luma.com/h7qhp373",
