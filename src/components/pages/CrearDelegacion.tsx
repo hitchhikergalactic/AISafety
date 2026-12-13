@@ -143,7 +143,7 @@ const CrearDelegacion: React.FC<CrearDelegacionProps> = ({ lang }) => {
           <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10">
             {content.pasos.map((paso, idx) => (
               <li key={paso} className="border-t border-secundarios-dark/20 dark:border-white/20 pt-5">
-                <span className="block font-sans text-sm text-secundarios-dark/70 dark:text-secundarios-light/70 mb-1">
+                <span className="block font-sans text-sm text-secundarios-dark/80 dark:text-secundarios-light/80 mb-1">
                   {content.pasoLabel} {idx + 1}
                 </span>
                 <span className="block font-sans font-bold text-2xl leading-tight text-secundarios-dark dark:text-secundarios-light">{paso}</span>

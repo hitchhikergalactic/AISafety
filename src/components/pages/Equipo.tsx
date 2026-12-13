@@ -23,7 +23,7 @@ const iniciales = (nombre: string) =>
   nombre.split(' ').map((p) => p[0]).slice(0, 2).join('');
 
 // Título pequeño de cada grupo (Coordinación, Voluntariado).
-const tituloGrupo = '!font-sans !text-xs !font-bold uppercase !tracking-widest !mb-6 text-secundarios-dark/70 dark:text-secundarios-light/70';
+const tituloGrupo = '!font-sans !text-xs !font-bold uppercase !tracking-widest !mb-6 text-secundarios-dark/80 dark:text-secundarios-light/80';
 
 // Ficha de una persona del equipo; el nombre es h3 bajo el título de su grupo.
 // Cada ficha lleva un ancla con el nombre (/equipo#eduardo-mignot) para poder enlazarla desde otras páginas.
@@ -62,7 +62,7 @@ const FichaPersona: React.FC<{ persona: MiembroEquipo; lang: Language }> = ({ pe
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Web · ${persona.nombre}`}
-            className="p-1 text-secundarios-dark/70 dark:text-secundarios-light/70 hover:text-principal dark:hover:text-principal transition-colors"
+            className="p-1 text-secundarios-dark/80 dark:text-secundarios-light/80 hover:text-principal dark:hover:text-principal transition-colors"
           >
             <FaGlobe className="w-5 h-5" />
           </a>
@@ -73,7 +73,7 @@ const FichaPersona: React.FC<{ persona: MiembroEquipo; lang: Language }> = ({ pe
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`LinkedIn · ${persona.nombre}`}
-            className="p-1 text-secundarios-dark/70 dark:text-secundarios-light/70 hover:text-principal dark:hover:text-principal transition-colors"
+            className="p-1 text-secundarios-dark/80 dark:text-secundarios-light/80 hover:text-principal dark:hover:text-principal transition-colors"
           >
             <FaLinkedin className="w-5 h-5" />
           </a>
@@ -120,7 +120,7 @@ const Equipo: React.FC<EquipoProps> = ({ lang }) => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`LinkedIn · ${direccion.nombre}`}
-                  className="p-2 text-secundarios-dark/70 dark:text-secundarios-light/70 hover:text-principal dark:hover:text-principal transition-colors"
+                  className="p-2 text-secundarios-dark/80 dark:text-secundarios-light/80 hover:text-principal dark:hover:text-principal transition-colors"
                 >
                   <FaLinkedin className="w-6 h-6" />
                 </a>

@@ -198,7 +198,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
             <ol className="space-y-12">
               {content.pasos.map((paso, idx) => (
                 <li key={paso.titulo}>
-                  <div className="font-sans text-sm text-secundarios-dark/70 dark:text-secundarios-light/70 mb-1">{paso.etiqueta}</div>
+                  <div className="font-sans text-sm text-secundarios-dark/80 dark:text-secundarios-light/80 mb-1">{paso.etiqueta}</div>
                   <div className="font-sans font-bold text-2xl md:text-3xl leading-tight mb-3 text-secundarios-dark dark:text-secundarios-light">{paso.titulo}</div>
                   <p className="font-serif text-lg text-secundarios-dark/80 dark:text-secundarios-light/80 leading-relaxed">{paso.texto}</p>
                   {idx === 1 && (
@@ -233,7 +233,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
                   {c.foto ? (
                     <img src={c.foto} alt={c.nombre} loading="lazy" className="h-[72px] w-[72px] shrink-0 rounded-lg object-cover" />
                   ) : (
-                    <span aria-hidden="true" className="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-lg bg-secundarios-gray dark:bg-white/10 font-sans text-xl font-bold text-secundarios-dark/70 dark:text-secundarios-light/70">
+                    <span aria-hidden="true" className="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-lg bg-secundarios-gray dark:bg-white/10 font-sans text-xl font-bold text-secundarios-dark/80 dark:text-secundarios-light/80">
                       {c.iniciales}
                     </span>
                   )}
@@ -242,14 +242,14 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
                     <figcaption className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2 font-sans text-sm">
                       <span>
                         <span className="block font-bold text-secundarios-dark dark:text-secundarios-light">{c.nombre}</span>
-                        <span className="block text-secundarios-dark/70 dark:text-secundarios-light/70">{c.cargo[lang]}</span>
+                        <span className="block text-secundarios-dark/80 dark:text-secundarios-light/80">{c.cargo[lang]}</span>
                       </span>
                       <a
                         href={c.fuente}
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`${content.fuenteAria} ${c.nombre} (${content.pestanaNueva})`}
-                        className="inline-flex items-center gap-1 text-secundarios-dark/70 dark:text-secundarios-light/70 no-underline hover:text-principal-texto"
+                        className="inline-flex items-center gap-1 text-secundarios-dark/80 dark:text-secundarios-light/80 no-underline hover:text-principal-texto"
                       >
                         {content.fuenteLabel} <ArrowRight size={14} aria-hidden="true" />
                       </a>
@@ -260,7 +260,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
             </ul>
           </div>
           {/* Crédito de las fotos que exigen las licencias CC BY */}
-          <div className="mt-10 lg:ml-[calc(33.333%+1rem)] font-sans text-xs text-secundarios-dark/70 dark:text-secundarios-light/70">{content.creditoFotos}</div>
+          <div className="mt-10 lg:ml-[calc(33.333%+1rem)] font-sans text-xs text-secundarios-dark/80 dark:text-secundarios-light/80">{content.creditoFotos}</div>
         </section>
 
         {/* Franja oscura con la llamada a inscribirse */}
@@ -286,7 +286,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
                   <blockquote className="font-serif text-xl text-secundarios-dark dark:text-secundarios-light leading-relaxed mb-4">«{t.cita[lang]}»</blockquote>
                   <figcaption className="font-sans text-sm">
                     <a href={t.linkedin} target="_blank" rel="noopener noreferrer" className="font-bold text-principal-texto hover:underline">{t.nombre}</a>
-                    <span className="block text-secundarios-dark/70 dark:text-secundarios-light/70">{t.cargo}</span>
+                    <span className="block text-secundarios-dark/80 dark:text-secundarios-light/80">{t.cargo}</span>
                   </figcaption>
                 </figure>
               ))}
@@ -297,7 +297,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
         {/* Personas formadas por BlueDot: foto, nombre con su LinkedIn, cargo y, si la hay, su cita */}
         <section className="max-w-7xl mx-auto px-6 md:px-12 lg:px-8 py-20 md:py-28">
           <h2 className={`${tituloSeccion} mb-3`}>{content.personasTitle}</h2>
-          <p className="font-sans text-secundarios-dark/70 dark:text-secundarios-light/70 mb-10">{content.personasIntro}</p>
+          <p className="font-sans text-secundarios-dark/80 dark:text-secundarios-light/80 mb-10">{content.personasIntro}</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {cursoAlumniBlueDot.map((p) => (
               <figure key={p.nombre}>
@@ -307,7 +307,7 @@ const CursoEstrategiaAgi: React.FC<CursoEstrategiaAgiProps> = ({ lang }) => {
                     {p.nombre}
                   </span>
                 </a>
-                <span className="block font-sans text-secundarios-dark/70 dark:text-secundarios-light/70 mb-3">{p.cargo}</span>
+                <span className="block font-sans text-secundarios-dark/80 dark:text-secundarios-light/80 mb-3">{p.cargo}</span>
                 {p.cita && (
                   <blockquote className="font-serif text-secundarios-dark/90 dark:text-secundarios-light/90 leading-relaxed">«{p.cita[lang]}»</blockquote>
                 )}

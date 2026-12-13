@@ -55,7 +55,7 @@ const sectionTitle = '!font-bold mb-4 text-secundarios-dark dark:text-secundario
 
 const panel = 'bg-secundarios-gray dark:bg-white/5 rounded-anthro';
 
-const columnTitle = '!text-xs !font-bold uppercase !tracking-widest !mb-4 text-secundarios-dark/70 dark:text-secundarios-light/70';
+const columnTitle = '!text-xs !font-bold uppercase !tracking-widest !mb-4 text-secundarios-dark/80 dark:text-secundarios-light/80';
 
 const iconCircle =
   'shrink-0 flex h-11 w-11 items-center justify-center rounded-full bg-principal/10 text-principal-texto group-hover:bg-principal group-hover:text-white transition-colors duration-300';
@@ -261,7 +261,7 @@ const DelegacionMadrid: React.FC<DelegacionMadridProps> = ({ lang }) => {
                         <span className="min-w-0 flex-1">
                           <span className="block font-sans font-bold text-secundarios-dark dark:text-secundarios-light">{d.label}</span>
                           {d.description && (
-                            <span className="block font-sans text-sm text-secundarios-dark/70 dark:text-secundarios-light/70">{d.description}</span>
+                            <span className="block font-sans text-sm text-secundarios-dark/80 dark:text-secundarios-light/80">{d.description}</span>
                           )}
                         </span>
                         <ArrowRight size={18} aria-hidden="true" className="shrink-0 text-secundarios-dark/40 dark:text-secundarios-light/40 group-hover:text-principal transition-colors duration-300" />
@@ -277,7 +277,7 @@ const DelegacionMadrid: React.FC<DelegacionMadridProps> = ({ lang }) => {
                         <span className="min-w-0 flex-1">
                           <span className="block font-sans font-bold text-principal-texto">{crearDelegacion.label}</span>
                           {crearDelegacion.description && (
-                            <span className="block font-sans text-sm text-secundarios-dark/70 dark:text-secundarios-light/70">{crearDelegacion.description}</span>
+                            <span className="block font-sans text-sm text-secundarios-dark/80 dark:text-secundarios-light/80">{crearDelegacion.description}</span>
                           )}
                         </span>
                       </a>

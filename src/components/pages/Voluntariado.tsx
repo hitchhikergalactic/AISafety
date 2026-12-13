@@ -52,7 +52,7 @@ export const ConEnlaces: React.FC<{ texto: string; lang: Language }> = ({ texto,
 );
 
 export const tituloSeccion = '!text-3xl md:!text-5xl !leading-tight text-balance text-secundarios-dark dark:text-secundarios-light';
-export const subtitulo = '!font-sans !text-xs !font-bold uppercase !tracking-widest !mb-4 text-secundarios-dark/70 dark:text-secundarios-light/70';
+export const subtitulo = '!font-sans !text-xs !font-bold uppercase !tracking-widest !mb-4 text-secundarios-dark/80 dark:text-secundarios-light/80';
 export const textoBase = 'font-serif text-lg leading-relaxed text-secundarios-dark dark:text-secundarios-light';
 
 export const BotonFormulario: React.FC<{ texto: string; href?: string }> = ({ texto, href = formularioVoluntariado }) => (

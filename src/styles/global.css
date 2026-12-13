@@ -500,7 +500,7 @@ h5 {
   font-family: var(--font-sans);
   font-size: 0.8125rem;
   line-height: 1.5;
-  opacity: 0.7;
+  /* Sin opacidad: al 70 % los enlaces del crédito bajaban a 3,44:1 (WCAG AA pide 4,5:1) */
 }
 
 /* Cinta de fotos (página de Madrid): cada foto aparece una sola vez. La pista va de un extremo al otro
