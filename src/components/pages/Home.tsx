@@ -20,7 +20,7 @@ import JoinModal from '@components/JoinModal';
 import FranjaPonentes from '@components/FranjaPonentes';
 import MapaHispanohablante from '@components/MapaHispanohablante';
 import { voluntariadoContent, rutaPuesto } from '@data/voluntariado';
-import ProximosEventos, { eventos, vigentes, nombreDe, conUtm } from '@components/ProximosEventos';
+import ProximosEventos, { eventos, vigentes, nombreDe, conUtm, claseDistintivo } from '@components/ProximosEventos';
 
 // --- Import assets (logo del patrocinador; los de la red están en src/data/red.ts) ---
 import logoBlueDot from '@assets/logos__bluedot_impact.svg';
@@ -160,6 +160,7 @@ export default function Home({ lang, generado = 0 }: HomeProps) {
                         >
                             {proximo ? (
                                 <>
+                                    {proximo.distintivo && <span className={`${claseDistintivo} mb-1.5 !text-sm md:!text-base !px-2.5`}>{proximo.distintivo[lang]}</span>}
                                     <span>{lang === 'es' ? 'Apúntate al próximo evento' : 'Register for the next event'}</span>
                                     <span className="block mt-0.5 font-sans text-[1.1875rem] font-bold line-clamp-1" suppressHydrationWarning>
                                         {fechaProximo}{lugarProximo ? ` – ${lugarProximo}` : ` – ${nombreDe(proximo, lang)}`}
