@@ -29,7 +29,12 @@ export type Evento = {
   sinDatosEstructurados?: boolean;
   // Línea bajo la tarjeta, solo en español (p. ej., «¿Quieres empezar ya?» del curso). Va fuera del enlace de la tarjeta
   extraEs?: { antes: string; enlace: string; despues: string; url: string };
+  // Distintivo destacado sobre el título (p. ej., «Edición especial de fiestas»), en Electric Blue como en las tarjetas de BlueDot
+  distintivo?: { es: string; en: string };
 };
+
+// Pastilla del distintivo: blanco sobre Electric Blue (8,87:1)
+export const claseDistintivo = 'inline-block rounded-md bg-terciarios-blue px-2 py-0.5 font-sans text-xs md:text-sm font-bold leading-tight text-white';
 
 // Los de Luma y los propios, por orden de fecha
 export const eventos: Evento[] = [...(eventosJson as Evento[]), ...eventosPropios]
@@ -292,6 +297,7 @@ const ProximosEventos: React.FC<{
                     />
                   )}
                   <span className="min-w-0 flex-1">
+                    {e.distintivo && <span className={`${claseDistintivo} mb-1`}>{e.distintivo[lang]}</span>}
                     <span className="block font-sans text-base md:text-lg font-bold leading-snug [overflow-wrap:anywhere]">{nombreDe(e, lang)}</span>
                     {foto?.ponente && (
                       <span className="block font-sans text-sm font-semibold text-principal-texto">{tx.con} {typeof foto.ponente === 'string' ? foto.ponente : foto.ponente[lang]}</span>

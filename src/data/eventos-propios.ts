@@ -14,6 +14,7 @@ export const eventosPropios: Evento[] = [
     id: 'evt-6a0vDrPSAM9IGNt',
     nombre: 'Spanish Speaking AI Safety Meet up',
     url: 'https://luma.com/oe5vhw21',
+    distintivo: { es: 'Edición especial de fiestas', en: 'Holiday special edition' },
     inicio: '2026-12-19T19:00:00+01:00',
     fin: '2026-12-19T20:00:00+01:00',
     zona: 'Europe/Madrid',
