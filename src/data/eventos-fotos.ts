@@ -5,6 +5,7 @@ import anaCastillo from '@assets/eventos/ana-castillo.webp';
 import osmaniHablando from '@assets/eventos/osmani-hablando.webp';
 import cursoVideollamada from '@assets/eventos/curso-videollamada.webp';
 import osmaniDani from '@assets/eventos/osmani-dani-agi-strategy.webp';
+import juanCadile from '@assets/eventos/juan-cadile.webp';
 
 // `ponente`: si se pone, sale «Con …» bajo el título.
 export type FotoEvento = { src: string; alt: { es: string; en: string }; ponente?: string | { es: string; en: string } };
@@ -26,6 +27,12 @@ export const fotosEventos: Record<string, FotoEvento> = {
     src: osmaniDani.src,
     alt: { es: 'Osmani Redondo y Dani Lupión.', en: 'Osmani Redondo and Dani Lupión.' },
     ponente: { es: 'Osmani Redondo y Dani Lupión', en: 'Osmani Redondo and Dani Lupión' },
+  },
+  // Spanish Speaking AI Safety Meet up, 19 dic 2026
+  'evt-6a0vDrPSAM9IGNt': {
+    src: juanCadile.src,
+    alt: { es: 'Juan Cadile, ponente del encuentro.', en: 'Juan Cadile, the speaker.' },
+    ponente: 'Juan Cadile',
   },
   'curso-estrategia-agi-2027-1': {
     src: cursoVideollamada.src,

@@ -9,6 +9,20 @@ import { empezarYaCurso } from '@data/cursoEstrategiaAgi';
 // - `visibleHasta`: hasta cuándo se anuncia (por defecto, hasta que termina). Para un curso, hasta que empieza.
 // - `sinDatosEstructurados`: no se publica como `Event` de schema.org (el curso ya tiene su `Course` en su página).
 export const eventosPropios: Evento[] = [
+  // Encuentro en español de diciembre (Juan Cadile): lo facilita Osmani, pero está en el calendario de BlueDot Impact
+  {
+    id: 'evt-6a0vDrPSAM9IGNt',
+    nombre: 'Spanish Speaking AI Safety Meet up',
+    url: 'https://luma.com/oe5vhw21',
+    inicio: '2026-12-19T19:00:00+01:00',
+    fin: '2026-12-19T20:00:00+01:00',
+    zona: 'Europe/Madrid',
+    modalidad: 'en-linea',
+    ciudad: null,
+    lugar: null,
+    direccion: null,
+    imagen: 'https://images.lumacdn.com/uploads/8p/69b1feb0-eaeb-44f0-bb33-1faf85163cb8.png',
+  },
   // Preguntas y respuestas del curso AGI Strategy: lo presentan Osmani y Dani, pero está en el calendario de BlueDot Impact
   {
     id: 'evt-ioU95fxGqRjA9gd',
