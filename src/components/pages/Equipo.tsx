@@ -16,6 +16,7 @@ interface EquipoProps {
 
 const direccion = miembrosEquipo.find((m) => m.grupo === 'direccion');
 const coordinacion = miembrosEquipo.filter((m) => m.grupo === 'coordinacion');
+const comunicacion = miembrosEquipo.filter((m) => m.grupo === 'comunicacion');
 const voluntariado = miembrosEquipo.filter((m) => m.grupo === 'voluntariado');
 const asesores = miembrosEquipo.filter((m) => m.grupo === 'asesores');
 
@@ -141,6 +142,18 @@ const Equipo: React.FC<EquipoProps> = ({ lang }) => {
               ))}
             </ul>
           </section>
+
+          {/* Comunicación: área con su propio bloque; solo aparece si hay alguien */}
+          {comunicacion.length > 0 && (
+            <section className="mt-16">
+              <h2 className={tituloGrupo}>{content.comunicacionTitle}</h2>
+              <ul className="grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-10">
+                {comunicacion.map((persona) => (
+                  <FichaPersona key={persona.nombre} persona={persona} lang={lang} />
+                ))}
+              </ul>
+            </section>
+          )}
 
           {/* Asesoría: personas que asesoran a iaS desde fuera del equipo; solo aparece si hay alguien */}
           {asesores.length > 0 && (
