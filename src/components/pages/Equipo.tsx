@@ -3,7 +3,7 @@ import Navbar from '@components/Navbar';
 import Footer from '@components/Footer';
 import JoinModal from '@components/JoinModal';
 import { translations } from '@locales/translations';
-import { equipoContent, miembrosEquipo, type MiembroEquipo } from '@data/equipo';
+import { equipoContent, miembrosEquipo, nombreVisible, type MiembroEquipo } from '@data/equipo';
 import { parseText } from '@utils/parseText';
 import { voluntariadoContent, rutaPuesto } from '@data/voluntariado';
 import { FaLinkedin, FaGlobe } from "react-icons/fa";
@@ -37,7 +37,7 @@ const FichaPersona: React.FC<{ persona: MiembroEquipo; lang: Language }> = ({ pe
       {persona.foto ? (
         <img
           src={persona.foto.src}
-          alt={persona.nombre}
+          alt={nombreVisible(persona, lang)}
           width={persona.foto.width}
           height={persona.foto.height}
           loading="lazy"
@@ -54,7 +54,7 @@ const FichaPersona: React.FC<{ persona: MiembroEquipo; lang: Language }> = ({ pe
     </div>
     <div className="mt-4 flex items-start justify-between gap-2">
       <h3 className="!font-sans !text-lg !font-bold !leading-snug text-secundarios-dark dark:text-white">
-        {persona.nombre}
+        {nombreVisible(persona, lang)}
       </h3>
       <div className="shrink-0 -mr-1 flex items-center">
         {persona.web && (
@@ -62,7 +62,7 @@ const FichaPersona: React.FC<{ persona: MiembroEquipo; lang: Language }> = ({ pe
             href={persona.web}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Web · ${persona.nombre}`}
+            aria-label={`Web · ${nombreVisible(persona, lang)}`}
             className="p-1 text-secundarios-dark/80 dark:text-secundarios-light/80 hover:text-principal dark:hover:text-principal transition-colors"
           >
             <FaGlobe className="w-5 h-5" />
@@ -73,7 +73,7 @@ const FichaPersona: React.FC<{ persona: MiembroEquipo; lang: Language }> = ({ pe
             href={persona.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`LinkedIn · ${persona.nombre}`}
+            aria-label={`LinkedIn · ${nombreVisible(persona, lang)}`}
             className="p-1 text-secundarios-dark/80 dark:text-secundarios-light/80 hover:text-principal dark:hover:text-principal transition-colors"
           >
             <FaLinkedin className="w-5 h-5" />

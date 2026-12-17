@@ -23,7 +23,7 @@ import drupalcampKeynote from '../../assets/madrid/drupalcamp-keynote.webp';
 import apartEpistemicsSprint from '../../assets/madrid/apart-epistemics-grupo.webp';
 import w4aisEncuentro from '../../assets/madrid/w4ais-encuentro.webp';
 import apartGlobalSouthJurado from '../../assets/madrid/apart-global-south-jurado.webp';
-import { miembrosEquipo } from '@data/equipo';
+import { miembrosEquipo, nombreVisible } from '@data/equipo';
 import {
   delegacionMadridContent,
   delegacionesSublinks,
@@ -482,7 +482,7 @@ const DelegacionMadrid: React.FC<DelegacionMadridProps> = ({ lang }) => {
                   {persona.foto ? (
                     <img
                       src={persona.foto.src}
-                      alt={persona.nombre}
+                      alt={nombreVisible(persona, lang)}
                       width={persona.foto.width}
                       height={persona.foto.height}
                       loading="lazy"
@@ -497,7 +497,7 @@ const DelegacionMadrid: React.FC<DelegacionMadridProps> = ({ lang }) => {
                     </span>
                   )}
                 </div>
-                <span className="mt-4 font-sans text-lg font-bold leading-snug text-secundarios-dark dark:text-white">{persona.nombre}</span>
+                <span className="mt-4 font-sans text-lg font-bold leading-snug text-secundarios-dark dark:text-white">{nombreVisible(persona, lang)}</span>
                 <span className="mt-1 font-sans text-sm leading-snug text-secundarios-dark/80 dark:text-secundarios-light/80">{persona.cargo[lang]}</span>
               </li>
             ))}

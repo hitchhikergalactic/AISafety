@@ -74,6 +74,8 @@ export type GrupoEquipo = 'direccion' | 'coordinacion' | 'comunicacion' | 'volun
 export interface MiembroEquipo {
   nombre: string;
   cargo: { es: string; en: string };
+  // Tratamiento delante del nombre, por idioma (Dra. / Dr.); el ancla y las iniciales salen solo del nombre
+  tratamiento?: { es: string; en: string };
   linkedin?: string;
   web?: string;
   foto?: ImageMetadata;
@@ -82,6 +84,10 @@ export interface MiembroEquipo {
   // Personas que trabajan en Madrid y salen en el equipo de la sede (/delegaciones/madrid), además de la dirección
   sede?: 'madrid';
 }
+
+// Nombre tal como se muestra: con su tratamiento, si lo tiene
+export const nombreVisible = (m: MiembroEquipo, lang: 'es' | 'en') =>
+  m.tratamiento ? `${m.tratamiento[lang]} ${m.nombre}` : m.nombre;
 
 export const miembrosEquipo: MiembroEquipo[] = [
   {
@@ -122,10 +128,12 @@ export const miembrosEquipo: MiembroEquipo[] = [
   },
   {
     nombre: 'Anna Kurasova',
-    cargo: { es: 'Relaciones con Universidades', en: 'University Relations' },
+    tratamiento: { es: 'Dra.', en: 'Dr.' },
+    cargo: { es: 'Responsable de Apoyo a Grupos Universitarios', en: 'University Group Support Lead' },
     linkedin: 'https://www.linkedin.com/in/dr-anna-kurasova/',
     foto: annaImg,
     grupo: 'coordinacion',
+    sede: 'madrid',
   },
   {
     nombre: 'Eduardo Mignot',
