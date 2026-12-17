@@ -136,7 +136,7 @@ export const miembrosEquipo: MiembroEquipo[] = [
   },
   {
     nombre: 'Mauricio Gutiérrez',
-    cargo: { es: 'Redacción y Edición de textos', en: 'Copywriting & Text Editing' },
+    cargo: { es: 'Edición de vídeo', en: 'Video Editing' },
     linkedin: 'https://www.linkedin.com/in/mauricio-gutierrez-audio/',
     grupo: 'comunicacion',
   },
