@@ -20,7 +20,7 @@ export const redContent = {
     mapTitle: 'El español en el mundo',
     // Párrafo de contexto bajo el mapa. Cada trozo con `href` es un enlace a la fuente
     context: [
-      { text: 'El mundo hispanohablante tiene peso propio en el debate internacional sobre la IA: una veintena de Estados con voto en la ONU, donde El Salvador copreside el Diálogo Global sobre la gobernanza de la IA.' },
+      { text: 'El mundo hispanohablante tiene peso propio en el debate internacional sobre la IA: una veintena de Estados con voto en la ONU, donde se celebra el Diálogo Global sobre la gobernanza de la IA.' },
     ],
     peopleLabel: 'Personas',
     orgsLabel: 'Organizaciones',
@@ -59,7 +59,7 @@ export const redContent = {
     canonical: 'https://aisafety.es/en/network',
     mapTitle: 'Spanish in the world',
     context: [
-      { text: 'The Spanish-speaking world carries its own weight in the international AI debate: some twenty states with a vote at the UN, where El Salvador co-chairs the Global Dialogue on AI Governance.' },
+      { text: 'The Spanish-speaking world carries its own weight in the international AI debate: some twenty states with a vote at the UN, where the Global Dialogue on AI Governance takes place.' },
     ],
     peopleLabel: 'People',
     orgsLabel: 'Organizations',
