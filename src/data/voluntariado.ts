@@ -13,10 +13,8 @@ export const rutaPuesto = (id: string, lang: 'es' | 'en') =>
 
 // Anclas que tuvo la página antes de que cada puesto tuviera la suya; /vacantes#<ancla> redirige a la página del puesto.
 export const anclasAntiguas: Record<string, string> = {
-  redes: 'redes-sociales',
   diseno: 'diseno-grafico',
   redias: 'comunidades',
-  'redes-sociales': 'redes-sociales',
   'diseno-grafico': 'diseno-grafico',
   comunidades: 'comunidades',
 };
@@ -44,7 +42,6 @@ const L = {
   eduardo: '/equipo#eduardo-mignot',
   franca: '/equipo#franca-velasco',
   arantxa: '/equipo#arantxa-amezua',
-  redes: '/vacantes/redes-sociales',
   diseno: '/vacantes/diseno-grafico',
 };
 
@@ -96,7 +93,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
   es: {
     metaTitle: 'Vacantes | Seguridad de la IA España',
     metaDescription:
-      'Vacantes de voluntariado en iaS: edición de vídeo corto, diseño gráfico y REDiaS. Un único formulario y respuesta en un máximo de 7 días hábiles.',
+      'Vacantes de voluntariado en iaS: diseño gráfico y REDiaS. Un único formulario y respuesta en un máximo de 7 días hábiles.',
     imageAlt: 'Personas de iaS en un encuentro en Madrid',
     titulo: 'iaS busca voluntariado',
     bajada:
@@ -142,38 +139,6 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
     bandaTexto: 'Apúntate igualmente: en el formulario, elige «Ninguno en concreto» y cuéntanos qué te gustaría aportar.',
     puestos: [
       {
-        id: 'redes-sociales',
-        opcionFormulario: 'Editor/a de vídeo corto',
-        titulo: 'Editor/a de vídeo corto',
-        dedicacion: 'De 2 a 4 horas a la semana, en remoto',
-        responde: `Depende de [Eduardo (Comunicación)](${L.eduardo})`,
-        descripcion: `Editar y publicar vídeos cortos que documenten lo que hace iaS y cuenten en español los riesgos más graves de la IA, en [Instagram Reels](${L.instagram}), [YouTube Shorts](${L.youtube}), [LinkedIn](${L.linkedin}) y [Substack](${L.substack}).`,
-        tareas: [
-          `Recortar los [seminarios](${L.seminarios}) grabados del [canal de YouTube de iaS](${L.youtube}) en varios clips cortos con las ideas más potentes.`,
-          `Editar el material de los eventos que te envíe el equipo en vídeos cortos verticales ([Instagram Reels](${L.instagram}), [YouTube Shorts](${L.youtube})) con buen gancho, ritmo, subtítulos en español y sonido adaptados al estilo de cada red.`,
-          `Adaptar y reutilizar cada vídeo para [Instagram](${L.instagram}), [YouTube](${L.youtube}), [LinkedIn](${L.linkedin}) y [Substack](${L.substack}).`,
-          `Mantener en Google Drive una biblioteca ordenada y etiquetada con el material en bruto y los vídeos finales para el equipo de [Comunicación](${L.eduardo}).`,
-          `Incorporar las indicaciones de [Comunicación](${L.eduardo}) sobre estilo visual, narrativa y selección.`,
-          `Asistir a las reuniones del equipo de [Comunicación](${L.eduardo}).`,
-        ],
-        perfil: [
-          { etiqueta: 'Campo', texto: 'abierto. Ayuda venir de edición de vídeo, producción audiovisual, medios o artes visuales.' },
-          { etiqueta: 'Nivel', texto: 'no importa; pesan más el portafolio y la técnica que los títulos.' },
-          {
-            etiqueta: 'Experiencia',
-            texto:
-              'experiencia previa editando vídeo, idealmente formato corto. Manejo de Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro, CapCut o equivalentes. Español nativo o casi nativo: todo el contenido es en español. Se valora mucho un portafolio o reel.',
-          },
-          {
-            etiqueta: 'Habilidades',
-            texto:
-              'buen ojo para el ritmo y el montaje; intuición para lo que engancha en redes; saber elegir los mejores momentos de grabaciones largas; y cumplir los plazos de posproducción.',
-          },
-        ],
-        conQuien: `[Comunicación (Eduardo)](${L.eduardo}), edición de vídeos largos de [YouTube](${L.youtube}) (Mauricio), [diseño gráfico](${L.diseno}) y equipo de [seminarios](${L.seminarios}).`,
-        comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige «Editor/a de vídeo corto».`,
-      },
-      {
         id: 'diseno-grafico',
         // La opción del formulario sigue siendo «Diseñadora gráfica» hasta que se renombre en Airtable
         opcionFormulario: 'Diseñadora gráfica',
@@ -204,7 +169,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
               'criterio visual, saber hacer plantillas que otras personas del equipo puedan usar, cumplir plazos y explicar decisiones de diseño a quien no es diseñador.',
           },
         ],
-        conQuien: `[Eduardo (Comunicación)](${L.eduardo}), la persona de [edición de vídeo corto](${L.redes}), Mauricio (vídeo largo) y el equipo de web.`,
+        conQuien: `[Eduardo (Comunicación)](${L.eduardo}), Mauricio (vídeo largo) y el equipo de web.`,
         comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige la opción de diseño gráfico. Pon el enlace a tu portafolio en «LinkedIn o CV».`,
       },
       {
@@ -244,7 +209,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
   en: {
     metaTitle: 'Open positions | AI safety Spain',
     metaDescription:
-      'Open volunteer roles at iaS: short-form video editing, graphic design and REDiaS. One form for every role and a reply within 7 working days.',
+      'Open volunteer roles at iaS: graphic design and REDiaS. One form for every role and a reply within 7 working days.',
     imageAlt: 'iaS members at a gathering in Madrid',
     titulo: 'iaS is looking for volunteers',
     bajada: 'There are {n} open roles right now. We review applications as they arrive, so you can apply whenever you like.',
@@ -289,38 +254,6 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
     bandaTexto: 'Apply anyway: on the form, choose «Ninguno en concreto» (none in particular) and tell us what you would like to contribute.',
     puestos: [
       {
-        id: 'redes-sociales',
-        opcionFormulario: 'Editor/a de vídeo corto',
-        titulo: 'Short-form video editor',
-        dedicacion: '2 to 4 hours a week, remote',
-        responde: `Reports to [Eduardo (Communications)](${L.eduardo})`,
-        descripcion: `Edit and publish short videos that document what iaS does and explain the most serious risks of AI in Spanish, on [Instagram Reels](${L.instagram}), [YouTube Shorts](${L.youtube}), [LinkedIn](${L.linkedin}) and [Substack](${L.substack}).`,
-        tareas: [
-          `Cut the recorded [seminars](${L.seminarios}) on the [iaS YouTube channel](${L.youtube}) into several short clips with the strongest ideas.`,
-          `Edit event footage sent by the team into short vertical videos ([Instagram Reels](${L.instagram}), [YouTube Shorts](${L.youtube})) with a strong hook, pace, Spanish subtitles and sound adapted to each network's style.`,
-          `Adapt and repurpose each video for [Instagram](${L.instagram}), [YouTube](${L.youtube}), [LinkedIn](${L.linkedin}) and [Substack](${L.substack}).`,
-          `Keep an organised, tagged library in Google Drive with the raw footage and final videos for the [Communications](${L.eduardo}) team.`,
-          `Take on board [Communications](${L.eduardo})' guidance on visual style, storytelling and selection.`,
-          `Attend the [Communications](${L.eduardo}) team meetings.`,
-        ],
-        perfil: [
-          { etiqueta: 'Field', texto: 'open. A background in video editing, audiovisual production, media or visual arts helps.' },
-          { etiqueta: 'Level', texto: "doesn't matter; your portfolio and technique count for more than degrees." },
-          {
-            etiqueta: 'Experience',
-            texto:
-              'previous video editing experience, ideally short-form. Working knowledge of Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro, CapCut or similar. Native or near-native Spanish: all content is in Spanish. A portfolio or reel counts for a lot.',
-          },
-          {
-            etiqueta: 'Skills',
-            texto:
-              'a good eye for pace and editing; a feel for what hooks people on social media; picking the best moments from long recordings; and meeting post-production deadlines.',
-          },
-        ],
-        conQuien: `[Communications (Eduardo)](${L.eduardo}), long-form [YouTube](${L.youtube}) video editing (Mauricio), [graphic design](${L.diseno}) and the [seminars](${L.seminarios}) team.`,
-        comoApuntarte: `on the [form](${L.formulario}), under «¿A qué puesto te apuntas?», choose «Editor/a de vídeo corto».`,
-      },
-      {
         id: 'diseno-grafico',
         opcionFormulario: 'Diseñadora gráfica',
         titulo: 'Graphic designer',
@@ -350,7 +283,7 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
               'a good eye, making templates that other team members can use, meeting deadlines and explaining design decisions to non-designers.',
           },
         ],
-        conQuien: `[Eduardo (Communications)](${L.eduardo}), the [short-form video editor](${L.redes}), Mauricio (long-form video) and the web team.`,
+        conQuien: `[Eduardo (Communications)](${L.eduardo}), Mauricio (long-form video) and the web team.`,
         comoApuntarte: `on the [form](${L.formulario}), under «¿A qué puesto te apuntas?», choose the graphic design option. Put the link to your portfolio under «LinkedIn o CV».`,
       },
       {
@@ -387,4 +320,78 @@ export const voluntariadoContent: Record<'es' | 'en', VoluntariadoContent> = {
       },
     ],
   },
+};
+
+// Puesto retirado de momento (17-12-2026): «Editor/a de vídeo corto». Para volver a publicarlo, mover cada bloque a
+// voluntariadoContent.es.puestos y voluntariadoContent.en.puestos (el primero de la lista), volver a enlazarlo desde
+// «Con quién trabajarías» de Diseño gráfico y en la metaDescription, y quitar la redirección de /vacantes/redes-sociales en vercel.json.
+export const puestosEnPausa: Record<'es' | 'en', Puesto[]> = {
+  es: [
+      {
+        id: 'redes-sociales',
+        opcionFormulario: 'Editor/a de vídeo corto',
+        titulo: 'Editor/a de vídeo corto',
+        dedicacion: 'De 2 a 4 horas a la semana, en remoto',
+        responde: `Depende de [Eduardo (Comunicación)](${L.eduardo})`,
+        descripcion: `Editar y publicar vídeos cortos que documenten lo que hace iaS y cuenten en español los riesgos más graves de la IA, en [Instagram Reels](${L.instagram}), [YouTube Shorts](${L.youtube}), [LinkedIn](${L.linkedin}) y [Substack](${L.substack}).`,
+        tareas: [
+          `Recortar los [seminarios](${L.seminarios}) grabados del [canal de YouTube de iaS](${L.youtube}) en varios clips cortos con las ideas más potentes.`,
+          `Editar el material de los eventos que te envíe el equipo en vídeos cortos verticales ([Instagram Reels](${L.instagram}), [YouTube Shorts](${L.youtube})) con buen gancho, ritmo, subtítulos en español y sonido adaptados al estilo de cada red.`,
+          `Adaptar y reutilizar cada vídeo para [Instagram](${L.instagram}), [YouTube](${L.youtube}), [LinkedIn](${L.linkedin}) y [Substack](${L.substack}).`,
+          `Mantener en Google Drive una biblioteca ordenada y etiquetada con el material en bruto y los vídeos finales para el equipo de [Comunicación](${L.eduardo}).`,
+          `Incorporar las indicaciones de [Comunicación](${L.eduardo}) sobre estilo visual, narrativa y selección.`,
+          `Asistir a las reuniones del equipo de [Comunicación](${L.eduardo}).`,
+        ],
+        perfil: [
+          { etiqueta: 'Campo', texto: 'abierto. Ayuda venir de edición de vídeo, producción audiovisual, medios o artes visuales.' },
+          { etiqueta: 'Nivel', texto: 'no importa; pesan más el portafolio y la técnica que los títulos.' },
+          {
+            etiqueta: 'Experiencia',
+            texto:
+              'experiencia previa editando vídeo, idealmente formato corto. Manejo de Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro, CapCut o equivalentes. Español nativo o casi nativo: todo el contenido es en español. Se valora mucho un portafolio o reel.',
+          },
+          {
+            etiqueta: 'Habilidades',
+            texto:
+              'buen ojo para el ritmo y el montaje; intuición para lo que engancha en redes; saber elegir los mejores momentos de grabaciones largas; y cumplir los plazos de posproducción.',
+          },
+        ],
+        conQuien: `[Comunicación (Eduardo)](${L.eduardo}), edición de vídeos largos de [YouTube](${L.youtube}) (Mauricio), [diseño gráfico](${L.diseno}) y equipo de [seminarios](${L.seminarios}).`,
+        comoApuntarte: `en el [formulario](${L.formulario}), en «¿A qué puesto te apuntas?», elige «Editor/a de vídeo corto».`,
+      },
+  ],
+  en: [
+      {
+        id: 'redes-sociales',
+        opcionFormulario: 'Editor/a de vídeo corto',
+        titulo: 'Short-form video editor',
+        dedicacion: '2 to 4 hours a week, remote',
+        responde: `Reports to [Eduardo (Communications)](${L.eduardo})`,
+        descripcion: `Edit and publish short videos that document what iaS does and explain the most serious risks of AI in Spanish, on [Instagram Reels](${L.instagram}), [YouTube Shorts](${L.youtube}), [LinkedIn](${L.linkedin}) and [Substack](${L.substack}).`,
+        tareas: [
+          `Cut the recorded [seminars](${L.seminarios}) on the [iaS YouTube channel](${L.youtube}) into several short clips with the strongest ideas.`,
+          `Edit event footage sent by the team into short vertical videos ([Instagram Reels](${L.instagram}), [YouTube Shorts](${L.youtube})) with a strong hook, pace, Spanish subtitles and sound adapted to each network's style.`,
+          `Adapt and repurpose each video for [Instagram](${L.instagram}), [YouTube](${L.youtube}), [LinkedIn](${L.linkedin}) and [Substack](${L.substack}).`,
+          `Keep an organised, tagged library in Google Drive with the raw footage and final videos for the [Communications](${L.eduardo}) team.`,
+          `Take on board [Communications](${L.eduardo})' guidance on visual style, storytelling and selection.`,
+          `Attend the [Communications](${L.eduardo}) team meetings.`,
+        ],
+        perfil: [
+          { etiqueta: 'Field', texto: 'open. A background in video editing, audiovisual production, media or visual arts helps.' },
+          { etiqueta: 'Level', texto: "doesn't matter; your portfolio and technique count for more than degrees." },
+          {
+            etiqueta: 'Experience',
+            texto:
+              'previous video editing experience, ideally short-form. Working knowledge of Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro, CapCut or similar. Native or near-native Spanish: all content is in Spanish. A portfolio or reel counts for a lot.',
+          },
+          {
+            etiqueta: 'Skills',
+            texto:
+              'a good eye for pace and editing; a feel for what hooks people on social media; picking the best moments from long recordings; and meeting post-production deadlines.',
+          },
+        ],
+        conQuien: `[Communications (Eduardo)](${L.eduardo}), long-form [YouTube](${L.youtube}) video editing (Mauricio), [graphic design](${L.diseno}) and the [seminars](${L.seminarios}) team.`,
+        comoApuntarte: `on the [form](${L.formulario}), under «¿A qué puesto te apuntas?», choose «Editor/a de vídeo corto».`,
+      },
+  ],
 };

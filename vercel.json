@@ -84,6 +84,16 @@
       "permanent": true
     },
     {
+      "source": "/vacantes/redes-sociales",
+      "destination": "/vacantes",
+      "permanent": false
+    },
+    {
+      "source": "/en/open-positions/redes-sociales",
+      "destination": "/en/open-positions",
+      "permanent": false
+    },
+    {
       "source": "/voluntariado",
       "destination": "/vacantes",
       "permanent": true
