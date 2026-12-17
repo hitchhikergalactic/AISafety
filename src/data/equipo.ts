@@ -7,6 +7,7 @@ import eduardoImg from '@assets/equipo/eduardo-mignot.webp';
 import jessImg from '@assets/equipo/jess-bergs.webp';
 import silviaImg from '@assets/equipo/silvia-santano.webp';
 import annaImg from '@assets/equipo/anna-kurasova.webp';
+import mauricioImg from '@assets/equipo/mauricio-gutierrez.webp';
 
 export interface EquipoContent {
   es: {
@@ -154,6 +155,7 @@ export const miembrosEquipo: MiembroEquipo[] = [
     nombre: 'Mauricio Gutiérrez',
     cargo: { es: 'Edición de vídeo', en: 'Video Editing' },
     linkedin: 'https://www.linkedin.com/in/mauricio-gutierrez-audio/',
+    foto: mauricioImg,
     grupo: 'comunicacion',
   },
   // Cargo con sus palabras exactas (titular de LinkedIn), igual en los dos idiomas
