@@ -217,7 +217,7 @@ export default function Home({ lang, generado = 0 }: HomeProps) {
                                 {vacantes.todasLasVacantes} <ArrowRight size={20} aria-hidden="true" />
                             </a>
                         </div>
-                        <ul className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4 list-none !p-0 !m-0">
+                        <ul className={`grid grid-cols-1 ${vacantes.puestos.length === 2 ? 'md:grid-cols-2' : 'md:grid-cols-3'} gap-3 md:gap-4 list-none !p-0 !m-0`}>
                             {vacantes.puestos.map((p) => (
                                 <li key={p.id} className="!m-0 flex">
                                     <a href={rutaPuesto(p.id, lang)} className="group flex flex-col justify-between gap-4 md:gap-6 w-full h-full p-5 md:p-6 text-left no-underline rounded-anthro bg-white dark:bg-secundarios-dark text-secundarios-dark dark:text-secundarios-light hover:-translate-y-0.5 hover:shadow-lg transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-principal">
