@@ -6,58 +6,65 @@ canonical: https://aisafety.es/en/theory-of-change
 
 ## The problem
 
-The labs developing the most advanced AI are in the United States, the United Kingdom and China, and almost everything known about its most serious risks is studied and debated in English: of the major international reports, only the summary exists in Spanish. Meanwhile, the Spanish-speaking world is making decisions that will last for years, such as the application of the European Union's AI regulation or the positions for the UN Global Dialogue in May 2027, and those preparing them can barely find that knowledge in their own language.
+The most serious risks of advanced AI are researched and debated almost entirely in English and in a handful of countries, and there may be very little time left. Meanwhile, Spain and the Spanish-speaking world are making decisions that will last for years: the application of the European Union's AI regulation, the Spanish AI law, which the new Government will have to reintroduce because it lapsed when Parliament was dissolved, and their positions for the UN Global Dialogue, to be held on 3 and 4 May 2027 in New York. Language is the first barrier, but not the only one: there is also a shortage of people trained in these risks, of spaces to debate them rigorously and of channels that bring that knowledge to those preparing the decisions.
 
 ---
 
-## Why Spain and the Spanish-speaking world
+## Why now and why Spain
 
-650 million people speak Spanish, [44.9 million of them in the United States](https://usafacts.org/explainers/how-many-people-speak-a-language-other-than-english-at-home/language/spanish "USAFacts"), where the most advanced labs are, and almost none of them can find, in their own language and with rigor, what is known about the most serious risks of advanced AI. And the Spanish-speaking world has a vote where the rules are set: Spain in the European Union, which already has an AI regulation, and some twenty states at the UN, where El Salvador co-chairs the Global Dialogue.
+Spain signed A Call for Control of Frontier AI Models in September 2026, and on 15 December it endorsed the Call before the UN General Assembly together with 35 other countries. A new Government takes office in early 2027 and will set its AI agenda. Through its place in the European Union and the Ibero-American Conference, Spain can bring more countries in the region on board: Costa Rica, Peru and Uruguay already endorse the Call; Mexico, Brazil, Argentina, Colombia and Chile do not yet.
 
 <figure class="foto-doc">
 <img src="/asamblea-general-onu.webp" alt="The United Nations General Assembly Hall in New York, with delegations in their seats" width="1600" height="900" loading="lazy" decoding="async">
 <figcaption>United Nations General Assembly, New York. Photo: <a href="https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg">Basil D Soufi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.en">CC BY-SA 3.0</a>.</figcaption>
 </figure>
 
-For those decisions to take the most serious risks into account, the public and decision-makers need to know about them in their own language and in time. That is the gap iaS fills.
-
 ---
 
 ## What we do
 
-We work along three paths that do not depend on one another:
+We work along four lines that feed into one another: open knowledge provides the raw material, training prepares the people who use it, advocacy brings it to decision-makers and the network extends it to the rest of the Spanish-speaking world. Until March 2027 our priority is advocacy, and the other three lines work towards it.
 
-1. **Open knowledge.** We translate reference research on the risks of advanced AI, with human review, and publish it openly in our [Open access library](/en/biblioteca-papers).
-2. **Information, training and debate.** We publish our weekly newsletter, Semana iaS, organize events, refer people to courses in Spanish and work with universities, the press and our network in Buenos Aires, Mexico and Colombia.
-3. **Advocacy.** We bring that knowledge to decision-makers in Spain and across the Spanish-speaking world: the Spanish Government, the Spanish Parliament and positions in the European Union and at the UN. And we call for the development of the most advanced AI to slow down until it can be shown to be safe.
+1. **Open knowledge.** We translate reference research, with human review, and publish it openly in our [Open access library](/en/biblioteca-papers), so that civil servants, parliamentary advisers, researchers and journalists can work with it in their own language and decide with information, not just summaries. We are also preparing a rapid-response kit in Spanish: when there is news about the automation of AI research, journalists and advisers will have the explanation, the terms and who to call within hours.
+2. **Training and debate.** Through our Semana iaS newsletter, events and courses in Spanish, we train those who want to work on these risks or who already prepare decisions on AI. We open spaces to debate the future with elected representatives and senior civil servants, so that Spain has people able to work on the country's challenges without depending on what comes from abroad. If we secure funding, we will add a programme for the public sector. Our network provides translators and speakers, and shows that there is public interest.
+3. **Advocacy.** We bring our own studies and experts from our network to AESIA (the Spanish AI supervisory agency), the Ministry for Digital Transformation, the Spanish Parliament and those preparing Spain's positions in the European Union and at the UN. We ask the new Government for four things: to keep Spain's endorsement of the Call; to defend mandatory pre-deployment testing and independent evaluation of frontier models in the European Union; to bring its own position to the Global Dialogue, and to support at the UN a slower pace that can be verified. We also ask the Government to have proposals ready for the next serious warning, so that it can act without waiting. We give the same message to every party.
+4. **Spanish-speaking network.** With the groups we work closely with in Buenos Aires, Mexico, Colombia, Peru and Chile, we share a library, speakers and training. By April 2027 we are preparing a joint study on Spanish-speaking positions for the Global Dialogue, so that it arrives before governments set theirs.
+
+---
+
+## Our position
+
+We call for the development of the most advanced AI to be halted until it can be shown to be safe, and we support verifiable steps towards that, starting with what A Call for Control of Frontier AI Models asks for.
 
 ---
 
 ## The change we seek
 
-- Today, with our volunteer team, we inform every week through Semana iaS, organize events, and translate and publish openly.
-- With funding, we scale it up: getting what is known about the most serious risks into Spanish in days, not months, for Spain, Latin America and the 44.9 million Spanish speakers in the United States, and calling for the development of the most advanced AI to slow down until it can be shown to be safe.
-- Before the end of 2027, millions of Spanish speakers know about these risks and that public pressure reaches decision-makers in the United States, the European Union and the UN.
-- In the long term, we help reduce the risk of advanced AI causing a catastrophe. Our share of that global outcome cannot be measured, but every step towards it can.
+We focus on three risks: loss of control over AI systems, their use to cause harm, for example in biology, and their use to concentrate power. Knowledge changes something when it reaches the person preparing a decision in time, in their language and with a concrete request; that is why every line ends in advocacy: an adviser who has read the kit and receives the briefing can take one of our four requests to their group.
+
+- **Until March 2027:** a monthly briefing to every parliamentary group, the rapid-response kit published and a report in English on what has and has not worked on the path of Spain and Ibero-America.
+- **In 2027:** reference knowledge exists in Spanish and is used by those preparing decisions; the new Government keeps its endorsement of the Call and brings to the Global Dialogue a position in favour of controlling frontier models, and at least one Spanish or Latin American institution incorporates the most serious risks into a decision or a position.
+- **Between 2028 and 2030, if there is more time than we fear:** the Spanish administration has its own people able to assess these risks, and Spain and several Spanish-speaking countries defend informed positions in the European Union and at the UN.
+- **In the long term:** we help reduce the risk of advanced AI causing a catastrophe. Our share of that outcome cannot be measured, but every intermediate step can.
+
+Without iaS, that knowledge would keep arriving late, summarised or badly translated, and Spanish-speaking positions would be set without it.
 
 ---
 
-## Why we believe it works
+## What we know and what we have to prove
 
-There is demand: 18 AI safety events in Spanish since March 2026, 611 people registered from more than 20 countries, 70 people at our first in-person event, a rating of 4.6 out of 5, and one in three attendees coming back. It has to be done well, because machine translation helps but still fails on specialist terminology. And the time is now: decisions on advanced AI are being made in these months, in the European Union and at the UN.
+We know there is demand: 18 events in Spanish since March 2026, 611 people registered from more than 20 countries, a rating of 4.6 out of 5 and one in three attendees coming back.
 
----
+There are also signs that the path exists. Spain has signed the Call and endorsed it at the UN, so we are not trying to convince a hostile Government, but to have the new one keep and build on what has already been signed; and the forums where decisions are made have dates, such as the UN Global Dialogue on 3 and 4 May 2027.
 
-## What has to be true
+What we have not yet shown is that this knowledge changes decisions. We will measure it through:
 
-This theory rests on four assumptions that we test rather than take for granted:
+- how often our material appears in institutional documents;
+- meetings with decision-makers;
+- people from our network who move into roles where decisions on AI are made;
+- use of the library by the public administration.
 
-1. **That language is a real barrier.** People preparing decisions in the Spanish-speaking world stop using knowledge about the most serious risks when it only exists in English, and it is not just a matter of preference.
-2. **That informing works.** When the public and decision-makers know about the most serious risks, they take them into account in public debate, at the ballot box and in positions at the European Union and the UN.
-3. **That safeguards reduce risk.** Safety requirements in Spain and the European Union make the development of advanced AI safer, rather than pushing it to countries with fewer requirements.
-4. **That there is still time.** Paul Christiano, who led AI safety at the US government's AI Safety Institute, thinks there is a real chance that within a year there will be AI systems much better than humans at almost everything. If so, what matters is informing people now and slowing down while we still can, and that is why it is our priority.
-
-If any of them proves false, we will change course and say so in our public review.
+This theory rests on assumptions that we test rather than take for granted: that language is a real barrier, that informing works, that safety requirements reduce risk rather than pushing development to countries with fewer requirements, and that there is still time. If any of them proves false, we will change course. We will carry out an internal review in March and report on it publicly in October 2027.
 
 ---
 
@@ -65,8 +72,9 @@ If any of them proves false, we will change course and say so in our public revi
 
 - **February 2026.** iaS is founded, driven by a volunteer team.
 - **February–September 2026.** 13 events with speakers from Spain, Argentina, Colombia and Mexico, and a first in-person event with 70 attendees alongside BlueDot Impact in Madrid.
-- **March 2027.** Our website with all the material openly available, and our first study.
-- **May 2027.** A study on Spanish-speaking positions for the UN Global Dialogue.
+- **January 2027.** First briefing to every parliamentary group.
+- **March 2027.** Our website with all the material openly available, the rapid-response kit and our first study: a report in English on what has and has not worked on the path of Spain and Ibero-America.
+- **April 2027.** A study on Spanish-speaking positions for the UN Global Dialogue.
 - **October 2027.** Our first public review of what we have achieved.
 - **Before the end of 2027.** These risks are known in Spanish and inform the decisions of at least one institution.
 

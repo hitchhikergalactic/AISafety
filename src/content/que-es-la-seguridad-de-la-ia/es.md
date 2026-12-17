@@ -78,7 +78,7 @@ No hace falta que suscribas lo que pide. Muchos investigadores serios creen que 
 
 Casi todo lo que se sabe sobre estos riesgos se estudia y se debate en inglés, y de los grandes informes internacionales solo existe en español el resumen. Mientras tanto, en el mundo hispanohablante se toman decisiones que durarán años. Entre ellas, la aplicación del reglamento de IA de la Unión Europea y las posiciones ante el Diálogo Global de la ONU de mayo de 2027.
 
-El mundo hispanohablante no desarrolla los modelos más avanzados, pero tiene voto allí donde se fijan las reglas: España en la Unión Europea, y una veintena de Estados en la ONU, donde El Salvador copreside el Diálogo Global.
+El mundo hispanohablante no desarrolla los modelos más avanzados, pero tiene voto allí donde se fijan las reglas: España en la Unión Europea, y una veintena de Estados en la ONU, donde se celebra el Diálogo Global sobre la gobernanza de la IA.
 
 Para que esas decisiones tengan en cuenta los riesgos de esta página, el público y quienes deciden tienen que conocerlos en su lengua y a tiempo, y hacen falta personas formadas para evaluarlos. Ese es el trabajo de iaS, como contamos en nuestra [Teoría del Cambio](/teoria-del-cambio).
 
