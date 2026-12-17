@@ -40,9 +40,9 @@ We call for the development of the most advanced AI to be halted until it can be
 
 ## The change we seek
 
-We focus on three risks: loss of control over AI systems, their use to cause harm, for example in biology, and their use to concentrate power. Knowledge changes something when it reaches the person preparing a decision in time, in their language and with a concrete request; that is why every line ends in advocacy: an adviser who has read the kit and receives our briefing note can take one of our four requests to their group.
+We focus on three risks: loss of control over AI systems, their use to cause harm, for example in biology, and their use to concentrate power. Knowledge changes something when it reaches the person preparing a decision in time, in their language and with a concrete request; that is why every line ends in advocacy: an adviser who has read the kit and receives the briefing can take one of our four requests to their group.
 
-- **Until March 2027:** a monthly briefing note to every parliamentary group, the rapid-response kit published and a report in English on what has and has not worked on the path of Spain and Ibero-America.
+- **Until March 2027:** a monthly briefing to every parliamentary group, the rapid-response kit published and a report in English on what has and has not worked on the path of Spain and Ibero-America.
 - **In 2027:** reference knowledge exists in Spanish and is used by those preparing decisions; the new Government keeps its endorsement of the Call and brings to the Global Dialogue a position in favour of controlling frontier models, and at least one Spanish or Latin American institution incorporates the most serious risks into a decision or a position.
 - **Between 2028 and 2030, if there is more time than we fear:** the Spanish administration has its own people able to assess these risks, and Spain and several Spanish-speaking countries defend informed positions in the European Union and at the UN.
 - **In the long term:** we help reduce the risk of advanced AI causing a catastrophe. Our share of that outcome cannot be measured, but every intermediate step can.
@@ -72,7 +72,7 @@ This theory rests on assumptions that we test rather than take for granted: that
 
 - **February 2026.** iaS is founded, driven by a volunteer team.
 - **February–September 2026.** 13 events with speakers from Spain, Argentina, Colombia and Mexico, and a first in-person event with 70 attendees alongside BlueDot Impact in Madrid.
-- **January 2027.** First briefing note to every parliamentary group.
+- **January 2027.** First briefing to every parliamentary group.
 - **March 2027.** Our website with all the material openly available, the rapid-response kit and our first study: a report in English on what has and has not worked on the path of Spain and Ibero-America.
 - **April 2027.** A study on Spanish-speaking positions for the UN Global Dialogue.
 - **October 2027.** Our first public review of what we have achieved.

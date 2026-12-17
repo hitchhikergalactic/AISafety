@@ -40,9 +40,9 @@ Pedimos que se frene el desarrollo de la IA más avanzada hasta que se pueda dem
 
 ## El cambio que buscamos
 
-Hablamos de tres riesgos: la pérdida de control sobre sistemas de IA, su uso para dañar, por ejemplo en biología, y su uso para concentrar el poder. El conocimiento cambia algo cuando llega a tiempo a quien prepara una decisión, en su idioma y con una petición concreta; por eso cada línea termina en la incidencia: un asesor que ha leído el kit y recibe nuestra nota informativa puede llevar a su grupo una de nuestras cuatro peticiones.
+Hablamos de tres riesgos: la pérdida de control sobre sistemas de IA, su uso para dañar, por ejemplo en biología, y su uso para concentrar el poder. El conocimiento cambia algo cuando llega a tiempo a quien prepara una decisión, en su idioma y con una petición concreta; por eso cada línea termina en la incidencia: un asesor que ha leído el kit y recibe el briefing puede llevar a su grupo una de nuestras cuatro peticiones.
 
-- **Hasta marzo de 2027:** nota informativa mensual a todos los grupos parlamentarios, kit de respuesta rápida publicado e informe en inglés sobre lo que ha funcionado y lo que no en la vía de España e Iberoamérica.
+- **Hasta marzo de 2027:** briefing mensual a todos los grupos parlamentarios, kit de respuesta rápida publicado e informe en inglés sobre lo que ha funcionado y lo que no en la vía de España e Iberoamérica.
 - **En 2027:** el conocimiento de referencia existe en español y lo usan quienes preparan las decisiones; el nuevo Gobierno mantiene la adhesión al Llamamiento y lleva al Diálogo Global una posición a favor del control de los modelos de frontera, y al menos una institución española o latinoamericana incorpora los riesgos graves en una decisión o en una posición.
 - **Entre 2028 y 2030, si hay más tiempo del que tememos:** la administración española cuenta con personas propias capaces de evaluar estos riesgos, y España y varios países hispanohablantes defienden posiciones informadas en la Unión Europea y en la ONU.
 - **A largo plazo:** contribuimos a reducir el riesgo de que la IA avanzada provoque una catástrofe. Nuestra parte de ese resultado no se puede medir, pero cada paso intermedio sí.
@@ -72,7 +72,7 @@ Esta teoría se apoya en supuestos que ponemos a prueba, no que damos por hechos
 
 - **Febrero de 2026.** Nace iaS, impulsada por un equipo voluntario.
 - **Febrero-septiembre de 2026.** 13 encuentros con ponentes de España, Argentina, Colombia y México, y un primer encuentro presencial con 70 asistentes junto a BlueDot Impact en Madrid.
-- **Enero de 2027.** Primera nota informativa a todos los grupos parlamentarios.
+- **Enero de 2027.** Primer briefing a todos los grupos parlamentarios.
 - **Marzo de 2027.** Nuestra web con todo el material en abierto, el kit de respuesta rápida y nuestro primer estudio: un informe en inglés sobre lo que ha funcionado y lo que no en la vía de España e Iberoamérica.
 - **Abril de 2027.** Estudio sobre las posiciones hispanohablantes ante el Diálogo Global de la ONU.
 - **Octubre de 2027.** Primer balance público de lo conseguido.
