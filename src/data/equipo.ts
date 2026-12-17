@@ -6,12 +6,14 @@ import francaImg from '@assets/equipo/franca-velasco.webp';
 import eduardoImg from '@assets/equipo/eduardo-mignot.webp';
 import jessImg from '@assets/equipo/jess-bergs.webp';
 import silviaImg from '@assets/equipo/silvia-santano.webp';
+import annaImg from '@assets/equipo/anna-kurasova.webp';
 
 export interface EquipoContent {
   es: {
     heroTitle: string;
     heroSubtitle: string;
     coordinacionTitle: string;
+    comunicacionTitle: string;
     governance: string;
     voluntariadoTitle: string;
     asesoriaTitle: string;
@@ -23,6 +25,7 @@ export interface EquipoContent {
     heroTitle: string;
     heroSubtitle: string;
     coordinacionTitle: string;
+    comunicacionTitle: string;
     governance: string;
     voluntariadoTitle: string;
     asesoriaTitle: string;
@@ -37,6 +40,7 @@ export const equipoContent: EquipoContent = {
     heroTitle: "Equipo",
     heroSubtitle: "Al frente de **iaS** está **Osmani Redondo**, quien ha pasado la última década desarrollando teorías del cambio, estrategias de impacto, marcos de comunicación, construcción de coaliciones y sistemas de gestión, primero en la práctica clínica de la odontología, después en la gestión cultural, luego en Telefónica Tech, tras reconvertirse al desarrollo de software y obtener la certificación profesional de arquitectura cloud para trabajar con AWS y GCP, y hoy en la seguridad de la IA, en **iaS**, en los únicos seminarios de **BlueDot Impact** en habla hispana, que dirige, y es asesora del **Career Bootcamp** del **Centre for Effective Altruism (CEA)**, donde orienta a profesionales que reconducen su carrera hacia la seguridad de la IA. Es miembro de **OdiseIA**, el Observatorio del Impacto Social y Ético de la IA reconocido por la UNESCO, y de la **Red de Mentores de Madrid Emprende**, y ha formado parte del jurado del **Global South AI Safety Hackathon** de **Apart Research**.",
     coordinacionTitle: "Coordinación",
+    comunicacionTitle: "Comunicación",
     governance: "Las decisiones estratégicas de iaS las toma el equipo de coordinación, formado por quien dirige iaS y las personas responsables de cada área. En cada ciudad, las delegaciones, como iaS Valencia, y los grupos que forman parte de iaS, como AI Safety Barcelona, organizan sus propios eventos, programas y red local dentro del marco común de iaS.",
     voluntariadoTitle: "Voluntariado",
     asesoriaTitle: "Asesoría",
@@ -48,6 +52,7 @@ export const equipoContent: EquipoContent = {
     heroTitle: "Team",
     heroSubtitle: "Leading **iaS** is **Osmani Redondo**, who has spent the last decade developing theories of change, impact strategies, communication frameworks, coalition building and management systems, first in clinical dental practice, then in cultural management, then at Telefónica Tech, after retraining as a software developer and becoming a certified professional cloud architect working with AWS and GCP, and today in AI safety, at **iaS**, in the only **BlueDot Impact** seminars in Spanish, which Osmani directs; Osmani is also an advisor to the **Centre for Effective Altruism (CEA)** **Career Bootcamp**, guiding professionals who are redirecting their careers towards AI safety. Osmani is a member of **OdiseIA**, the UNESCO-recognised Observatory for the Social and Ethical Impact of AI, and of the **Madrid Emprende Mentor Network**, and has served on the judging panel of the **Global South AI Safety Hackathon** by **Apart Research**.",
     coordinacionTitle: "Coordination",
+    comunicacionTitle: "Communications",
     governance: "iaS's strategic decisions are made by its coordination team, made up of the director and the lead of each area. In each city, chapters such as iaS Valencia and groups that are part of iaS such as AI Safety Barcelona run their own events, programmes and local network within the shared iaS framework.",
     voluntariadoTitle: "Volunteers",
     asesoriaTitle: "Advisors",
@@ -59,15 +64,18 @@ export const equipoContent: EquipoContent = {
 
 // Personas que aparecen en /equipo. Para añadir a alguien basta con una entrada nueva;
 // `grupo: 'direccion'` se muestra arriba, junto a la biografía; el resto, en la cuadrícula.
+// `grupo: 'comunicacion'` (Comunicación: Eduardo, Franca y Mauricio) va en su propio bloque, debajo de coordinación.
 // `grupo: 'voluntariado'` se muestra debajo de coordinación, con su propio título, solo si hay alguien.
 // `grupo` permite sumar más adelante asesores (con su `area`) o delegaciones sin tocar el componente.
 // La foto se importa desde src/assets/equipo (cuadrada); si falta, la ficha muestra las iniciales.
 
-export type GrupoEquipo = 'direccion' | 'coordinacion' | 'voluntariado' | 'asesores' | 'delegaciones';
+export type GrupoEquipo = 'direccion' | 'coordinacion' | 'comunicacion' | 'voluntariado' | 'asesores' | 'delegaciones';
 
 export interface MiembroEquipo {
   nombre: string;
   cargo: { es: string; en: string };
+  // Tratamiento delante del nombre, por idioma (Dra. / Dr.); el ancla y las iniciales salen solo del nombre
+  tratamiento?: { es: string; en: string };
   linkedin?: string;
   web?: string;
   foto?: ImageMetadata;
@@ -76,6 +84,10 @@ export interface MiembroEquipo {
   // Personas que trabajan en Madrid y salen en el equipo de la sede (/delegaciones/madrid), además de la dirección
   sede?: 'madrid';
 }
+
+// Nombre tal como se muestra: con su tratamiento, si lo tiene
+export const nombreVisible = (m: MiembroEquipo, lang: 'es' | 'en') =>
+  m.tratamiento ? `${m.tratamiento[lang]} ${m.nombre}` : m.nombre;
 
 export const miembrosEquipo: MiembroEquipo[] = [
   {
@@ -86,17 +98,17 @@ export const miembrosEquipo: MiembroEquipo[] = [
     grupo: 'direccion',
   },
   {
-    nombre: 'Lucía Kubusch',
-    cargo: { es: 'Legal y Gobernanza de IA', en: 'Legal & AI Governance' },
-    linkedin: 'https://www.linkedin.com/in/lucia-kubusch/',
-    foto: luciaImg,
-    grupo: 'coordinacion',
-  },
-  {
     nombre: 'Arantxa Amezua',
     cargo: { es: 'Operaciones', en: 'Operations' },
     linkedin: 'https://www.linkedin.com/in/arantxa-amezua-809137162/',
     foto: arantxaImg,
+    grupo: 'coordinacion',
+  },
+  {
+    nombre: 'Lucía Kubusch',
+    cargo: { es: 'Legal y Gobernanza de IA', en: 'Legal & AI Governance' },
+    linkedin: 'https://www.linkedin.com/in/lucia-kubusch/',
+    foto: luciaImg,
     grupo: 'coordinacion',
   },
   {
@@ -107,19 +119,42 @@ export const miembrosEquipo: MiembroEquipo[] = [
     grupo: 'coordinacion',
   },
   {
+    nombre: 'Silvia Santano',
+    cargo: { es: 'Responsable de Programas', en: 'Program Manager' },
+    linkedin: 'https://www.linkedin.com/in/silviasantano/',
+    foto: silviaImg,
+    grupo: 'coordinacion',
+    sede: 'madrid',
+  },
+  {
+    nombre: 'Anna Kurasova',
+    tratamiento: { es: 'Dra.', en: 'Dr.' },
+    cargo: { es: 'Responsable de Apoyo a Grupos Universitarios', en: 'University Group Support Lead' },
+    linkedin: 'https://www.linkedin.com/in/dr-anna-kurasova/',
+    foto: annaImg,
+    grupo: 'coordinacion',
+    sede: 'madrid',
+  },
+  {
     nombre: 'Eduardo Mignot',
-    cargo: { es: 'Comunicación', en: 'Communications' },
+    cargo: { es: 'Responsable de Comunicación', en: 'Head of Communications' },
     linkedin: 'https://www.linkedin.com/in/eduardomignot/',
     foto: eduardoImg,
-    grupo: 'coordinacion',
+    grupo: 'comunicacion',
   },
   {
     nombre: 'Franca Velasco',
-    cargo: { es: 'Redacción y Edición', en: 'Copywriting & Editing' },
+    cargo: { es: 'Redacción y Edición de textos', en: 'Copywriting & Text Editing' },
     linkedin: 'https://www.linkedin.com/in/francavelasco/',
     web: 'https://francavelasco.es/',
     foto: francaImg,
-    grupo: 'coordinacion',
+    grupo: 'comunicacion',
+  },
+  {
+    nombre: 'Mauricio Gutiérrez',
+    cargo: { es: 'Edición de vídeo', en: 'Video Editing' },
+    linkedin: 'https://www.linkedin.com/in/mauricio-gutierrez-audio/',
+    grupo: 'comunicacion',
   },
   // Cargo con sus palabras exactas (titular de LinkedIn), igual en los dos idiomas
   {
@@ -128,13 +163,5 @@ export const miembrosEquipo: MiembroEquipo[] = [
     linkedin: 'https://www.linkedin.com/in/jbergs/',
     foto: jessImg,
     grupo: 'asesores',
-  },
-  {
-    nombre: 'Silvia Santano',
-    cargo: { es: 'Responsable de Programas', en: 'Program Manager' },
-    linkedin: 'https://www.linkedin.com/in/silviasantano/',
-    foto: silviaImg,
-    grupo: 'coordinacion',
-    sede: 'madrid',
   },
 ];

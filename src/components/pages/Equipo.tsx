@@ -3,7 +3,7 @@ import Navbar from '@components/Navbar';
 import Footer from '@components/Footer';
 import JoinModal from '@components/JoinModal';
 import { translations } from '@locales/translations';
-import { equipoContent, miembrosEquipo, type MiembroEquipo } from '@data/equipo';
+import { equipoContent, miembrosEquipo, nombreVisible, type MiembroEquipo } from '@data/equipo';
 import { parseText } from '@utils/parseText';
 import { voluntariadoContent, rutaPuesto } from '@data/voluntariado';
 import { FaLinkedin, FaGlobe } from "react-icons/fa";
@@ -16,6 +16,7 @@ interface EquipoProps {
 
 const direccion = miembrosEquipo.find((m) => m.grupo === 'direccion');
 const coordinacion = miembrosEquipo.filter((m) => m.grupo === 'coordinacion');
+const comunicacion = miembrosEquipo.filter((m) => m.grupo === 'comunicacion');
 const voluntariado = miembrosEquipo.filter((m) => m.grupo === 'voluntariado');
 const asesores = miembrosEquipo.filter((m) => m.grupo === 'asesores');
 
@@ -36,7 +37,7 @@ const FichaPersona: React.FC<{ persona: MiembroEquipo; lang: Language }> = ({ pe
       {persona.foto ? (
         <img
           src={persona.foto.src}
-          alt={persona.nombre}
+          alt={nombreVisible(persona, lang)}
           width={persona.foto.width}
           height={persona.foto.height}
           loading="lazy"
@@ -53,7 +54,7 @@ const FichaPersona: React.FC<{ persona: MiembroEquipo; lang: Language }> = ({ pe
     </div>
     <div className="mt-4 flex items-start justify-between gap-2">
       <h3 className="!font-sans !text-lg !font-bold !leading-snug text-secundarios-dark dark:text-white">
-        {persona.nombre}
+        {nombreVisible(persona, lang)}
       </h3>
       <div className="shrink-0 -mr-1 flex items-center">
         {persona.web && (
@@ -61,7 +62,7 @@ const FichaPersona: React.FC<{ persona: MiembroEquipo; lang: Language }> = ({ pe
             href={persona.web}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Web · ${persona.nombre}`}
+            aria-label={`Web · ${nombreVisible(persona, lang)}`}
             className="p-1 text-secundarios-dark/80 dark:text-secundarios-light/80 hover:text-principal dark:hover:text-principal transition-colors"
           >
             <FaGlobe className="w-5 h-5" />
@@ -72,7 +73,7 @@ const FichaPersona: React.FC<{ persona: MiembroEquipo; lang: Language }> = ({ pe
             href={persona.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`LinkedIn · ${persona.nombre}`}
+            aria-label={`LinkedIn · ${nombreVisible(persona, lang)}`}
             className="p-1 text-secundarios-dark/80 dark:text-secundarios-light/80 hover:text-principal dark:hover:text-principal transition-colors"
           >
             <FaLinkedin className="w-5 h-5" />
@@ -141,6 +142,18 @@ const Equipo: React.FC<EquipoProps> = ({ lang }) => {
               ))}
             </ul>
           </section>
+
+          {/* Comunicación: área con su propio bloque; solo aparece si hay alguien */}
+          {comunicacion.length > 0 && (
+            <section className="mt-16">
+              <h2 className={tituloGrupo}>{content.comunicacionTitle}</h2>
+              <ul className="grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-10">
+                {comunicacion.map((persona) => (
+                  <FichaPersona key={persona.nombre} persona={persona} lang={lang} />
+                ))}
+              </ul>
+            </section>
+          )}
 
           {/* Asesoría: personas que asesoran a iaS desde fuera del equipo; solo aparece si hay alguien */}
           {asesores.length > 0 && (
