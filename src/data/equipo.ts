@@ -6,6 +6,7 @@ import francaImg from '@assets/equipo/franca-velasco.webp';
 import eduardoImg from '@assets/equipo/eduardo-mignot.webp';
 import jessImg from '@assets/equipo/jess-bergs.webp';
 import silviaImg from '@assets/equipo/silvia-santano.webp';
+import annaImg from '@assets/equipo/anna-kurasova.webp';
 
 export interface EquipoContent {
   es: {
@@ -118,6 +119,13 @@ export const miembrosEquipo: MiembroEquipo[] = [
     foto: silviaImg,
     grupo: 'coordinacion',
     sede: 'madrid',
+  },
+  {
+    nombre: 'Anna Kurasova',
+    cargo: { es: 'Relaciones con Universidades', en: 'University Relations' },
+    linkedin: 'https://www.linkedin.com/in/dr-anna-kurasova/',
+    foto: annaImg,
+    grupo: 'coordinacion',
   },
   {
     nombre: 'Eduardo Mignot',
