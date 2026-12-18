@@ -17,8 +17,8 @@ type Sublink =
 
 export const delegacionesSublinks: Record<'es' | 'en', Sublink[]> = {
   es: [
-    { separator: true, title: 'Sede' },
-    { label: 'iaS Madrid (Sede, España)', path: '/delegaciones/madrid', icon: 'sede', description: 'Donde nace iaS y desde donde se coordina la red.' },
+    { separator: true, title: 'Primera delegación' },
+    { label: 'iaS Madrid (España, fundadora)', path: '/delegaciones/madrid', icon: 'sede', description: 'Donde nació iaS en febrero de 2026.' },
     { separator: true, title: 'Delegaciones' },
     { label: 'iaS Valencia (España)', path: '/delegaciones/valencia', icon: 'mapa', description: 'Delegación local de iaS: eventos, programas y contacto.' },
     { separator: true, title: 'Parte de iaS' },
@@ -27,8 +27,8 @@ export const delegacionesSublinks: Record<'es' | 'en', Sublink[]> = {
     { label: 'Crear una delegación', path: '/delegaciones/crear-una-delegacion', highlight: true, icon: 'nueva', description: 'Lleva iaS a tu ciudad.' },
   ],
   en: [
-    { separator: true, title: 'Headquarters' },
-    { label: 'iaS Madrid (Headquarters, Spain)', path: '/delegaciones/madrid', icon: 'sede', description: 'Where iaS began and where the network is coordinated.' },
+    { separator: true, title: 'Founding chapter' },
+    { label: 'iaS Madrid (Spain, founding chapter)', path: '/delegaciones/madrid', icon: 'sede', description: 'Where iaS began in February 2026.' },
     { separator: true, title: 'Chapters' },
     { label: 'iaS Valencia (Spain)', path: '/delegaciones/valencia', icon: 'mapa', description: 'Local iaS chapter: events, programs and contact.' },
     { separator: true, title: 'Part of iaS' },
@@ -152,8 +152,8 @@ export const delegacionValenciaContent = {
     aboutTitle: 'Sobre nosotros',
     aboutTeamLabel: 'Conoce al equipo',
     aboutMissionLabel: 'Qué hacemos',
-    aboutHqText: 'iaS Valencia forma parte de la red de iaS, con sede en Madrid.',
-    aboutHqLabel: 'Conoce la sede',
+    aboutHqText: 'iaS Valencia forma parte de iaS, que nació en Madrid.',
+    aboutHqLabel: 'Conoce iaS Madrid',
     joinTitle: 'Únete y contacto',
     joinIntro: 'Entra en la red de iaS, sigue nuestras novedades o escríbenos.',
     // Declaración de misión de Valencia: va bajo el título de la cabecera.
@@ -192,8 +192,8 @@ export const delegacionValenciaContent = {
     aboutTitle: 'About us',
     aboutTeamLabel: 'Meet the team',
     aboutMissionLabel: 'What we do',
-    aboutHqText: 'iaS Valencia is part of the iaS network, headquartered in Madrid.',
-    aboutHqLabel: 'Visit the headquarters',
+    aboutHqText: 'iaS Valencia is part of iaS, which began in Madrid.',
+    aboutHqLabel: 'Visit iaS Madrid',
     joinTitle: 'Join and contact',
     joinIntro: 'Join the iaS network, follow our news or write to us.',
     missionStatement:
@@ -253,39 +253,39 @@ export const valenciaEventosDestacados = [
   },
 ];
 
-// Página de la sede. Comparte estructura con la de Valencia y añade la red y el equipo,
-// que solo tienen sentido en la sede.
+// Página de Madrid, la primera delegación (donde nació iaS; iaS aún no está inscrita, así que no se llama «sede»).
+// Comparte estructura con la de Valencia y añade las demás delegaciones y el equipo que está en Madrid.
 // Álbum público de fotos del #CodeMeet Madrid (17/09/2026).
 export const codemeetAlbumUrl =
   'https://photos.google.com/share/AF1QipNIISZBYYthJcuYwvC5OpUOF4SUsIGfqSQaJQeNcEqYueSPs2IpT40QCV8FOTHw8g?key=WWtzQ1ZuR3JwMi1wNFp2WFVRZEd1Z2c5cEw4b1d3';
 
 export const delegacionMadridContent = {
   es: {
-    eyebrow: 'Sede de iaS · Madrid, España',
-    titleDark: 'Donde nace la red de iaS',
+    eyebrow: 'Primera delegación de iaS · Madrid, España',
+    titleDark: 'Donde nació iaS',
     titleAccent: 'en Madrid',
     intro:
-      'Madrid es la sede de iaS: aquí trabaja el equipo, se coordinan los programas y se acompaña a cada nueva delegación.',
-    imageAlt: 'Osmani Redondo, directora de iaS, habla con micrófono ante la sala llena del primer encuentro de Women4AISafety en Madrid.',
+      'Madrid es la primera delegación de iaS: aquí nació en febrero de 2026, aquí se celebró su primer evento presencial y aquí se organizan los encuentros en persona de la ciudad.',
+    imageAlt: 'Osmani Redondo, que dirige iaS, habla con micrófono ante la sala llena del primer encuentro de Women4AISafety en Madrid.',
     discordCtaLabel: 'Únete al Discord de iaS',
     formCtaLabel: 'Regístrate y contacta',
     newsletterCtaLabel: 'Boletín de iaS',
     anchorsAriaLabel: 'Secciones de la página',
     anchors: {
-      red: 'La red',
+      red: 'Delegaciones',
       eventos: 'Eventos',
       programas: 'Programas',
       equipo: 'Equipo',
       unete: 'Únete y contacto',
     },
-    networkTitle: 'La red de iaS',
+    networkTitle: 'Las delegaciones de iaS',
     networkIntro:
-      'Desde Madrid coordinamos la red y damos a cada delegación la marca, los materiales y la mentoría que necesita para arrancar.',
-    hqBadge: 'Sede',
-    hqText: 'Equipo, programas y coordinación de la red.',
-    chaptersTitle: 'Delegaciones',
+      'Madrid fue la primera; iaS acompaña a cada nueva delegación con la marca, los materiales y la mentoría que necesita para arrancar.',
+    hqBadge: 'Primera delegación',
+    hqText: 'Donde nació iaS en febrero de 2026.',
+    chaptersTitle: 'Otras ciudades',
     eventsTitle: 'Próximos eventos',
-    eventsText: 'Los encuentros de la sede se publican en la agenda de iaS en Luma.',
+    eventsText: 'Los encuentros de Madrid se publican en la agenda de iaS en Luma.',
     eventsArchiveLabel: 'Ver la agenda en Luma',
     eventsContactText: '¿Dudas sobre un evento? Escríbenos a',
     galleryTitle: 'Así fue nuestro primer evento presencial',
@@ -374,7 +374,7 @@ export const delegacionMadridContent = {
       'Formación y recursos de seguridad de la IA en español, con la primera cohorte en línea del Curso de Estrategia ante la IAG.',
     programCtaLabel: 'Más información',
     libraryTitle: 'Biblioteca abierta',
-    teamTitle: 'El equipo de la sede',
+    teamTitle: 'El equipo en Madrid',
     teamCtaLabel: 'Conoce al equipo',
     aboutMissionLabel: 'Qué hacemos',
     joinTitle: 'Únete y contacto',
@@ -382,31 +382,31 @@ export const delegacionMadridContent = {
     contactCardTitle: 'Escríbenos',
   },
   en: {
-    eyebrow: 'iaS headquarters · Madrid, Spain',
-    titleDark: 'Where the iaS network began',
+    eyebrow: 'iaS founding chapter · Madrid, Spain',
+    titleDark: 'Where iaS began',
     titleAccent: 'in Madrid',
     intro:
-      'Madrid is the headquarters of iaS: this is where the team works, the programs are coordinated and every new chapter gets its support.',
+      'Madrid is the founding chapter of iaS: this is where it began in February 2026, where its first in-person event took place and where in-person meetups in the city are organized.',
     imageAlt: 'Osmani Redondo, director of iaS, speaks into a microphone to the full room at the first Women4AISafety meetup in Madrid.',
     discordCtaLabel: 'Join the iaS Discord',
     formCtaLabel: 'Sign up and get in touch',
     newsletterCtaLabel: 'iaS newsletter',
     anchorsAriaLabel: 'Page sections',
     anchors: {
-      red: 'The network',
+      red: 'Chapters',
       eventos: 'Events',
       programas: 'Programs',
       equipo: 'Team',
       unete: 'Join and contact',
     },
-    networkTitle: 'The iaS network',
+    networkTitle: 'iaS chapters',
     networkIntro:
-      'From Madrid we coordinate the network and give each chapter the brand, materials and mentorship it needs to get started.',
-    hqBadge: 'Headquarters',
-    hqText: 'Team, programs and network coordination.',
-    chaptersTitle: 'Chapters',
+      'Madrid came first; iaS supports each new chapter with the brand, materials and mentorship it needs to get started.',
+    hqBadge: 'Founding chapter',
+    hqText: 'Where iaS began in February 2026.',
+    chaptersTitle: 'Other cities',
     eventsTitle: 'Upcoming events',
-    eventsText: 'Headquarters events are published on the iaS calendar on Luma.',
+    eventsText: 'Madrid events are published on the iaS calendar on Luma.',
     eventsArchiveLabel: 'See the calendar on Luma',
     eventsContactText: 'Questions about an event? Write to us at',
     galleryTitle: 'How our first in-person event went',
@@ -493,7 +493,7 @@ export const delegacionMadridContent = {
       'AI safety training and resources in Spanish, with the first cohort of the AGI Strategy Course online.',
     programCtaLabel: 'Learn more',
     libraryTitle: 'Open library',
-    teamTitle: 'The headquarters team',
+    teamTitle: 'The team in Madrid',
     teamCtaLabel: 'Meet the team',
     aboutMissionLabel: 'What we do',
     joinTitle: 'Join and contact',
@@ -646,7 +646,7 @@ export const delegacionBarcelonaContent = {
     ],
     linkTitle: 'Parte de iaS',
     linkText: 'AI Safety Barcelona forma parte de iaS y, en abril de 2026, David Bravo Comas, de AI Safety Barcelona, participó en el primer encuentro presencial de iaS en Madrid.',
-    hqLabel: 'Conoce la sede',
+    hqLabel: 'Conoce iaS Madrid',
     logoAlt: 'Logotipo de AI Safety Barcelona: la Sagrada Familia dibujada con nodos.',
   },
   en: {
@@ -670,7 +670,7 @@ export const delegacionBarcelonaContent = {
     ],
     linkTitle: 'Part of iaS',
     linkText: 'AI Safety Barcelona is part of iaS and, in April 2026, David Bravo Comas, from AI Safety Barcelona, took part in the first in-person iaS meetup in Madrid.',
-    hqLabel: 'Visit the headquarters',
+    hqLabel: 'Visit iaS Madrid',
     logoAlt: 'AI Safety Barcelona logo: the Sagrada Família drawn with nodes.',
   },
 } as const;

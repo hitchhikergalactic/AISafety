@@ -1,5 +1,5 @@
 import React, { Fragment, useEffect, useRef, useState } from 'react';
-import { ArrowRight, ClipboardList, Landmark, Mail, MapPin, MessageCircle, Newspaper, Pause, Play, Plus } from 'lucide-react';
+import { ArrowRight, ClipboardList, Flag, Mail, MapPin, MessageCircle, Newspaper, Pause, Play, Plus } from 'lucide-react';
 import Navbar from '@components/Navbar';
 import ProgramDetails from '@components/ProgramDetails';
 import ValenciaAnchorBar from '@components/valencia/ValenciaAnchorBar';
@@ -181,7 +181,7 @@ const DelegacionMadrid: React.FC<DelegacionMadridProps> = ({ lang }) => {
       <main className="pt-36 md:pt-44 px-6 md:px-12 bg-secundarios-light dark:bg-secundarios-dark min-h-screen transition-colors duration-300">
         <section className="w-full max-w-6xl mx-auto pb-12 md:pb-16 grid grid-cols-1 gap-10 md:gap-14 md:grid-cols-2 items-center">
           <div className="text-center md:text-left">
-            {/* Mismo antetítulo que Valencia, pero con «Sede»: es lo que la distingue de las delegaciones. */}
+            {/* Mismo antetítulo que Valencia, pero con «Primera delegación»: es lo que la distingue de las demás. */}
             <h5 className="mb-4 uppercase text-principal-texto">
               {content.eyebrow.split(/(iaS| · )/).map((part, i) =>
                 part === 'iaS' ? (
@@ -224,7 +224,7 @@ const DelegacionMadrid: React.FC<DelegacionMadridProps> = ({ lang }) => {
 
         <ValenciaAnchorBar items={anchors} ariaLabel={content.anchorsAriaLabel} />
 
-        {/* La red: la sede arriba y, colgando de ella, las delegaciones y los hubs aliados */}
+        {/* Delegaciones: Madrid, la primera, arriba y, debajo, las demás ciudades */}
         <section id="red" className="scroll-mt-anchorbar w-full max-w-6xl mx-auto pt-16 md:pt-24 text-center">
           <h3 className={sectionTitle}>{content.networkTitle}</h3>
           <p className="max-w-2xl mx-auto mb-10 text-secundarios-dark/80 dark:text-secundarios-light/80">
@@ -234,7 +234,7 @@ const DelegacionMadrid: React.FC<DelegacionMadridProps> = ({ lang }) => {
           <div className={`${panel} p-6 md:p-12`}>
             <div className="max-w-md mx-auto flex items-center gap-4 rounded-anthro bg-principal p-5 md:p-6 text-left text-white shadow-anthro-card">
               <span className="shrink-0 flex h-14 w-14 items-center justify-center rounded-full bg-white/20">
-                <Landmark size={26} aria-hidden="true" />
+                <Flag size={26} aria-hidden="true" />
               </span>
               <span className="min-w-0">
                 <span className="block font-sans text-[1.1875rem] font-bold">{content.hqBadge}</span>
