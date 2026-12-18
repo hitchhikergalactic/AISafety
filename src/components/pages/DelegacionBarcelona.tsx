@@ -4,7 +4,7 @@ import ProximosEventos, { type Evento } from '@components/ProximosEventos';
 import eventosBarcelonaJson from '@data/eventos-barcelona.json';
 import Navbar from '@components/Navbar';
 import ValenciaFooter from '@components/valencia/ValenciaFooter';
-import ilustracionBarcelona from '../../assets/barcelona-ilustracion.webp';
+import logoCabecera from '../../assets/barcelona-logo.webp';
 import logoBarcelona from '../../assets/logos__ai_safety_barcelona.svg';
 import logoBarcelonaBlanco from '../../assets/logos__ai_safety_barcelona_white.svg';
 import {
@@ -90,9 +90,9 @@ const DelegacionBarcelona: React.FC<DelegacionBarcelonaProps> = ({ lang }) => {
           </div>
 
           <img
-            src={ilustracionBarcelona.src}
-            width={ilustracionBarcelona.width}
-            height={ilustracionBarcelona.height}
+            src={logoCabecera.src}
+            width={logoCabecera.width}
+            height={logoCabecera.height}
             alt={content.imageAlt}
             className="order-first md:order-none w-full max-w-[18rem] md:max-w-md mx-auto aspect-square rounded-anthro shadow-anthro-card"
           />
