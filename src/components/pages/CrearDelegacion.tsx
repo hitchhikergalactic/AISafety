@@ -16,7 +16,7 @@ import Footer from '@components/Footer';
 import { crearDelegacionContent, crearDelegacionMailto, delegacionesSublinks } from '@data/delegaciones';
 import fotoPortada from '../../assets/madrid/primer-evento-grupo.webp';
 import fotoMadrid from '../../assets/madrid/w4ais-sala-cabecera.webp';
-import ilustracionValencia from '../../assets/valencia-ilustracion.webp';
+import logoValencia from '../../assets/valencia-logo.webp';
 import fotoBarcelona from '../../assets/barcelona/charla-publico.webp';
 
 type Language = 'es' | 'en';
@@ -28,10 +28,10 @@ interface CrearDelegacionProps {
 // Un icono por aporte, en el mismo orden que `aportes`
 const ICONOS_APORTES = [Award, BookOpen, GraduationCap, Server, Users, Megaphone, Scale, Network];
 
-// Imagen de cada delegación que ya funciona: foto real de un evento; Valencia, sin fotos aún, lleva la ilustración de su página
+// Imagen de cada delegación que ya funciona: foto real de un evento; Valencia, sin fotos aún, lleva su logo
 const IMAGEN_DELEGACION: Record<string, string> = {
   '/delegaciones/madrid': fotoMadrid.src,
-  '/delegaciones/valencia': ilustracionValencia.src,
+  '/delegaciones/valencia': logoValencia.src,
   '/delegaciones/barcelona': fotoBarcelona.src,
 };
 

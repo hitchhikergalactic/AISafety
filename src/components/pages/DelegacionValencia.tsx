@@ -9,7 +9,7 @@ import { translations } from '@locales/translations';
 import { empezarYaCurso } from '@data/cursoEstrategiaAgi';
 import { parseText } from '@utils/parseText';
 import { cortarCorreo } from '@utils/cortarCorreo';
-import ilustracionValencia from '../../assets/valencia-ilustracion.webp';
+import logoValencia from '../../assets/valencia-logo.webp';
 import {
   delegacionValenciaContent,
   discordInviteUrl,
@@ -136,9 +136,9 @@ const DelegacionValencia: React.FC<DelegacionValenciaProps> = ({ lang }) => {
           </div>
 
           <img
-            src={ilustracionValencia.src}
-            width={ilustracionValencia.width}
-            height={ilustracionValencia.height}
+            src={logoValencia.src}
+            width={logoValencia.width}
+            height={logoValencia.height}
             alt={content.imageAlt}
             className="order-first md:order-none w-full max-w-[18rem] md:max-w-md mx-auto aspect-square rounded-anthro shadow-anthro-card"
           />
