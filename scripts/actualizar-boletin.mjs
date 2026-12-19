@@ -42,8 +42,14 @@ const titulo = sinPrefijo.replace(/^[¿¡«"]*\p{L}/u, (inicio) => inicio.toLoca
 const nuevo = `${JSON.stringify({ titulo, url, fecha }, null, 2)}\n`;
 let actual = '';
 try { actual = readFileSync(DESTINO, 'utf8'); } catch {}
+let fechaActual = '';
+try { fechaActual = JSON.parse(actual).fecha ?? ''; } catch {}
 if (nuevo === actual) {
   console.log('Sin entregas nuevas.');
+} else if (fechaActual && fecha < fechaActual) {
+  // rss2json guarda copias del feed y a veces devuelve uno viejo: el 18-12-2026 devolvió la entrega del 10 y la portada
+  // retrocedió una semana. Nunca se sustituye una entrega por otra más antigua.
+  console.log(`El feed trae una entrega más antigua (${fecha}) que la guardada (${fechaActual}): se deja como está.`);
 } else {
   writeFileSync(DESTINO, nuevo);
   console.log(`Última entrega: ${titulo}`);
