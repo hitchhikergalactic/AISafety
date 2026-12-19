@@ -16,6 +16,6 @@ const title = charla ? `${charla.tituloEs} | Seminario de seguridad de la IA` : 
 const description = charla ? charla.descripcionCortaEs : "Detalle de la charla organizada por Seguridad de la IA España.";
 ---
 
-<Layout lang="es" title={title} description={description}>
+<Layout lang="es" title={title} description={description} {...(charla?.ogImage ? { ogImage: charla.ogImage, ogImageAlt: `${charla.tituloEs}, con ${charla.expositor.nombre} ${charla.expositor.apellido}` } : {})}>
   {charlaId && <DetalleCharla lang="es" charlaId={charlaId} client:load />}
 </Layout>

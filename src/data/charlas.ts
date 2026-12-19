@@ -31,6 +31,7 @@ export interface Charla {
   tagsEn: string[];
   presentacion: string; // URL de las diapositivas / PDF
   materialAdicional?: { url: string; etiquetaEs: string; etiquetaEn: string }; // Segundo documento opcional (p. ej., un libro blanco)
+  ogImage?: string; // Vista previa al compartir (1200 × 630, en public/og/); si falta, la genérica de iaS
 }
 
 // EJEMPLO DE CÓMO LLENAR LOS DATOS:
@@ -457,6 +458,37 @@ export const listaDeCharlas: Charla[] = [
       linkedin: "https://www.linkedin.com/in/andres-lage-freire-4562a91b1/",
       email: "",
       web: "https://tshapedconsultant.com/",
+    },
+  },
+  {
+    id: "europa-2031-dependencia-ia-soberania-tecnologica-lucia-kubusch",
+    tagEs: "Política y Gobernanza",
+    tagEn: "Policy & Governance",
+    tituloEs: "Europa 2031: dependencia de la IA y soberanía tecnológica",
+    tituloEn: "Europe 2031: AI Dependence and Technological Sovereignty",
+    textoEs: "¿Qué ocurre cuando el avance y la concentración de la IA reducen el margen de decisión y de negociación de Europa? **Lucía Kubusch**, jurista especializada en **Derecho Tecnológico**, ha analizado en esta sesión **Europa 2031**, un escenario narrativo publicado en junio de 2026 en el que Europa, por subestimar la velocidad de la IA, llega a 2031 con el acceso a los modelos de frontera racionado desde Washington, su industria comprada por empresas estadounidenses y una sola carta, **ASML**, que solo puede jugar eligiendo entre Estados Unidos y China; en la escena final, durante la negociación en Washington, es el presidente del Gobierno español quien defiende alinearse con Pekín. El escenario se puede leer en español en europe2031.ai/es.\nA partir de las tres opciones que tiene Europa en 2031 y de las tensiones entre sus líderes, ha explicado qué significa realmente la **soberanía tecnológica**: el problema no es depender de otros, sino perder alternativas y la capacidad de decir «no», y, como muestra el ejemplo de ASML, no hace falta controlarlo todo para tener **apalancamiento estratégico**. También ha repasado lo que ya está en marcha en Europa y la tensión entre dirección, velocidad y escala.\nEn la última parte ha hablado del margen de las potencias medias y del papel de España, de los acuerdos con otros países y de los límites de un mundo binario, y ha defendido que la seguridad de la IA en inglés no basta, porque hace falta tener **evaluación propia en español**.",
+    textoEn: "What happens when the progress and concentration of AI narrow Europe's room for decision-making and negotiation? In this session, **Lucía Kubusch**, a lawyer specialising in **Technology Law**, analysed **Europe 2031**, a narrative scenario published in June 2026 in which Europe, having underestimated the speed of AI, reaches 2031 with access to frontier models rationed from Washington, its industry bought up by American companies and a single card, **ASML**, that it can only play by choosing between the United States and China; in the final scene, during the negotiation in Washington, it is the Spanish Prime Minister who argues for aligning with Beijing. The scenario can be read in Spanish at europe2031.ai/es.\nStarting from Europe's three options in 2031 and the tensions between its leaders, she explained what **technological sovereignty** really means: the problem is not depending on others but losing alternatives and the ability to say \"no\", and, as the ASML example shows, you do not need to control everything to have **strategic leverage**. She also reviewed what is already under way in Europe and the tension between direction, speed and scale.\nIn the final part she discussed the room for manoeuvre of middle powers and Spain's role, agreements with other countries and the limits of a binary world, and argued that AI safety in English is not enough: Spanish needs its own **evaluation capacity**.",
+    descripcionCortaEs: "Lucía Kubusch, jurista especializada en Derecho Tecnológico, analiza el escenario Europa 2031 para explicar qué significa realmente la soberanía tecnológica, por qué el problema no es depender de otros sino perder alternativas y qué capacidades urge desarrollar hoy.",
+    descripcionCortaEn: "Lucía Kubusch, a lawyer specialising in Technology Law, analyses the Europe 2031 scenario to explain what technological sovereignty really means, why the problem is not depending on others but losing alternatives, and which capabilities we urgently need to build today.",
+    imagen: "/seminario_disertantes/Lucia_Kubusch.jpg",
+    videoYoutube: "https://youtu.be/DDtcDXw4cOo",
+    ogImage: "/og/seminario-lucia-kubusch.jpg",
+    fecha: "2026-10-28",
+    tagsEs: ["Gobernanza", "Soberanía tecnológica", "Europa", "Geopolítica", "Evaluación en español"],
+    tagsEn: ["Governance", "Technological Sovereignty", "Europe", "Geopolitics", "Spanish-language Evaluation"],
+    presentacion: "",
+    expositor: {
+      id: "lucia-kubusch",
+      nombre: "Lucía",
+      apellido: "Kubusch",
+      tituloEs: "**Jurista especializada en Derecho Tecnológico y graduada en Relaciones Internacionales y Derecho Internacional y Europeo**",
+      tituloEn: "**Lawyer specialising in Technology Law, with a degree in International Relations and International and European Law**",
+      imagen: "",
+      bioEs: "Jurista especializada en **Derecho Tecnológico** y graduada en **Relaciones Internacionales y Derecho Internacional y Europeo**. Su interés se centra en cómo la inteligencia artificial está transformando nuestras instituciones, derechos y sociedades. Su trabajo explora cuestiones de **gobernanza, regulación y seguridad de la IA**, así como los retos sociales y culturales asociados a su desarrollo. Actualmente participa en distintas iniciativas en este ámbito, desde una perspectiva que combina sus dimensiones jurídicas, sociales y éticas.",
+      bioEn: "Lawyer specialising in **Technology Law**, with a degree in **International Relations and International and European Law**. Her interest lies in how artificial intelligence is transforming our institutions, rights and societies. Her work explores questions of **AI governance, regulation and safety**, as well as the social and cultural challenges associated with its development. She currently takes part in various initiatives in this field, from a perspective that combines its legal, social and ethical dimensions.",
+      linkedin: "https://www.linkedin.com/in/lucia-kubusch/",
+      email: "",
+      web: "",
     },
   },
   {
